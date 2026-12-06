@@ -1,0 +1,878 @@
+# 2024 
+
+## Selitä lyhyesti (ranskalaisin viitoin) {#Selita-lyhyesti-nipt-iugr}
+
+- a. NIPT
+- b. Sikiön kasvunhidastuman tyypilliset syyt
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+NIPT eli Non-Invasive Prenatal Testing on menetelmä, jolla **voidaan tutkia sikiön kromosomipoikkeavuuksia (seulotaan trisomiat 21, 18, 13; tutkimus ei kata tietoa muista sairauksista tai sukupuolesta) jo raskauden alkuvaiheessa.** Testi perustuu **äidin verinäytteeseen, josta tutkitaan istukkaperäistä soluvapaata DNA:ta.** NIPT-testin etuja ovat sen ei-invasiivisuus ja korkea tarkkuus. Jos testissä havaitaan poikkeavuuksia, lisätutkimukset, kuten lapsivesitutkimus, ovat tarpeen diagnoosin varmistamiseksi.
+
+NIPT-tutkimus on sikiölle turvallinen testi, sillä siinä ei kajota sikiöön. Täten se ei myöskään lisää keskenmenoriskiä, toisin kuin kromosomitutkimus istukka- ja lapsivesinäytteistä, joissa on noin 0,5 prosentin keskenmenoriski. NIPT-tutkimus on myös erittäin luotettava ja sen antama varmuus on yli 99 prosenttia.
+
+NIPT-tutkimus voidaan tehdä raskausviikosta 10. lähtien. Jos tutkimuksessa on poikkeavaa, niin lääkäri soittaa potilaalle ja sopii jatkot:
+
+<li>NIPT:ssä 13-,18-,tai 21-trisomia: vastauksen varmistus lapsivesipunktiolla h 15+0 alkaen (trisomiapcr) ja löydöksen varmistuttua lähete genetiikalle</li>
+
+![](images/sikioseulonta.png)
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Pienipainoisuus raskauden kestoon nähden (SGA, SFD) tarkoittaa sikiön painon asettumista pienimmän 10 %:n joukkoon (eli -2SD raskausviikkoihin nähden). SGA voi johtua sikiöaikaisesta kasvun hidastumisesta (intrauterine growth retardation, IUGR), mutta sikiö voi myös kasvaa johdonmukaisesti pienikokoisena esim. geeniperimästä johtuen. 
+
+Pelkästään sikiön koon perusteella ei kuitenkaan voida asettaa kasvuhidastuman diagnoosia, sillä normaalipainoinenkin sikiö voi olla kasvultaan hidastunut. Sikiö määritellään kasvultaan hidastuneeksi, mikäli hän ei saavuta ennakoitua kasvupotentiaaliaan. 
+
+Sikiön kasvunhidastuman (IUGR) yleisimpiä etiologioita ovat
+
+<li>geneettinen; yleisin syy sikiön pienikasvuisuudelle (n. 70-80 %), ainakin jos kasvu johdonmukaisesti pientä (ei sinänsä hidastumaa)</li>
+<li>**istukan vajaatoiminta** eri syistä (esim. istukan kiinnitymis- ja kehityshäiriöt, pre-eklampsia, vaikea diabetes, tukostaipumus, tupakointi, alkoholi, tietyt huumeet); yleisin taittuneen kasvun syy länsimaissa</li>
+<li>kromosomi- ja rakennepoikkeavuudet</li>
+<li>infektiot</li>
+<li>aliravitsemus (yleistä kehitysmaissa, Suomessa harvinaista)</li>
+
+  </div>
+</div>
+
+## Hepatogestoosi, oireet, mihin ajoittuu, erotusdg, hoito
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Hepatogestoosi (intrahepaattinen kolestaasi eli raskaushepatoosi) on yleisin raskaudenaikainen maksasairaus 
+
+<li>**Ilmenee tavallisimmin viimeisessä raskauskolmanneksessa (tyypillisesti 30. raskausviikon jälkeen)**</li>
+<li>Noin 1-1,5 % synnyttäjistä sairastuu ja vähintään joka toisella tauti uusiutuu seuraavassa raskaudessa</li>
+
+---
+
+_Taudin syynä pidetään korkeita hormonitasoja, varsinkin estrogeeniä ja progesteronia, jotka voivat häiritä sapen kuljetusta maksasoluista ulos._
+
+<li>Hormonaalista taustaa raskaushepatoosin synnylle tukee mm. taudin alkuajankohta loppuraskaudessa, jolloin odottavan äidin hormonipitoisuudet ovat suurimmillaan. Lisäksi tätä taustaa tukee taudin yleisempi esiintyvyys monisikiöisissä raskauksissa, joissa maksan hormonikuormitus on suurempi kuin yksisikiöisissä raskauksissa.</li>
+<li>Geneettinen alttius saattaa lisätä yksilön herkkyyttä estrogeeni- ja progesteronivaikutukselle. Se saattaa vaikuttaa myös sappiteiden ja maksasolujen solukalvoihin ja heikentää kuljetusproteiinien toimintaa.</li>
+<li>Geneettisen alttiuden puolesta puhuu varsinkin se, että raskaushepatoosi on Suomessa ja Etelä-Amerikassa (varsinkin esim. Chile) yleistä, mutta esim. Keski-Euroopassa harvinaista.</li>
+<li>Riskitekijöitä ovat aiempi raskaushepatoosi, sukutausta (usein lähisuvussa maksan toimintahäiriötä raskauden aikana), monikkoraskaus ja C-hepatiitti.</li>
+
+---
+
+Raskaushepatoosin yleensä ainoa oire on **terveen näköisen ihon kutina** -- kutinan ajatellaan johtuvan sappihappojen kertymisestä verenkiertoon ja kudoksiin; saostuminen iholle aiheuttaa kutinaa
+
+<li>Kutina on voimakkainta vatsalla (vatsan kutina raskaudessa voi myös johtua ihan sen ihon venymisestäkin) ja usein spesifisimmen **kämmenissä ja jalkapohjissa,** jotka muutoin harvoin kutiavat. _Usein kutina pahenee öisin ja haittaa nukkumista._</li>
+<li>Taudin puhjetessa iho näyttää vielä terveeltä, mutta muutaman kutinapäivän tai -viikon jälkeen siihen voi ilmaantua punoittavia ja joskus tulehtuneitakin raapimisjälkiä.</li>
+<li>Yleisoireita ei ole, mutta kutina haittaa unta ja aiheuttaa väsymystä.</li>
+<li>Harvinaisena oireena voi esiintyä rasvaripulia, joka saattaa huonontaa rasvaliukoisten vitamiinien imeytymistä. K-vitamiinin heikentynyt imeytyminen voi johtaa lisääntyneisiin verenvuotoihin synnytyksessä.</li>
+
+---
+
+**Raskaushepatoosin diagnostiikka perustuu kliiniseen kutinaoireeseen, laboratoriolöydöksiin ja muiden kutinaa aiheuttavien tilojen poissulkuun (atooppinen ekseema, nokkosihottuma, monimuotoinen raskausihottuma, raskauspemfigoidi, HELLP) -> iho tulee tutkia (potilas riisuttaa).**
+
+<li>Diagnoosin varmistamiseksi määritetään neuvolassa **äidin verestä ALAT ja sappihappojen pitoisuus (S-sappihapot);** vaikeammissa myös mahdollisesti Bil-kj (noin viidesosalla potilaista konjugoituneen bilirubiinin pitoisuus voi olla lievästi suurentunut, mutta vain pienelle osalle potilaista (2–5 %) ilmaantuu lievää keltaisuutta), mutta pääsääntöisesti kutina ja suurentunut ALAT- tai sappihappopitoisuuus riittävät diagnoosiin. Jos näistä jompikumpi on koholla, tehdään lähete 1-7vrk kiireellisyydellä äitiyspoliklinikkaan.</li>
+<li>Sappihappoarvo tulisi klassisesti määrittää paastonäytteestä (viitearvon yläraja on 9 µmol/l) ja tämä on johtanut siihen, että yleensä labrat on ohjelmoitu seuraavalle aamulle. Kuitenkin nykyään voidaan myös mitata arvot paastoamatta ja aterian jälkeen yli 20 µmol/l:n arvoa pidetään kohonneena. Sappihappoarvot voivat vaihdella päivän mittaa, joten yksittäinen normaali arvo ei sinänsä ole absoluuttisesti poissulkeva.</li>
+<li>Jos kutina on intensiivistä ja sietämätöntä, voidaan potilas lähettää päivystyksenä odottamatta laboratoriotulosten vastauksia. Samoin hepatoosipotilaan kutinan akuutti vaikeutuminen on aihe päivystyslähetteelle.</li>
+<li>Jos maksa-arvot ovat huomattavan korkeat, ylävatsan kaikututkimus on aiheellinen muiden maksasairauksien poissulkemiseksi</li>
+
+---
+
+**Raskaushepatoosi on äidille vaaraton, mutta siihen liittyy kasvanut ennenaikaisen synnytyksen, sikiön mekoniumaspiraation ja kohdunsisäisen kuoleman riski.** 
+
+<li>Kuvatut sikiökuolemat ovat äkkikuolemia, eikä niihin liity merkkejä kasvunhidastumasta tai hapenpuutteesta. Sikiökuolemien etiologiaa ei tunneta, mutta niiden on ajateltu liittyvän äidin seerumin suurentuneisiin sappihappopitoisuuksiin.</li>
+<li>fS-sappihapot > 40umol/l on graavin hepatogestoosin raja ja silloin ajatellaan sikiön riskien olevan selvästi koholla. Kuitenkin usein vasta >50 ja varsinkin >100 -luokkaa olevia arvoja pidetään vaarallisina ja aikaisempaa synnytystä puoltavina.</li>
+<li>Ei yleensä tarvita päivystyslähetettä, vaikka sappihapot olisivat >40, toisin kuin alla olevassa algoritmissa ohjeistetaan. Äiti kyllä pääsee nopeasti hoitoon, vaikka tekisikin 1-7vrk lähetteen, jos sappihapot ovat merkittävästi koholla. Ehkä arvoa 100 ympäröivät arvot voi lähettää päivystyksellisesti.</li>
+
+---
+
+Mikäli sappihappoarvot ovat kohonneet, aloitetaan **ESH:ssa ursodeoksikoolihappolääkitys** (UDCA; kauppanimellä Adursal). 
+
+<li>Väsyttävä antihistamiini kyllä usein samalla unilääkkeeksi. **Antihistamiinilääkitystä** käytetään oireenmukaisena hillitsemään kutinaa (sinänsä voi määrätä jo ennen ESH:oon pääsyä). Ihon kutinaa voidaan hillitä myös **viilentävällä mentholivoiteella**</li>
+<li>UDCA-hoito syrjäyttää sapessa endogeenisia sappihappoja ja korjaa toksisempia suurentuneita maksaentsyymiarvoja ja bilirubiinipitoisuuksia kaikissa maksansisäisissä kolestaasitiloissa. Se saattaa suojata myös maksasoluja ja sikiötä sappihappojen toksisilta vaikutuksilta ja vaikuttaa sappihappojen kuljetukseen istukassa.</li>
+
+---
+
+Sinänsä osastohoidosta ei ole merkittävää hyötyä sikiön turvallisuuden kannalta (äkkikuolema voi tapahtua monitoroinnista huolimatta), vaikka joskus osastohoitoonkin päädytään vaikeissa tapauksissa. Usein riittää avohoidollinen seuranta, jossa äidit käyvät KTG-seurannoissa ja seuraavat sikiön liikkeitä kotona. Sappihappo- ja maksaentsyymiarvoja voidaan seurata myös. Äidin vointia tarkkaillaan kyselemällä kutinasta ja sen esiintymispaikoista sekä yleisesti oireista, jotka odottava äiti kokee normaalista poikkeaviksi.
+
+---
+
+Synnytys indusoidaan usein 1-2vk ennen laskettua aikaa (sikiökuolemariskin takia), varsinkin jos korkeimmat mitatut sappihappoarvot ovat >40 ja jopa aikaisemmin, jos vielä korkeammat.
+
+<li>Kutina helpottaa 1-2pv synnytyksestä ja labra-arvot normalisoituvat 2vk:ssa</li>
+
+---
+
+Hepatogestoosi saattaa liittyä lisääntyneeseen maksa- tai sappiteiden sairausriskiin, joten lab voi kontrolloida jälkitarkastuksessa (ALAT) 6-12vk kuluttua synnytyksestä. Mikäli arvot ovat edelleen koholla, jatkotutkimukset ovat aiheellisia.
+
+<li>Tila toistuu seuraavissa raskauksissa eri lähteiden mukaan 40-90 %:lla odottajista. Tämän vuoksi sappihappoarvoja suositellaan seuraamaan harvakseltaan raskausviikolta 32 alkaen</li>
+<li>Raskaushepatoosin sairastaneet voivat käyttää nykyisiä matalahormonisia raskaudenehkäisyvalmisteita ja vaihdevuosien hormonihoitoa.</li>
+
+![](images/hepatogestoosialgo.png)
+  </div>
+</div>
+
+## Lihavuuden vaikutus lapsettomuuteen ja raskauteen
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Naisella lihavuus voi helposti aiheuttaa **ovulaatiohäiriön (anovulaatio).** Hyperinsulinemia ja vapaiden androgeenien lisääntyminen (SHBG laskee), perifeerinen estrogeeni (rasvakudoksessa aromatisaatio) ja leptiinin muutokset häiritsevät hypotalamus-aivolisäke-munasarja-akselia. Yhteys PCOS:aan on vahva.
+
+<li>Raskaaksi tulo kestää kauemmin ja hedelmällisyys on heikentynyt jo BMI:n ollessa yli 30. Jo 5-10 % painonlasku usein auttaa ovulaation palauttamisessa ja parantaa raskaaksi tulon ja hoitojen tulosta. Lihavuusleikkauksen jälkeen raskautta suositellaan odottamaan 12-18 kuukautta.</li>
+<li>Hedelmöityshoitojen teho on heikompi: tarvitaan enemmän lääkitystä, munasolujen laatu ja istutus ovat heikompia ja lapsen syntymän todennäköisyys on pienempi.</li>
+<li>Keskenmenoriski on suurentunut</li>
+
+---
+
+Rajusti ylipainoisilla miehillä estrogeenipitoisuus on suurempi, ja tällöin sperman laatu voi heikentyä sekä seksuaalitoiminnan häiriöt lisääntyvät.
+
+---
+
+**Raskaudessa ilmenevät riskit:**
+
+<li>Raskausdiabetes, raskaushypertensio, pre-eklampsia</li>
+<li>Laskimotukos, uniapnea ja infektiot</li>
+<li>Vaikeampi ultraäänitutkimus, synnytyksen käynnistyksen epäonnistuminen, pitkittynyt synnytys, keisarinleikkaus ja sen komplikaatiot (haavainfektio, verenvuoto), runsas synnytysvuoto ja anestesian vaikeudet</li>
+<li>Imetyksen vaikeudet ja synnytyksen jälkeinen masennus</li>
+<li>Sikiön makrosomia ja hartiadystokia, ennenaikainen synnytys (usein lääketieteellisistä syistä) ja kohtukuolema</li>
+<li>Vastasyntyneen hypoglykemia ja lapsen myöhempi lihavuus- ja aineenvaihduntasairauksien riski</li>
+<li>Epämuodostumat (hermostoputken sulkeutumishäiriöt, sydänviat, huulihalkio)</li>
+
+
+  </div>
+</div>
+
+## Munasarjatuumorit
+
+- a. Toiminnalliset kystat, mitä on
+- b. Miten tunnistat uä malignin kasvaimen
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+Toiminnalliset munasarjakystat ovat yleisin munasarjakystien tyyppi ja ne tarkoittavat kystia (>3cm nesterakkuloita), jotka syntyvät normaalin kuukautiskierron toiminnan häiriintyessä. Ne eivät ole kasvaimia, vaan follikkelin tai keltarauhasen liiallista kasvua tai nesteen kertymistä. Ne johtuvat siis munasarjan hormonaalisesta toiminnasta eli kierron vaiheista.
+
+<li>Follikkelikysta = follikkeli ei puhkea ovulaatiossa tai ei surkastu normaalisti, vaan jää nesteen täyttämäksi. Yleensä halkaisija on 3-8 cm</li>
+<li>Keltarauhaskysta = ovulaation jälkeen keltarauhanen kasvaa kystaksi tai siihen vuotaa verta (hemorraginen kysta). Se voi aiheuttaa kipua ja harvoin vuotaa vatsaonteloon</li>
+<li>Teekaluteiinikysta = harvinaisempi. Syynä on korkea hCG- tai gonadotropiinipitoisuus (esim. molaraskaus, ovulaation induktio), ja kystat ovat usein molemminpuolisia</li>
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Jos kohdun vieressä tuntuu resistenssi, se pitää selvittää kaikututkimuksella. Munasarjamuutoksen koko, ulkonäkö, siitä mahdollisesti aiheutuvat oireet ja potilaan ikä vaikuttavat olennaisesti jatkohoitoon
+
+Pahanlaatuisuuteen viittaa UÄ:ssä mm. 
+
+<li>Kiinteät komponentit, nodulaarisuus/papillarisuus</li>
+<li>Dopplervirtausta kiinteissä komponenteissa</li>
+<li>Väliseinien paksuus yli 2-3mm</li>
+<li>Askites</li>
+<li>Yli 2x suurempi munasarjojen kokoero</li>
+
+
+![](images/munasarjamaligniteettiua.png)
+![](images/iota.png)
+![](images/iotarules.png)
+  </div>
+</div>
+
+##  Hormonaalinen ehkäisy {#Hormonaalinen-ehkaisy}
+
+- a. Miten eri hormonaaliset ehkäisymenetelmät toimii, mihin perustuu
+- b. Nimeä 3 progesteronia, 3 estrogeenia
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+**Yhdistelmäehkäisy** eli estrogeeni+progestiini (e-pilleri, ehkäisylaastari, ehkäisyrengas); estrogeeniosan tärkein tehtävä on vuotokontrollin parantaminen
+
+<li>Ovulaation estyminen</li>
+  <ul>
+    <li>Progestiini ja estrogeeni inhiboivat FSH:n ja varsinkin LH:n eritystä ja siten estävät follikkelin kehitystä ja LH-piikinkin, joka laukaisisi ovulaation.</li>
+    <li>Hypotalamuksessa on siis PR- ja ER-reseptoreita -> GnRH:n erityksen negatiivinen palautesäätely -> GnRH:n eritys vähenee ja siten FSH:n ja LH:n eritys vähenee</li>
+  </ul>
+<li>Progestiiniosa paksuuntaa kohdunkaulan limaa, jolloin siittiöiden kulku synnytinelimissä vaikeutuu tai estyy. Lisäksi se ohentaa kohdun limakalvoa ja muuttaa munanjohtimien värekarvatoimintaa. Kohdun limakalvon muutokset estävät mahdollisen alkion kiinnittymisen</li>
+
+---
+
+**Progestiiniehkäisy** (minipillerit, hormonikierukka, ehkäisyimplantti, ehkäisyinjektio). Progestiinivalmisteet ehkäisevät raskautta useammalla mekanismilla:
+
+<li>Kaikilla valmisteilla: Kohdunkaulan liman tihentyminen -> siittiöiden kulku synnytinelimissä vaikeutuu tai estyy</li>
+<li>Kaikilla valmisteilla vähämerkityksellisenä mekanismina: Munanjohtimien värekarvatoiminnan muuttuminen</li>
+<li>Vaihtelevasti eri valmisteilla (ainakin desogestreeli- ja drospirenonitabletit vaikuttavat näin ja varsinkin myös ehkäisykapseli; joskus myös kierukoilla): Estävät ovulaatiota</li>
+<li>Varsinkin hormonikierukoissa (tehokas paikallinen vaikutus), mutta myös muissakin valmisteissa: Endometrium ohenee -> estää mahdollisen alkion kiinnittymisen</li>
+
+---
+
+Sinänsä myös jälkiehkäisy voidaan laskea ehkäisykeinoksi; mahdollisia keinoja ovat hormonaalinen jälkiehkäisy ja kuparikierukka 
+
+<li>Hormonaalisesta jälkiehkäisystä käytetään levonorgestreeli (progestiini) 1.5mg tabletti (esim. NorLevo; enintään 72 tunnin (3 vrk) kuluessa suojaamattomasta yhdynnästä) tai ulipristaaliasetaatti (selektiivinen progesteronireseptorin modulaattori (SPRM)) 30mg tabletti (esim. EllaOne; enintään 120 tunnin (5 vrk) kuluessa suojaamattomasta yhdynnästä)</li>
+<li>Jälkiehkäisyllä pyritään estämään ovulaatio tai alkion kiinnittyminen kohtuun. Jos alkio on jo kiinnittynyt, mikään jälkiehkäisymenetelmä ei keskeytä raskautta.</li>
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Progestiineja: esim. levonorgestreeli, desogestreeli ja drospirenoni 
+
+Estrogeeneja: Synteettinen etinyyliestradioli (EE), estradiolivaleraatti (EV), estetroli (E4)
+
+---
+
+![](images/ye.png)
+![](images/progestiinit.png)
+
+  </div>
+</div>
+
+## Selitä lyhyesti {#Lyhyesti-selita}
+
+- a. Pre-eklampsian diagnostiset kriteerit
+- b. Magnesiumsulfaatti raskaana olevan hoidossa
+- c. Synnytyksen määritelmä
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+Karkeasti voi ajatella, että **pre-eklampsia = hypertensio raskausviikon 20+0 jälkeen ja jokin pääte-elinvaurio**
+
+---
+
+Pre-eklampsian (vanha suomenkielinen nimi on raskausmyrkytys tai raskaustoksemia) tarkempi määritelmä on **raskausviikon 20+0 jälkeen ilmenevä verenpaineen nousu (systolinen verenpaine ≥ 140 mmHg tai diastolinen verenpaine ≥ 90 mmHg) ja proteinuria tai proteinurian puuttuessa ainakin yksi seuraavista: trombosytopenia, maksan transaminaasipitoisuuden suureneminen, kreatiniinipitoisuuden suureneminen, neurologiset oireet (esim. päänsärky, näköhäiriöt) tai sikiön kasvunhidastuma.**
+
+Jos raskaana olevalla naisella todetaan kohonnut verenpaine >H20, niin pre-eklampsiaa ei voida sulkea pois ilman laboratoriokokeita, joilla poissuljetaan äidin jonkin muun elimen toimintahäiriö.
+
+---
+
+On tärkeää erottaa krooninen verenpainetauti raskaudenaikaisesta verenpaineen noususta ja pre-eklampsiasta
+
+<li>Krooninen verenpainetauti: systolinen verenpaine on ≥ 140 mmHg tai diastolinen verenpaine ≥ 90 mmHg tai käytössä on verenpainelääkitys ennen raskausviikkoa 20+0. Aikaisempi verenpainetauti on kylläkin merkittävä riskitekijä (5-10x) pre-eklampsialle ja onkin termi liitännäispre-eklampsia, joka tarkoittaa, että verenpainetautia sairastavalle ilmaantuu pre-eklampsia</li>
+<li>Normaalissa raskaudessa systolinen verenpaine pysyy suurimman osan ajasta vähän raskautta edeltävän tason alapuolella. Loppuraskaudesta verenpaine alkaa yleensä nousta vähitellen takaisin kohti raskautta edeltävää normaalia tasoa. Voi nousta aikaisempaa korkeammallekkin (gestationaalinen verenpainetauti)</li>
+<li>Pre-eklampsia ilmenee useimmiten myöhäisillä viikoilla, vaikka määritelmällisesti voikin alkaa rv 20 lähtien. Varhain alkava pre-eklampsia: diagnoosi tai synnytys ennen raskausviikkoa 34+0 ja myöhään alkava pre-eklampsia: diagnoosi tai synnytys 34+0 raskausviikolla tai sen jälkeen</li>
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Pre-eklampsiassa voidaan vaikea-asteisissa tapauksissa aloittaa magnesiumsulfaatti-infuusio **estämään eklampsiaa** (eli pre-eklampsiaan liittyvää kouristuskohtausta). Annetaan 5g hidas iv-bolus ja sen jälkeen jatkuva 2g/h infuusio. Seurataan refleksejä, hengitystä, verenpainetta ja virtsantuloa. Jatkuu n. 1vrk synnytyksen jälkeen.
+
+Magnesiumsulfaatti on myös **jo kehittyneen eklampsian ensisijainen hoito.** Se voidaan aloittaa jo ensihoidossa. Jos magnesiumsulfaattia ei heti ole saatavilla, ensihoidoksi voidaan antaa normaalin epileptisen kohtauksen hoidon mukaisesti intranasaalisesti tai bukkaalisesti midatsolaamia tai rektiolina diatsepaamia.
+
+Magnesiumsulfaattia käytetään myös **uhkaavassa ennenaikaisessa synnytyksessä (toimii sikiön neuroprotektiona);** käytetään ennen raskausviikkoa 32 sikiön CP-vammariskin pienentämiseksi. 
+
+---
+
+Vaikutus todennäköisesti perustuu useaan mekanismiin. Magnesium estää kalsiumin virtausta soluihin ja salpaa NMDA-reseptoria -> aivosolujen herkkyys ja kouristuskynnys pienenevät. On myös vasodilataattori -> aivojen verisuonten spasmi ja iskemia vähenevät, ja autoregulaation häiriö lievittyy (myös verenpaine voi hieman laskea). Endoteelin toiminnan paraneminen: prostasykliinin tuotanto lisääntyy, endoteliini-1 vähenee ja veri-aivoesteen läpäisevyys pienenee, jolloin aivoturvotuksen riski vähenee. 
+
+Kontraindikaatioita ovat myastenia gravis ja merkittävä oliguria (< 30ml/h). Magnesiumsulfaatin ja kalsiumkanavan salpaajan yhteiskäytössä on noudattava varovaisuutta (hypotoniariski).
+
+![](images/mgso4.png)
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+
+Kansainvälisen määritelmän mukaan kyseessä on synnytys, kun raskaus on kestänyt vähintään 22 viikkoa tai kun sikiö painaa vähintään 500 grammaa.
+
+*22 - 23+6 viikolla Valviran luvalla tehty keskeytys ei ole synnytys
+
+  </div>
+</div>
+
+## Mikä on myooma, kuinka yleinen se on? Kerro kolme asiaa/tekijää mitkä vaikuttavat sen kasvuun. {#Myooma-mika-on}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Myooma (uterine fibroid, leiomyooma) on **kohtulihaksen hyvänlaatuinen kasvain.** 
+
+**Todella yleisiä -- naisten yleisin hyvänlaatuinen kasvain; arviolta jopa kahdelle kolmesta naisesta** kehittyy myooma 50. ikävuoteen mennessä, ja noin joka kymmenennellä naisella todetaan myooma alkuraskauden ultraäänitutkimuksessa. Usein kohdussa todetaan useita myoomia.
+
+---
+
+Sukuhormonit säätelevät myoomien kasvua, ja myoomissa on sekä estrogeeni- että progesteronireseptoreja. Estrogeeni lisää myoomien kasvua, mutta progesteroni voi joko stimuloida tai estää kasvua riippuen kasvutekijöiden vaikutuksesta -- yleensä stimuloi. 
+
+Jokaisella myoomalla on sille tyypillinen kasvu- ja käyttäytymistapa, jota on hankala ennustaa. Jotkut myoomat ovat suuria tai kasvavat nopeasti, ja jotkut pysyvät samanlaisina pitkiä aikoja. 
+
+<li>Usein on tyypillistä, että **raskauden aikana (hormonitasot korkealla) voi kasvaa nopeastikin** ja jopa mennä nekroosiin, jolloin ilmenee kovaa kipua (tavallisesti ei tarvitse leikkaushoitoa, vain kipuhoito tarpeellinen). Myoomat kuitenkin oireilevat harvoin raskausaikana.</li>
+<li>**Lähes poikkeuksetta myoomat pienenevät vaihdevuosi-iän jälkeen (hormonitasot laskevat).** Hormonikorvaushoito voi kkylläkin ylläpitää myoomaa vaihdevuosien jälkeenkin.</li>
+<li>**Ylipaino altistaa myoomien kasvulle,** koska rasvakudoksen kautta estrogeenialtistus lisääntyy.</li>
+<li>Tietysti myös mm. perimä, rotu, aikainen kuukautisten alkamisikä ja synnyttämättömyys voivat olla riskitekijöitä</li>
+  <ul>
+    <li>Lukuisten ja isojen yleensä nuorena ilmaantuvien myoomien taustalla voi joskus olla myös periytyvä leiomyomatoosi ja munuaissyöpäsyndrooma (HLRCC), joka aiheutuu fumaraasigeenin mutaatiosta. Tähän harvinaiseen oireyhtymään liittyy myoomien muodostumisen lisäksi myös kuusinkertaisesti kasvanut munuaissyövän riski</li>
+  </ul>
+
+  </div>
+</div>
+
+
+## 55v nainen, toteat vastaanotolla laskeuman. Mihin kiinnität huomiota anamneesissa? Miten/mitä tutkit? {#Laskeuma-todetaan-55}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+**Laskeumat ovat synnytyskanavaan ja siitä ulos pullistuvia muutoksia, ns. gynekologisia tyriä.** Lantionpohjan pettäessä ne työntyvät pois paikaltaan. Pullistuma voi olla
+
+<li>emättimen etuseinämässä (kystoseele)</li>
+<li>emättimen takaseinässä (rektoseele) tai</li>
+<li>emättimen keskiosassa (kohdun tai kohdunpoiston jälkeen emättimen pohjan laskeuma tai enteroseele).</li>
+<li>Usein potilaalla on em. laskeumien yhdistelmä. Gynekologiseen laskeumaan saattaa liittyä myös rektumprolapsi</li>
+
+---
+
+Anamneesissa voi kiinnittäää huomioita mm. **altistaviin tekijöihin sekä oireisiin:**
+
+<li>Etiologia</li>
+  <ul>
+    <li>Ikääntyminen altistaa laskeumille. Valtaosa todetaankin postmenopausaalisilla naisilla. Estrogeenierityksen väheneminen vaihdevuosi-iässä heikentää sidekudosten, limakalvojen ja lihasten verenkiertoa ja kuntoa, jolloin niiden kyky pitää synnytinelimiä paikallaan heikkenee. -> voi siis kysellä esim. onko menopaussi jo ollut ja onko mitään hormonivalmisteita ollut käytössä.</li>
+    <li>Täysiaikainen raskaus lisää synnytystavasta riippumatta laskeuman kehittymisen riskiä.</li>
+    <li>Myös monisikiöraskaus voi ylivenyttää lantionpohjaa, samoin raskas työ, krooninen yskä, ummetus, askites ja lantionpohjan isot kasvaimet.</li>
+    <li>Vatsaontelon painetta nostavat tekijät, kuten ylipaino, krooniset keuhkosairaudet ja fyysisesti hyvin raskas työ, altistavat laskeumalle</li>
+    <li>Jos laskeuma on ollut jo pitkään, niin voi olla jopa synnynnäistä lantionpohjan sidekudosrakenteiden heikkoutta. N. 5 %:lla laskeuma aiheutuu lantionpohjan sidekudosrakenteen synnynnäisestä heikkoudesta, joka aiheuttaa joskus kohdun laskeuman jopa varsin nuorille synnyttämättömille naisille.</li>
+  </ul>
+<li>Oireet</li>
+  <ul>
+    <li>Ylipäätään: millaisia oireita, missä tilanteessa/koko ajan, kauanko ollut oireita, millaista suolen/rakon toiminta, onko limakalvo-oireita, **mitä potilas toivoo hoidolta?**</li>
+    <li>Alkuvaiheessa alavatsalla on pullistuman tai painon tunnetta, joka pahenee iltaa kohti ja helpottaa potilaan mentyä makuulle.</li>
+    <li>Hoitoon hakeudutaan usein silloin, kun pullistuma tuntuu tai näkyy emättimestä ulos. Tässä vaiheessa potilaalla on yleensä myös muita oireita. Tyypillisimpiä ovat vaikeudet rakon tyhjentämisessä (voi myös johtaa pakkoinkontinenssiin ja jopa toistuviin virtsatietulehduksiin). Lisäksi potilaalla voi olla yhdyntävaikeuksia ja suolen tyhjentämisvaikeuksia (jotkut joutuvat jopa digitoimaan eli painamalla auttaa suonta tyhjentymään).</li>
+    <li>Itse laskeuman tyyppioire ei ole ponnistuvirtsankarkailu, mutta siitäkin kyllä tulee kysellä, koska lantionpohjan heikkous aiheuttaa stress-inkontinenssia.</li>
+  </ul>
+
+---
+
+**Diagnoosi ja tutkiminen:**
+
+<li>Yleistila, BMI</li>
+<li>Gynekologinen tutkimus ja limakalvojen kunto</li>
+  <ul>
+    <li>Laskeuman eri tyypit ja niiden vaikeusaste arvioidaan sekä levossa että ponnistuksessa gynekologisessa tutkimusasennossa. Virtsarakon ja peräsuolen tulisi olla tyhjiä. Kannattaa pyytää potilasta ponnistamaan ennen kuin laittaa spekulan ja kohottajan emättimeen</li>
+       <ul>
+         <li>Mikä kohta laskeutuu (etuseinä/takaseinä/kohtu tai pohjukka)?</li>
+         <li>Mihin asti laskeuma pullistuu (tuleeko jotain ulos emättimestä; suositeltavin tapa on kuvata laskeuman asema suhteessa emättimen ulkosuuhun: 2 cm emättimen sisäpuolella oleva esim. kohdun napukka saa arvon –2 ja 1 cm:n emättimen ulkopuolelle tuleva saa arvon +1. Laskeuman aste määritetään erikseen emättimen etu- ja takaseinälle sekä keskiosalle.</li>
+      </ul>
+    <li>Yskäisytesti vapaasti ja pullistuman reponoinnin jälkeen</li>
+    <li>Tuseerausta ei sinänsä aina tarvita, mutta rektoseelen kokoa voidaan arvioida peräsuolen kautta tuseeraamalla. Emättimen ja peräsuolen kautta yhtä aikaa tutkimalla voidaan selvittää mahdollisen enteroseelen olemassaolo. Potilaan ponnistaessa enteroseele tuntuu tällöin emättimen kautta.</li>
+    <li>Tutkimuksessa voi arvioida lantionpohjan lihasvoimaa (sormitesti) (ja peräaukon sulkijalihaksen toimintaa)</li>
+  </ul>
+
+---
+
+Hoidosta nopeasti: 
+
+<li>Oireettomat laskeumat eivät sinänsä tarvitse hoitoa</li>
+  <ul>
+    <li>Tutkimuksessa voi arvioida lantionpohjan lihasvoimaa (sormitesti) (ja peräaukon sulkijalihaksen toimintaa)</li>
+  </ul>
+<li>Konservatiivinen hoito:</li>
+  <ul>
+    <li>Emättimeen asetettavat apuvälineet (esim. laskeumarenkaat ja -kuutiot) helpottavat osalla potilaista oireita, ja kirurgiselta hoidolta voidaan välttyä. Paikallinen estrogeenihoito helpottaa limakalvon ärsytysoireita. Paikallishoito on erityisen tärkeää laskeumarengasta käyttävillä.</li>
+    <li>Lantionpohjan lihasvoimistelulla saatetaan helpottaa oireita. Fysioterapeutin ohjaus tehostaa hoidon toteuttamista.</li>
+    <li>Laihdutus ja ummetuksen hoito usein aiheellista. Samoin kroonisen yskän hoito.</li>
+    <li>Lieväasteisissa muutoksissa em. hoidot helpottavat oireita, ja potilas voi jopa välttyä leikkaukselta.</li>
+    <li>Synnytyksen jälkitarkastuksessa tulee neuvoa lihasvoimistelu, koska sillä näyttäisi olevan laskeuman syntyä estävä vaikutus.</li>
+  </ul>
+<li>Kirurginen hoito:</li>
+  <ul>
+    <li>Toteutetaan, jos todetaan selvä laskeuma JA oireet haittaavat jokapäiväistä elämää</li>
+    <li>Leikkaus tai leikkaukset tehdään emättimen kautta tai vatsaontelon tähystyksessä. Emättimen kautta tehtävissä leikkauksissa keinomateriaalien käyttöön tulee suhtautua varauksella -- verkkojen käyttö on vähentynyt niihin liittyneiden ongelmien takia. </li>
+    <li>Leikkaushoitoon lähdetään yleensä vasta, kun lapsiluku on täynnä. Laskeuman korjauksen yhteydessä saatetaan tehdä vaginaalinen hysterektomia, joka ei kuitenkaan laskeuman korjaamisen kannalta ole välttämätön. Poikkeustapauksissa voidaan leikkaus tehdä siten, että fertiliteetti säilyy.</li>
+    <li>Ensisijaisia leikkauksia ovat KA (kolporraphia anterior; etuseinän korjaus pp:ssä), KP (takaseinän korjaus pp:ssä), vaginaalinen hysterektomia, Manchester (amputatio portionis + ka + kp), kolpokleisis (emättimen sulkeminen) ja perinoplastia (välilihan korjaus).</li>
+    <li>Laskeumakirurgian tavoitteena on parantaa elämänlaatua. Tämän takia on hyvä ennen leikkausta tiedustella tarkkaan potilaan oireet ja odotukset leikkauksen suhteen ja leikkauksen jälkeen selvittää, ovatko tavoitteet toteutuneet. Hankalimmissa tilanteissa on syytä tehdä jo ennen leikkausta yhteistyötä muiden erikoisalojen asiantuntijoiden, kuten peräsuolikirurgien, kanssa.</li>
+  </ul>
+
+  </div>
+</div>
+
+## Jälkitarkastuskysymys, G3P2 alatiesynnytys 4,1kg poika taustalla sektio pt, 2. Asteen repeämä, vuoto 700ml, ruokavaliohoitoinen GDM, BMI ennen raskautta 28, nyt pika-Hb 115, stix puhdas. Mitä teet jälkitarkastuksessa, mihin kiinnität huomiota tutkittaessa, ohjelmoitko jatkoja? {#Jalkitarkastus-g3p2}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Lievästi matala Hb, aikaisempi repeämä ja jokseenkin merkittävä vuotomäärä synnytyksessä (500ml on normaalin yläraja alatiesynnytyksessä ja 1000ml sektiossa). 
+
+---
+
+**Anamneesi:** 
+
+<li>Keskusteluaiheena on **synnyttäneen ja koko perheen fyysinen ja psyykkinen vointi.** Mieliala ja kokemukset raskaudesta sekä synnytyksestä ovat keskeisiä keskusteluaiheita. Muita keskusteluteemoja ovat vanhemmuus, parisuhde ja varhainen vuorovaikutus sekä perheen tukiverkosto. Tarkastuksessa pyritään arvioimaan vanhempien jaksamista sekä sitä, miten imetys ja vauvanhoito ovat lähteneet liikkeelle. Myös mielialaa ja masennuksen merkkejä kartoitetaan (EPDS-seula). Keskustelua käydään myös perheen mahdollisten muiden lasten suhtautumisesta vastasyntyneeseen. _Synnytyksen jälkitarkastuksen lähtökohtana ovat siis naisen ja hänen perheensä kokonaistilanteen arviointi._</li>
+<li>Imetys: sujuminen, rintaongelmat</li>
+<li>Ehkäisy: tarve ja toiveet; ovatko yhdynnät alkaneet</li>
+<li>Jälkivuoto, onko loppunut</li>
+<li>Synnytyskokemus: tarvittaessa läpikäynti</li>
+<li>Muut oireet (esim. onko anemian oireita, onko ollut muuta verenvuotoa, virtsa- tai ulosteinkontinenssia) ja taustaa (esim. miten nyt syö, onko lääkkeitä, pitkäaikaissairauksia yms)</li>
+
+---
+
+**Tutkimukset:**
+
+<li>Yleistila: paino ja BMI, verenpaine. Pika-Hb 115 g/l on lievästi matala (merkittävämpää vuotoa synnytyksessä; synnytyksen jälkeen viitealue palaa nopeasti normaalirajoihin eli alle 117 naisilla), joten tarkista ferritiini+tfr ja hoida raudanpuute rautalääkityksellä (esim. 100 mg Fe oraalisesti joka toinen päivä) 3 kuukauden ajan. </li>
+<li>Virtsan stiksi: puhdas (ei proteinuriaa tai glukosuriaa)</li>
+<li>Status: vatsa (arvet, vatsalihasten erkaantuma), spekulatutkimus (repeämäarven paraneminen, emättimen limakalvo, kohdunsuu), bimanuaalinen tutkimus (kohdun koko ja arkuus, adnexa), lantionpohjan lihasten voima ja laskeumat. Rinnat voi myös palpoida.</li>
+  <ul>
+    <li>Toisen asteen repeämä tarkoittaa, että vaurio ulottuu limakalvon ja ihon lisäksi välilihan lihaksiin, mutta peräaukon sulkijalihas säilyy ehjänä. Tämä on tyypillisin korjausta vaativa repeämä (yleensä kätilö ompelee 1. ja 2. asteen repeämät).</li>
+    <li>Synnytysrepeämät jaotellaan WHO:n luokituksen mukaan neljään asteeseen</li>
+       <ul>
+         <li>Ensimmäisen asteen repeämä: Vaurio rajoittuu välilihan ihoon tai emättimen limakalvoon. Nämä ovat pinnallisia vaurioita, joiden ennuste on erinomainen ilman suurempia toimenpiteitä.</li>
+         <li>Toisen asteen repeämä: Vaurio ulottuu limakalvon ja ihon lisäksi välilihan lihaksiin, mutta peräaukon sulkijalihas säilyy ehjänä. Tämä on tyypillisin korjausta vaativa repeämä.</li>
+         <li>Kolmannen asteen repeämä (OASIS, Obstetric Anal Sphincter Injury): Vaurio ulottuu peräaukon sulkijalihakseen (sphincter ani). Luokka jaetaan alaluokkiin (3a, 3b, 3c) sen mukaan, onko vaurioitunut ulompi sulkijalihas osittain (3a) tai yli 50-prosenttisesti (3b) tai ulottuuko vaurio myös sisempään sulkijalihakseen (3c).</li>
+         <li>Neljännen asteen repeämä: Vakavin muoto, jossa sulkijalihasvaurion lisäksi peräsuolen seinämä tai limakalvo on rikkoutunut. Tämä vaatii korjauksen leikkaussalissa.</li>
+      </ul>
+    <li>Repeämät (varsinkin 1-2) paranevat yleensä nopeasti, 3-4 voi kestää vähän pidempään (viikkoja)</li>
+  </ul>
+
+---
+
+Jatkot: 
+
+<li>Anemian hoidosta jatkot: PVKT+retik+ferrit+tfr esim. 3kk kuluttua. Tyypillisesti rautahoitoa jatketaan vielä 3 kk sen jälkeen, kun Hb on normaalistunut -> rautavarastot täyteet eli yhteensä hoito n. 4-6kk</li>
+<li>GDM: sokerirasitus (OGTT)</li>
+  <ul>
+    <li>Kaikille raskaudiabeetikoille tehdään synnytyksen jälkeen glukoosirasituskoe (OGTT) kontrollimielessä. Jos ei ollut lääkehoitoa raskausdiabetekseen, niin se tehdään n. vuoden kuluttua synnytyksestä (voi tehdä esim. lapsen 8-kuukautisterveystarkastuksen yhteydessä). Jos taas olisi saanut lääkehoitoa (metformiini, diabetes), niin tarkastus olisi 6-12vk kuluttua synnytyksestä (eli esim. jälkitarkastuksen yhteydessä).</li>
+  </ul>
+<li>Ehkäisy: Kysytään tarvetta ja mietitään sopiva valmiste. Yhdistelmäehkäisy ei ole soveltuva 3kk synnytyksestä tukosriskin takia. Raskauksien välillä on yleensä suositeltavaa pitää 1,5–2 vuoden (18–24 kuukauden) tauko synnytyksestä uuden raskauden alkamiseen, joten ehkäisy on usein tarpeen.</li>
+<li>Lantionpohjaharjoittelun ohjeistaminen ja fysioterapia tarvittaessa</li>
+<li>Seuraava raskaus: neuvonta (varhainen sokerirasitus, ASA:n tarpeen arvioiminen, ja alustavasti jo synnytystavasta keskustelu)</li>
+<li>Muuta: esim. kohdunkaulan seulonta ajan tasalla?</li>
+
+  </div>
+</div>
+
+## Terveyskeskuksen keskiviikko-päivystykseen tulee terve 22-vuotias opiskelija hakemaan jälkiehkäisyä kondomin rikkouduttua lauantaina. {#Jalkiehkaisya-kondomi-rikkoutui}
+
+- a. Minkälaisia jälkiehkäisyvaihtoehtoja on olemassa ja vaativatko ne reseptejä?
+- b. Minkälaisen ajan kuluessa yhdynnästä nämä vaihtoehdot on käytettävä?
+- c. Mitä jälkiehkäisyä suosittelet potilaallesi ja miksi?
+- d. Miten potilas tietää, että jälkiehkäisy on onnistunut?
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+Käytössä on joko **hormonaalinen jälkiehkäisy tai kuparikierukka**  
+
+<li>Hormonaalisesta jälkiehkäisystä käytetään **levonorgestreeli 1.5mg tabletti (esim. NorLevo) tai ulipristaaliasetaatti 30mg tabletti (esim. EllaOne)**</li>
+<li>**Kuparikierukan asennus on sinänsä tehokkain** jälkiehkäisy (raskaus alkaa vain noin yhdellä 1 000 hoidetusta; vrt. levonorgestreeli 1-3% ja ulipristaaliasetaatti 2%)</li>
+
+---
+
+Valmisteet ovat saatavilla ohjausta edellyttävinä itsehoitovalmisteina apteekeista ilman ikärajaa; **ei tarvitse reseptiä,** mutta niitä on pyydettävä suoraan apteekin henkilökunnalta
+
+<li>Kun henkilö hakee jälkiehkäisyä, häntä ohjataan hakemaan myös pysyvää ehkäisyä ja käyttämään kondomia lisäehkäisynä seuraaviin kuukautisiin asti</li>
+<li>Raiskaus-, huume- ja alkoholimyrkytyspotilaiden jälkiehkäisystä huolehtii hoitava yksikkö. Potilas ei itse aina kykene arvioimaan jälkiehkäisyn tarvetta, joten terveydenhuollon ammattilaisten on otettava asia aktiivisesti esille</li>
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Jälkiehkäisy on sitä tehokkaampi, mitä nopeammin suojaamattoman yhdynnän jälkeen (varsinkin alle 12h sisällä) se otetaan käyttöön, mutta **levonorgestreelin aikaikkuna 72h, ulipristaali 120h ja kuparikierukka 120h.**
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+
+Yhdynnästä on kulunut noin 4 vuorokautta (lauantaista keskiviikkoon), joten LNG ei enää riitä. Voidaan suositella ulipristaaliasetaattia tai kuparikierukkaa (kuparikierukka on tehokkain ja voi sinänsä toimia myös pitkäaikaisena ehkäisynä, jos sen jättää paikalleen). 
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="d"
+          data-hide-label="d - Piilota vastaus">
+    d
+  </button>
+  <div class="solution-content">
+
+Jälkiehkäisyn onnistumisen tuntee siitä, että seuraavat kuukautiset tapahtuvat. Mikäli kuukautisvuoto myöhästyy yli viikon odotetusta ajankohdasta, on syytä tehdä raskaustesti.
+
+  </div>
+</div>
+
+## Pieniä kysymyksiä, piti selittää mikä on tai mihin käytetään: {#Pienia-kysymyksia-selita}
+
+### EE2
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Etinyyliestradioli (EE tai EE2) on  synteettinen estrogeeni, jota käytetään varsinkin yhdistelmäehkäisyvalmisteissa (e-pillerit, laastari, rengas).
+  </div>
+</div>
+
+### Emättimen dysbioosi {#Emattimen-dysbioosi}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Emättimen normaalin mikrobiston (laktobasillien) tasapainon häiriö, esimerkiksi bakteerivaginoosi tai aerobinen vaginiitti (AV, DIV). Oireina ovat vuoto ja haju, ja hoito on tilanteen mukaan metronidatsoli (bakteerivaginoosi; voi hoitaa myös dekvaliniumkloridilla) tai klindamysiini (DIV).
+  </div>
+</div>
+
+### Mola hydatidosa
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Rypäleraskaus (mola hydatidosa) on yleisin trofoblastisairaus. Munasolun hedelmöittää kaksi siittiötä ja maternaalinen DNA puuttuu. Istukkavillukset (istukan suonikalvon nukkalisäkkeitä) ovat turvonneet rypälemäisesti rakkuloiksi. Rypäleraskautta epäillään tavallisesti oireiden perusteella. Tavallisin oire on verinen emätinvuoto ja poikkeava kohdun kasvu. Vatsakipua voi esiintyä ja raskausoireet, kuten pahoinvointi, ovat voimakkaampia kuin normaalissa raskaudessa.
+
+Rypäleraskaus diagnosoidaan tavallisesti kohdun poikkeavan nopean kasvun, suuren istukkagonadotropiini (hCG) -pitoisuuden sekä tyypillisen ultraäänilöydöksen perusteella. Tavallisesti se päättyy keskenmenoon.
+
+---
+
+Rypäleraskauden hoito on kohdun imutyhjennys. Tällä tavoin on verenvuodon vaara vähäisin ja solunsalpaajahoitoa vaativan jälkihoidonkin todennäköisyys on pieni. Imutyhjennyksen jälkeen kohtu yleensä supistuu ja estää verenvuodon. Kohdunkaavinta tehdään, jos epäillään imutyhjennyksessä jääneen istukkakudosta kohtuun. Rypäleraskauden hoidon jälkeen on tarkka seuranta välttämätöntä mahdollisen toistuvan trofoblastitaudin havaitsemiseksi. Toistuvat hCG:n määritykset ovat tärkein seurantamenetelmä. Kohdun imutyhjennyksen jälkeen seerumin hCG-pitoisuus määritetään 1–2 viikon välein, kunnes arvo on normaali (< 5 ky/l). Sen jälkeen hCG-seurantaa jatketaan 1–2 kuukauden välein 6–12 kuukauden ajan. Suositus perustuu siihen, että istukkasyöpä kehittyy useimmiten noin kuuden kuukauden kuluessa kohdun imutyhjennyksen jälkeen.
+
+Kohdun tyhjennys ei riitä hoidoksi noin 8 %:ssa rypäleraskauksista. Tauti voi pysyä kohdussa tai lähettää etäpesäkkeitä, jolloin turvaudutaan solunsalpaajahoitoon.
+
+![](images/molarpreg.png)
+
+  </div>
+</div>
+
+### Mifepristoni
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+**Antiprogestiini (progesteronireseptorin salpaaja) -- käytetään lääkkeellisessa raskaudenkeskeytyksessä** yhdessä misoprostolin kanssa ja synnytyksen käynnistämisessä sikiön kuoltua kohdussakeskenmenon hoidossa 
+
+---
+
+Raskaudenkeskeytyksen kulku normaalisti: 
+
+<li>Ensimmäinen päivä, terveydenhuollon yksikössä</li>
+  <ul>
+    <li>Mifepristoni 200 mg suun kautta hoitohenkilökunnan läsnä ollessa</li>
+    <li>Rh-negatiiviselle anti-D-immunoglobuliiniprofylaksi, jos raskauden kesto on > 8 vk.</li>
+  </ul>
+<li>Kolmas päivä (vaihtoehtoina tarvittaessa 2.–4. päivä)</li>
+  <ul>
+    <li>Misoprostoli 0.8 mg (4 tablettia à 0.2 mg) laitetaan emättimeen, tai jos runsas vuoto on alkanut, kielen alle</li>
+    <li>Suurin osa abortoi 3–4 tunnin aikana</li>
+    <li>Kipulääkitys tarpeen mukaan paikallisen ohjeen mukaisesti</li>
+  </ul>
+<li>Misoprostolin voi ottaa kotona, jos raskaudenkesto on enintään 10+0 viikkoa ja nainen on täysi-ikäinen, terve ja omaa riittävän kielitaidon ymmärtääkseen ohjeita</li>
+<li>Jos kotihoidon kriteerit eivät täyty tai raskauden kesto on 10+1–12+0, annetaan misoprostoli polikliinisessä seurannassa (valvonta, lisälääkityksen tarpeen ja vuodon arvio) tai sairaalan osastolla</li>
+<li>Toisen trimesterin keskeytys tapahtuu osastoseurannassa, sillä moni tarvitsee toistuvia misoprostoli- ja kipulääkeannoksia</li>
+
+  </div>
+</div>
+
+### Minipillerit
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Pelkkää progestiinia sisältävät ehkäisypillerit (desogestreeli, drospirenoni, levonorgestreeli, noretisteroni).
+
+---
+
+**Yleisimmin käytetty minipilleri tällä hetkellä on Slinda,** joka on drospirenonivalmiste. Siinä on 4 lumetablettia (24+4) vuodon rytmittämiseksi, mutta kliinisen kokemuksen mukaan lumetabletit voidaan jättää ottamatta, mikä voi auttaa pääsemään vuodottomaksi. Voi ohjeistaa aloittamaan ensin 3 kk placeboilla ja sitten kokeilemaan ilman niitä pyrkien vuodottomuuteen. 
+<li>Vuotokontrolli parempi kuin desogestrelillä (aiemmin käytetin perusvaihtoehto; monelle vieläkin ihan ok). Vuodottomaksi voi tulla myös, vaikka syö lumepillerit.</li>
+<li>Antiandrogeeninen ja pitäisi olla aknea ajatellen parempi kuin androgeeniset valmisteet, mutta näppituntuma on, ettei tämäkään nyt aivan autuaaksi tekevä ole</li>
+
+  </div>
+</div>
+
+### Actinomyes
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Anaerobinen bakteeri, jota löytyy papanäytteestä usein kierukan käyttäjillä. Oireeton löydös ei vaadi hoitoa. Oireellisessa tai lantiotulehduksessa kierukka poistetaan ja annetaan penisilliiniä hoitona. 
+  </div>
+</div>
+
+### Hysteroskopia
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Hsc = **Kohdun ontelon tähystys,** jolla tutkitaan ja hoidetaan esimerkiksi polyyppeja, submukoosisia myoomia, väliseinää ja jääneitä kudoksia sekä otetaan koepaloja.
+
+![](images/hysteroscopy.png)
+  </div>
+</div>
+
+### Luteaalivaihe
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Luteaalivaihe (noin pv 15–28; yleensä kesto n. 12-16vrk, useimmiten 14vrk, pituus on aika vakio yksilöllä, kun taas follikulaarivaihe vaihtelee): follikkelin jäännöksestä muodostuu keltarauhanen, joka erittää progesteronia ja estradiolia. Vaiheen pituus on melko vakio, noin 14 vuorokautta. Jos raskautta ei synny, keltarauhanen surkastuu
+
+---
+
+Kuukautiskierto jaetaan munasarjojen toiminnan suhteen kolmeen vaiheeseen:
+
+<li>Kuukautiskierto jaetaan munasarjojen toiminnan suhteen kolmeen vaiheeseen:</li>
+  <ul>
+    <li>Follikulaarivaihe (noin pv 1–14; yleensä kesto n. 10-14pv) = follikkelit kasvavat FSH:n vaikutuksesta, johtofollikkeli valikoituu ja estradiolin eritys lisääntyy. Follikkelivaiheen vaihtelu on yleisin syy lyhyeen tai pitkään kiertoon – määrää kierron pituuden</li>
+    <li>Ovulaatio (noin pv 14): LH-piikki laukaisee kypsän follikkelin repeämisen ja munasolun vapautumisen</li>
+    <li>Luteaalivaihe (keltarauhasvaihe)</li>
+  </ul>
+<li>Voidaan myös jakaa kohdun limakalvon kierron suhteen seuraavasti:</li>
+  <ul>
+    <li>Kuukautiset (menstruaatio; n. 2-8pv, keskimäärin 5vrk) = limakalvon pintakerros irtoaa ja vuotaa, kun estrogeeni ja progesteroni laskevat</li>
+    <li>Proliferaatiovaihe (limakalvon kasvuvaihe, noin pv 5–14): estrogeeni saa limakalvon kasvamaan ja paksuuntumaan. Tämä vastaa munasarjan follikkelivaihetta</li>
+    <li>Sekretorinen vaihe (eritysvaihe, noin pv 15–28): progesteroni muuttaa limakalvon eritysrauhaset eritystoimintaan ja valmistaa sen alkion kiinnittymiseen. Tämä vastaa luteaalivaihetta</li>
+  </ul>
+
+![](images/kuukautiskierto2.png)
+  </div>
+</div>
+
+### Portion ektopia
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Ektopia = lieriöepiteeli työntyy tai ulottuu kohdunkaulan ulkosuun ulkopuolelle
+
+---
+
+Kohdunkaula koostuu histologisesti kahdesta histologisesta osasta: endocervix (lieriöepiteeli) ja ectocervix (levyepiteeli). Transformation zone tarkoittaa sitä aluetta, jossa kohdun limakalvon lieriöepiteeli muuttuu vaginan levyepiteeliksi -> skavokolumnaarinen junktioalue. Junktioalue voi olla portiolla näkyvissä ektopian (ektropion) takia. 
+
+Se on fysiologinen löydös nuorilla, ehkäisypillereiden käyttäjillä ja raskaana olevilla. Voi aiheuttaa lisääntynyttä vuotoa ja yhdyntävuotoa. Hoitoa tarvitaan vain oireisena.
+
+![](images/ektopia.png)
+  </div>
+</div>
+
+### Normaali periodi
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Kuukautiskierron normaali pituus (periodi, P) on 21-35 vuorokautta (tyypillisesti 28).
+
+---
+
+Vuoto (duraatio, D) taas kestää 2-8 vuorokautta (tyypillisesti 5) ja kuukautisvuodon määrä on 20-80 ml. Ovulaatio tapahtuu noin kierron puolivälissä (28vrk kierto -> 14. päivä)
+
+  </div>
+</div>
+
+## Oikein-väärin kysymyksiä {#ov-2024}
+
+### Potilaalla on todettu mola hydatidosa 8 kuukautta sitten. HCG normalisoitunut 2 kuukaudessa. Hän saa halutessaan alkaa yrittämään uutta raskautta heti. {#Han-saa}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      O
+      
+Rypäleraskauden jälkeen normaali raskaus ja synnytys ovat mahdolliset. Rypäleraskauden todennäköisyys seuraavissa raskauksissa on lisääntynyt. Yhden rypäleraskauden jälkeen on seuraavassa raskaudessa rypäleraskauden todennäköisyys noin 1,3 % ja kahden rypäleraskauden jälkeen 15,4 %. Seuraavan raskauden alussa onkin hyvä tehdä ultraäänitutkimus normaalin raskauden varmistamiseksi. Istukkasyövän riski sen sijaan ei kasva, vaikka rypäleraskaus toistuu.
+
+**Uutta raskautta saa yrittää vasta rypäleraskauden jälkeisen seuranta-ajan päätyttyä, joka kestää tyypillisesti 6 kuukautta sen jälkeen, kun veren istukkahormoni- eli hCG-pitoisuus on laskenut normaaliksi**
+
+_Tässä tapauksessa hCG normalisoitui 2 kuukaudessa, joten seuranta päättykin juuri nyt 8 kuukauden kohdalla._
+
+---
+
+Rypäleraskaus (mola hydatidosa) on yleisin trofoblastisairaus. Munasolun hedelmöittää kaksi siittiötä ja maternaalinen DNA puuttuu. Istukkavillukset (istukan suonikalvon nukkalisäkkeitä) ovat turvonneet rypälemäisesti rakkuloiksi. Rypäleraskautta epäillään tavallisesti oireiden perusteella. Tavallisin oire on verinen emätinvuoto ja poikkeava kohdun kasvu. Vatsakipua voi esiintyä ja raskausoireet, kuten pahoinvointi, ovat voimakkaampia kuin normaalissa raskaudessa.
+
+Rypäleraskaus diagnosoidaan tavallisesti kohdun poikkeavan nopean kasvun, suuren istukkagonadotropiini (hCG) -pitoisuuden sekä tyypillisen ultraäänilöydöksen perusteella. Tavallisesti se päättyy keskenmenoon.
+
+Rypäleraskauden hoito on kohdun imutyhjennys. Tällä tavoin on verenvuodon vaara vähäisin ja solunsalpaajahoitoa vaativan jälkihoidonkin todennäköisyys on pieni. Imutyhjennyksen jälkeen kohtu yleensä supistuu ja estää verenvuodon. Kohdunkaavinta tehdään, jos epäillään imutyhjennyksessä jääneen istukkakudosta kohtuun. Rypäleraskauden hoidon jälkeen on tarkka seuranta välttämätöntä mahdollisen toistuvan trofoblastitaudin havaitsemiseksi. Toistuvat hCG:n määritykset ovat tärkein seurantamenetelmä. Kohdun imutyhjennyksen jälkeen seerumin hCG-pitoisuus määritetään 1–2 viikon välein, kunnes arvo on normaali (< 5 ky/l). Sen jälkeen hCG-seurantaa jatketaan 1–2 kuukauden välein 6–12 kuukauden ajan. Suositus perustuu siihen, että istukkasyöpä kehittyy useimmiten noin kuuden kuukauden kuluessa kohdun imutyhjennyksen jälkeen.
+
+Kohdun tyhjennys ei riitä hoidoksi noin 8 %:ssa rypäleraskauksista. Tauti voi pysyä kohdussa tai lähettää etäpesäkkeitä, jolloin turvaudutaan solunsalpaajahoitoon.
+
+![](images/molarpreg.png)
+
+  </div>
+</div>
+
+### E-pillerit eivät lisää rintasyövän riskiä. {#e-pillerit-rintasyopa}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      V
+      
+Yhdistelmäehkäisyyn liittyy lievästi suurentunut rintasyöpäriski (1,08-kertainen, mikä tarkoittaa yhtä ylimääräistä rintasyöpää 7960:tä käyttäjää kohden vuodessa). Riski poistuu 5 vuodessa sen jälkeen, kun yhdistelmäehkäisyn käyttö on lopetettu.
+
+---
+
+Nykyinen rintasyöpä on ehdoton vasta-aihe, koska rintasyöpä on usein hormonireseptoripositiivinen ja estrogeeni sekä progestiini voivat edistää sen kasvua.
+
+Aiempi rintasyöpä katsotaan myös yleensä vasta-aiheeksi tai ainakin sellaiseksi, jota vältetään, vaikka syöpä olisi hoidettu. Estrogeenia sisältävää ehkäisyä ei yleensä suositella, vaikka remissio olisi pitkä (esim. yli 5 vuotta), ja hormoniton ehkäisy (kuparikierukka) on ensisijainen. Päätös tehdään onkologin kanssa.
+
+Rintasyöpä on vasta-aiheellinen, vaikka se olisi kolmoisnegatiivinenkin eli ei olisi hormoniriippuvainen. Kolmoisnegatiivisessa syövässä ei ole estrogeeni-, progesteroni- tai HER2-reseptoreita. Teoriassa hormonit eivät siis ohjaisi kasvaimen kasvua, ja vasta-aihe voisi olla heikompi
+
+Tutkimusnäyttö siitä, onko hormonaalinen ehkäisy turvallista tässä ryhmässä, on kuitenkin vähäistä. Lisäksi syövän reseptoristatus voi muuttua uusiutumassa, ja kasvain voi olla heterogeeninen. Valmisteyhteenvedoissa ja ehkäisyn kelpoisuusluokituksissa (esim. WHO) rintasyöpä on vasta-aihe reseptoristatuksesta riippumatta: nykyinen rintasyöpä on ehdoton, aiempi rintasyöpä myös yleensä. 
+
+BRCA-mutaation kantajilla yhdistelmäehkäisyn käyttö ei ole merkittävä rintasyövän lisäriskitekijä
+
+  </div>
+</div>
+
+### Kondomi suojaa HPV-infektiolta.
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      O (ainakin osittain)
+      
+Kondomi vähentää HPV-tartunnan riskiä (noin 50-70 %), mutta **ei suojaa täysin,** koska virus tarttuu myös kondomin peittämättömältä ihoalueelta (sukupuolielinten ympäristö).
+
+Paras suoja on HPV-rokote ennen altistusta.
+  </div>
+</div>

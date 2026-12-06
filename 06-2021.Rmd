@@ -1,0 +1,528 @@
+# 2021
+
+## 30-vuotias perusterve nainen on saanut raskauden riskiseulasta tuloksen Downin syndrooman riski 1/140. Mitä kerrot äidille tuloksesta ja jatkoista? {Down-riskiseulassa}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Kromosomipoikkeavuuksien riskiä voidaan tutkia joko yhdistelmäseulonnalla tai NIPT-seulonnalla. NIPT-seulontaa käytetään nykyään esim. Varhassa, mutta tämän kysyksen tekohetkellä ehkä käytettiin yhdistelmäseulontaa. 
+
+---
+
+Yhdistelmäseulonnassa lasketaan tietokoneohjelman avulla 21- ja 18-trisomian riskiarvio käyttäen äidin ikää, seerumiseulonnan (PAPP-A ja beeta-hCG) tuloksia sekä sikiön niskaturvotusmittausta (NT-UÄ). Yhdistelmäseulonta löytää noin 85–90 % raskauksista, joissa sikiöllä on 21-trisomia. Kaikista seulontaan osallistuneista yhteensä 5 % saa positiivisen (eli riskiryhmän) tuloksen. Vain pienessä osassa näistä raskauksista sikiöllä todetaan jatkotutkimuksissa kromosomipoikkeavuus.
+
+Potilaan saama riskiluku 1/140 (noin 0,7 %) tarkoittaa, että noin 139:llä sadasta neljästäkymmenestä tällaisen tuloksen saaneesta sikiöllä ei ole Downin oireyhtymää. Riskirajat voivat vaihdella, mutta se ylittää seulonnan rajan (noin 1/250). 
+
+Tulos tarkoittaa vain, että **todennäköisyys poikkeamaan on keskimääräistä suurempi** ja jatkotutkimukset voivat olla tarpeen – jos niitä tahtoo itse. **Jatkotutkimukset ovat siis vapaaehtoisia.** Jatkotutkimuksia ovat mm. istukkanäyte (H12 alkaen) ja lapsivesinäyte (H15 alkaen). 
+
+---
+
+NIPT (noninvasiivinen prenataalitutkimus) on edistyksellisempi ja kalliimpi kromosomiseulonta, joka voidaan tehdä 10. raskausviikolta eteenpäin. Yhdistelmäseulonnan veriseulan tapaan myös NIPT-tutkimuksessa analysoidaan odottajan verinäyte, mutta verestä määritetään sikiön DNA kromosomipoikkeavuuksien selvittämistä varten. 
+
+Silti myös NIPT-tutkimuksessa todettu poikkeavuus varmistetaan vielä muilla sikiödiagnostisilla tutkimuksilla. NIPT-tutkimuksen tarjoamisessa voi olla eroja eri puolilla Suomea, joten kysy lisätietoja neuvolasta. Tutkimuksen voi teettää myös omakustanteisesti yksityisellä. Myös NIPT on turvallinen tutkimus, johon ei liity kohonnutta keskenmenoriskiä.
+
+![](images/sikioseulonta.png)
+![](images/sikioseuladiat.png)
+  </div>
+</div>
+
+## Olet Ivalon terveyskeskuksessa, kun vastaanotollesi tulee 19-vuotias G1P0, joka on kaatunut sähköpotkulaudalla. Polvissa on ruhjeet ja potilas kertoo, että kaatuessa on tuntunut, että jotain on lirahtanut housuun. Mitä teet? {#Polvissa-ruhjeet}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Aluksi arvioidaan tilanne ja raskauden kulku
+
+<li>Tarkista raskausviikot, äidin vitaalit (verenpaine, syke, saturaatio) ja yleistila. Selvitä kaatumisen mekanismi (nopeus, kypärä, isku vatsaan, pää tai selkä).</li>
+<li>Kysy vuodosta, kivusta, supistuksista, sikiön liikkeistä ja lirahtamisen määrästä ja väristä (kirkas vesi vai virtsa).</li>
+
+---
+
+Tutkiminen
+
+<li>Vatsan palpaatio (arkuus, kova kohtu), SF-mitta ja sikiön sydänäänet (doppler).</li>
+<li>Spekulatutkimus: lapsivesi kohdunsuulla ja vuoto. Ei tutkita kohdunkaulan sisältä eikä sisätutkimusta ennen, kun etinen istukka ja lapsivedenmeno on suljettu pois.</li>
+<li>Lapsivesitesti (PAMG-1 tai IGFBP-1; pikatesti emättimestä vanupuikolla) ja virtsan stiksi. Veriryhmä ja vasta-aineet (Rh-negatiiviselle voidaan tarvita anti-D:tä) sekä Hb.</li>
+<li>KTG ja ultraääni, jos mahdollista (istukan irtoaminen, lapsiveden määrä, sikiön vointi).</li>
+
+---
+
+Muut vammat: polvien ruhjeet hoidetaan, ja tetanusrokote tarkistetaan
+
+---
+
+Lähimpään synnytyssairaalaan (Lapin keskussairaala; Rovaniemelle ajaa Ivalosta n. 3h ambulanssilla (joskus jopa helikopterilla) vasemmassa kylkiasennossa, jos jokin seuraavista: epäily lapsivedenmenosta tai istukan irtoamisesta, vuoto, vatsakipu tai supistukset, sikiön sydänäänet poikkeavat tai puuttuvat, sikiön liikkeet ovat vähentyneet tai vamma oli merkittävä.
+
+Pitkän välimatkan vuoksi päätös tehdään varhain. Soita synnytyssairaalaan ennen kuljetusta. 
+
+---
+
+Jos taas löydökset ovat normaalit, niin kotiutus, kun sikiön vointi on seurannassa hyvä ja lapsivedenmeno suljettu pois. Ohjeet: hakeudu heti, jos tulee vuotoa, nestevuotoa, vatsakipua, supistuksia tai sikiön liikkeet vähenevät. Kontrolli neuvolassa.
+  </div>
+</div>
+
+## Mitä tiedetään Covid-19 infektiosta (max. 4 p.) {#Mita-tiedetaan-koronasta}
+
+- a. Mitä vaikutuksia sikiölle / vastasyntyneelle?
+- b. Mitä vaikutuksia äidille?
+- c. Milloin rokotetta suositellaan raskauden aikana?
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+Koronavirus voi tarttua äidistä syntymättömään lapseen. Lisääntyneistä sikiöhaitoista tai epämuodostumista ei ole viitteitä.
+
+Vastasyntyneillä ja pienillä imeväisillä oireisen taudin vaara on kuitenkin erittäin pieni. Tartunnan saaneiden vastasyntyneiden oireet ovat olleet pääosin lieviä, ja ne ovat menneet nopeasti ohi. Ennen syntymäänsä vastasyntynyt saa koronainfektioon sairastuneelta äidiltään verenkierron kautta suojaavia koronavasta-aineita. Myös rintamaidon on osoitettu sisältävän koronavasta-aineita. Äiti saa imettää lasta koronavirusinfektion aikana.
+
+Raskaana olevan koronavirustauti kasvattaa ennenaikaisen synnytyksen todennäköisyyttä. Myös vaikea tautimuoto voi edellyttää ennenaikaista synnytystä äidin voinnin heikentyessä. Tutkimuksissa on osoitettu, että pre-eklampsian ja kohtukuoleman riski suurenee koronavirusinfektion myötä.
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Raskaus ei näytä altistavan koronavirustartunnalle, mutta raskaus hieman lisää vaikean taudin riskiä (keuhkokuume, hengitysvajaus, tehohoito ja kuolema), erityisesti loppuraskaudessa ja riskitekijöiden kanssa (lihavuus, diabetes, verenpainetauti, korkea ikä). Vakavan koronataudin tai koronan aiheuttaman raskauskomplikaation riski on erittäin pieni niillä raskaana olevilla, joilla ei ole useampia vakavalle koronataudille altistavia sairauksia.
+
+Kuten jo yllä mainittiin, niin on lisääntynyt pre-eklampsian ja ennenaikaisen synnytyksen riski, samoin keisarinleikkauksen ja laskimotukoksen. 
+
+Laskimotukosriski huomioidaan, mutta kuitenkaan täysin rutiinisti tromboosiprofylaksiaa ei tarvita. Sairaalahoidossa aloitetaan kyllä LMWH, mutta kotihoitoisen potilaan kohdalla arvioidaan raskaana olevan tukostaipumus kuten aikaisempi laskimoveritulppa, perinnöllinen tai hankittu trombofilia, tai muu tukokselle erityisesti altistava tila* ja varmistetaan, että vasta-aiheita ei ole. Riskiryhmään kuuluville aloitetaan tromboosiprofylaksia heti tai viimeistään seuraavana arkipäivänä. Riskiryhmään kuulumaton kotihoitoinen raskaana oleva tai lapsivuoteinen COVID-19 potilas ei tarvitse tromboosiprofylaksiaa. 
+
+![](images/tukostilat.png)
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+
+Koronavirusrokotteen (mRNA) perussarjaa suositellaan kaikille 18 vuotta täyttäneille, jos henkilö ei ole aiemmin saanut koronarokotuksia. Koronarokotuksen tehosteannosta suositeltiin syksyllä 2025 raskaana oleville, joilla on useita vakavan koronataudin riskiä lisääviä sairauksia. Sen voi antaa missä raskauden vaiheessa tahansa.
+
+  </div>
+</div>
+
+## 70-vuotias nainen on vastaanotollasi ja olet aloittamassa hänelle paikallista estrogeenivalmistetta. Mitä vastaat seuraaviin potilaan esittämiin kysymyksiin. {#Kysymyksia-paikallishoidosta}
+
+- a. ”Mitä hyötyä paikallisestrogeenista on? Mitä se tekee?”
+- b. ”Mitä haittoja siitä on?"
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+Koska estrogeeni puuttuu vaihdevuosien jälkeen, niin paikallisestrogeeni (esim. emätinpuikko tai -voide) palauttaa emättimen ja virtsaputken limakalvolle sen vaikutuksen. Estrogeeni auttaa paksuunnuttamaan limakalvoja ja tuo kosteutta ja venyvyyttä takaisin. Lievittää emättimen kuivuutta, kutinaa ja polttelua sekä yhdyntäkipua. Vähentää virtsatieoireita: tiheää virtsaamistarvetta, pakkovirtsaamista ja toistuvia virtsatietulehduksia. Parantaa emättimen mikrobistoa ja puolustusta (laktobasillit palaavat, pH laskee). Auttaa myös laskeumien hoidossa (tukee rakenteita ja auttaa limakalvoa sietämään pessaaria)
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Tavallisimpia ovat paikallinen ärsytys, valkovuoto ja hieman kutina alussa, varsinkin jos limakalvot ovat hyvin atrofiset alussa. Ei myöskään imeydy kumppaniin kliinisesti merkittävästi, joten ei sinänsä häiritse yhdyntöjä. 
+
+Systeeminen imeytyminen on hyvin vähäistä, joten laskimotukos-, rintasyöpä- ja sydän- ja verisuonitautiriski ei lisäänny. Rintasyöpäpotilas yms saa käyttää (käytännössä ainoa rajoitus on rintasyöpäpotilas, jolla on tällä hetkellä aromataasinestäjä käytössä). Ei myöskään ole vaikutusta kohdun limakalvoon, joten progestiinisuojaa ei tarvita.
+
+Vaikutus tulee jokseenkin hitaasti: oireet helpottuvat 2-4 viikossa ja täysi teho on noin 2-3 kuukaudessa. Hoito on pitkäaikaista, ja oireet palaavat, jos käyttö lopetetaan.
+
+  </div>
+</div>
+
+## O/V-kysymyksiä, perustele 1-2 lauseella {#ov-2021}
+
+### Normaali kuukautisten kesto on 28 vrk
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      V
+
+Normaali _kuukautiskierto_ (periodi) kestää 21-35 vuorokautta (tyypillisesti 28), mutta kuukautisvuoto (eli "kuukautiset"; duraatio) kestää 2-8 (3-7, keskimäärin 5) vuorokautta
+  </div>
+</div>
+
+### Antraalifollikkeleiden määrä kuvastaa mm. hedelmällisyyttä {#Antr-foll-maara}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      O
+      
+Antraalifollikkelien määrä (AFC, UÄ:ssä laskettavissa) kuvastaa munasarjojen jäljellä olevaa munasoluvarantoa eli munasarjareserviä ja sitä kautta kyllä puhuu hedelmällisyydestä, vaikkakaa ei suoraan kuvaa munasolujen laatua tai yksinään mahdollisuutta tulla raskaaksi.
+
+Pieni munarakkuloiden määrä (< 5) viittaa munasarjojen toiminnan hiipumiseen. Munarakkulareservin arvioinnissa gonadotropiineja herkempi mittari on Müllerin tiehyitä surkastuttava peptidi (AMH). Sen pitoisuus verenkierrossa heijastaa jäljellä olevaa munarakkulareserviä.
+
+  </div>
+</div>
+
+### Estrogeeni tekee kuukautiskierron aikana kohdun endometriumista paksun
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      O
+      
+Estrogeeni stimuloi endometriumin kasvua kierron proliferaatiovaiheessa, jolloin limakalvo paksunee.
+
+![](images/kuukautiskierto2.png)
+  </div>
+</div>
+
+### Kohdunkaulan sisäosa on levyepiteeliä {#Sisaosa-on-levyepiteelia}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      V
+      
+Kohdunkaulan sisäosa (endocervix) on lieriöepiteeliä, ulko-osa (ectocervix) on levyepiteeliä. Niiden rajalla on muutosvyöhyke (transformation zone; TZ). 
+
+![](images/epiteel.png)
+
+  </div>
+</div>
+
+### GNRH erittyy aivolisäkkeestä ja vaikuttaa munasarjoissa {#GnRH-vaikuttaa}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      V
+      
+GnRH erittyy hypotalamuksesta ja vaikuttaa aivolisäkkeen (FSH ja LH) kautta munasarjoihin -- ei suoraan.
+  </div>
+</div>
+
+### Sterilisaatio varmin ja luotettavin ehkäisymenetelmä {#Ster-varmin}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      V
+      
+Sterilisaatiokaan ei ole täysin varma, ja pitkävaikutteiset menetelmät (esim. hormonikierukka ja varsinkin ehkäisykapselit) ovat yhtä luotettavia tai jopa luotettavampia. Sterilisaatiossakin on pieni epäonnistumisen ja kohdunulkoisen raskauden riski. 
+
+![](images/pearl.png)
+  </div>
+</div>
+
+## 70-vuotias potilas tulee terveyskeskuksen vastaanotolle. Taustalla 3 alatiesynnytystä. BMI 29. Potilaan oireena nyt se, että kiiruhtaessa vessaan virtsaa karkaa ja WC:ssä täytyy käydä hyvin usein, jopa 8 kertaa. {#70v-8kertaa}
+
+- a. Mitä lisäkysymyksiä kysyisit potilaalta?
+- b. Mitä tutkimuksia tekisit?
+- c. Minkä virtsankarkailutyyppi on kyseessä?
+- d. Mitä hoitoa voit tarjota terveyskeskuksessa potilaalle?
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+      
+Karkailu: määrä (suojien käyttö), vuorokaudenaika ja onko kyseessä pakkotarve vai karkailu rasituksessa (yskä, aivastus, nostaminen). Milloin alkanut, onko pahentunut? Oliko lapsuudessa kastelua?
+
+Virtsaaminen: öinen virtsaamistarve (nokturia), heikko suihku, epätäydellinen tyhjeneminen, kipu tai polttelu, verivirtsaisuus ja toistuvat virtsatietulehdukset.
+
+Juomatottumukset: nesteen määrä, kahvi, alkoholi, hiilihappojuomat ja iltanesteet.
+
+Suoli: ummetus ja ulosteenkarkailu. Lantionpohja: pullistumatunne, paineen tunne ja yhdyntäkipu tai emättimen kuivuus.
+
+Taustat: lääkitys (diureetit, kalsiumsalpaajat, rauhoittavat), diabetes, sydämen vajaatoiminta, neurologiset sairaudet, kognitio, aiemmat leikkaukset ja hoitoyritykset. Synnytykset ja niiden kulku sekä niistä palautuminen.
+
+Toimintakyky: WC:hen pääsy, haitta arjessa ja potilaan toiveet. Virtsaamispäiväkirja (esim. 3 vrk).      
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Status: BMI, verenpaine, turvotus ja vatsan tunnustelu (täysi rakko).
+
+Gynekologinen tutkimus: limakalvon atrofia, laskeuma, yskätesti ja lantionpohjan lihasvoima.
+
+Virtsan stiksi ja tarvittaessa viljely, jäännösvirtsa (ultraääni tai katetri).
+
+Verikokeet: glukoosi tai HbA1c, kreatiniini ja natrium. Verivirtsaisuus vaatii jatkotutkimukset.
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+
+Pakkovirtsankarkailu (urge). Sekamuoto (rasitus + pakko) on mahdollinen varsinkin kolmen synnytyksen jälkeen, ja ylivuotokarkailu on suljettava pois.
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="d"
+          data-hide-label="d - Piilota vastaus">
+    d
+  </button>
+  <div class="solution-content">
+
+Elintavat: nesteen ja kofeiinin sekä alkoholin säätely, painonhallinta ja ummetuksen hoito. 
+
+**Rakkokoulutus:** virtsaamisvälien asteittainen pidentäminen ja pakkotarpeen hallinta lantionpohjan supistuksella.
+
+Lantionpohjaharjoittelu fysioterapeutin ohjauksessa -- tehokas hoito erityisesti ponnistusvirtsankarkailussa, mutta mahdollisesti myös muissa inkontinenssityypeissä. Jos ohjatulla harjoittelulla ei saada tuloksia 2 kk:ssa, ohjaa asiaan perehtyneelle fysioterapeutille biopalauteavusteiseen harjoitteluun. Pakkoinkontinenssin fysioterapiassa käytetään lisäksi säärihermon tai häpyhermon sähköstimulaatiota rakkolihaksen supistelun rauhoittamiseksi sekä **virtsarakon koulutusta (tietoinen virtsausvälien pidentäminen).**
+
+Paikallinen estrogeeni, jos emättimen limakalvo on atrofinen. Urogenitaaliatrofia korjaantuu, ulkosynnyttimien kutina vähenee, virtsarakon ärsytysoireet helpottuvat ja virtsatietulehdukset vähenevät. Hoidon alussa saattaa esiintyä kutinaa ja kirvelyä, josta on syytä kertoa potilaalle. Näyttää parantavan tai helpottavan erityisesti pakkoinkontinenssin oireita vaihdevuosi-iän ylittäneillä naisilla. 
+
+---
+
+Ponnistusinkontinenssissa lääkehoidon merkitys on vähäinen, mutta pakkoinkontinenssissa käytetään erityisesti **antikolinergejä ja beeta-3-agonisteja** (mirabegroni, vibegroni), jos muut toimet eivät riitä. Varsinkin antikolinergien kanssa pitää huomioida mm. interaktiot, vasta-aiheet ja haittavaikutukset (esim. suun kuivuminen, näön hämärtyminen, asentohypotonia, ummetus ja virtsaumpi, jotka voivat olla hankalia iäkkäillä). 
+
+Tässä esimerkki lääkkeiden käyttömallista: 
+
+Beeta-3-agonisti mirabegronilla (Betmiga) voidaan aloittaa esim. 50mg x1 2kk ajan (**voi nostaa verenpainetta ja aiheuttaa takykardian.** Vasta-aiheena on vaikea kontrolloimaton verenpainetauti (systolinen paine ≥ 180 mmHg ja/tai diastolinen ≥ 110 mmHg) ja pidentynyt QT-aika)
+
+<li>Jos auttaa hyvin, niin voi jatkaa</li>
+<li>Jos auttaa vähän, mutta ei tarpeeksi -> voi kokeilla jotain antikolinergia rinnalla; esim. Spasmo-Lyt</li>
+<li>Jos ei apua ollenkaan, niin voi kokeilla pelkästään jollain antikolinergilla 2kk ajan; esim. Spasmo-Lyt</li>
+
+---
+
+Lähete erikoissairaanhoitoon, jos hoitovaste jää heikoksi, on makroskooppista hematuriaa, epäily rakon sairaudesta (virtsaamisvaikeus, karkailuun liittyvä kipu), jäännösvirtsaa, neurologinen syy tai laskeuma vaatii leikkausta. 
+
+Pakkoinkontinenssin suhteen ei leikkauksesta ole apua. Vaikeissa, muille hoidoille reagoimattomissa tapauksissa on lupaavia tuloksia saatu virtsarakon seinämään ruiskutetulla botuliinitoksiinilla. Tämä ja mm. sakraalisten hermojuurien neuromodulaatio, rakon pesut (natrium-chonroitinsulfaatti) ja rakon laajennusleikkaus tai virtsa-avanneleikkaus voivat tulla kyseeseen ääritapauksissa -- ESH:n heiniä. Sekamuotoisessa inkontinenssissa hoito valitaan voimakkaimmin oireilevan inkontinenssityypin mukaan (ponnistusoireilua voidaan hoitaa leikkauksella; mini-invasiiviset ns. nauhaleikkaukset ovat tehokkaita paikallispuudutuksessa tehtäviä toimenpiteitä). 
+
+  </div>
+</div>
+
+## Munasarjasyövästä {#Munasarjasyovasta}
+
+- a. Millaisilla oireilla potilas voisi hakeutua?
+- b. Mitkä ultraäänilöydökset tukisivat syöpädiagnoosia?
+- c. Mitä tutkimuksia kuuluu munasarjasyövän diagnostiikkaan? 
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+Hyvänlaatuiset munasarjakasvaimet ja paikalliset syöpäkasvaimet ovat useimmiten oireettomia ja vaikka olisikin oireita niin ne ovat yleensä epäspesifejä ja usein aika vähäisiä -> Tästä johtuen 3/4 syövistä on toteamishetkellä levinnyt lähtökohtansa ulkopuolelle -> munasarjasyövän ennuste on kaikista gynekologisista syövistä heikoin
+
+**Kookkaat kasvaimet voivat kuitenkin aiheuttaa vatsakipua/mahan turvotusta, paineoiretta lantioon, tihentynyttä virtsaamistarvetta ja ummetusta.** Joskus potilaalle voi tulla akuutti mahakipu, joka voi johtua kasvaimen puhkeamisesta tai infarktista, verenvuodosta tai sivuelinkiertymästä. Myös alaraajojen turvotus ja tukokset ovat mahdollisia komplikaatioita. 
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Jos kohdun vieressä tuntuu resistenssi, se pitää selvittää kaikututkimuksella. Munasarjamuutoksen koko, ulkonäkö, siitä mahdollisesti aiheutuvat oireet ja potilaan ikä vaikuttavat olennaisesti jatkohoitoon
+
+Pahanlaatuisuuteen viittaa UÄ:ssä mm. 
+
+<li>Kiinteät komponentit, nodulaarisuus/papillarisuus</li>
+<li>Dopplervirtausta kiinteissä komponenteissa</li>
+<li>Väliseinien paksuus yli 2-3mm</li>
+<li>Askites</li>
+<li>Yli 2x suurempi munasarjojen kokoero</li>
+
+
+![](images/munasarjamaligniteettiua.png)
+![](images/iota.png)
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+
+Gyn status, UÄ, levinneisyystutkimuksena vartalon TT. Lisäksi otetaan usein kasvainmerkkiaineita, joista keskeisimmät ovat syöpäantigeeni 125 (cancer antigen 125, CA 125) ja ihmisen epididymaalinen proteiini (human epididymis protein 4, HE4); lisäksi muitakin erotusdiagnostisesti. 
+
+Jos on askitesta, niin siitä voidaan ottaa näyte. Itse munasarjastakin voidaan ottaa näyte hoitoa edeltävästi.
+
+![](images/endocadg.png)
+![](images/cadg.png)
+  </div>
+</div>
+
+## Olet viikonloppupäivystyksessä terveyskeskuksessa ja vastaanotollesi tulee itkuinen potilas h8 + 2. Potilaalla on ollut lievää alavatsan kipua ja veristä vuotoa, joka on ollut vähäisempää kuin kuukautisvuoto. {#vklp-paiv}
+
+- a. Mitä lisäkysymyksiä kysyt?
+- b. Mitkä ovat erotusdiagnostiset vaihtoehdot?
+- c. Miten hoidat?
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+Vuoto: määrä (suojien tai tamponien kulutus tunnissa), hyytymät tai kudoksen poistuminen, väri, alkamisaika ja lisääntyykö se. 
+
+Kipu: luonne (kramppi, jatkuva), sijainti (toispuolinen), olkapääkipu, pahoinvointi ja huimaus tai pyörtyminen.
+
+Muut oireet: kuume ja vilunväristykset, haiseva vuoto ja virtsatieoireet. Raskausoireet säilyneet vai hävinneet.
+
+Raskauden tiedot: raskaus todettu testillä tai ultraäänellä, onko sydänääniä nähty ja onko kohdunulkoisen raskauden vahvistus tehty. Aiemmat raskaudet ja keskenmenot.
+
+Riskitekijät: aiempi kohdunulkoinen raskaus, PID tai klamydia, kierukka, hedelmöityshoito ja munanjohdinleikkaukset.
+
+Muuta: trauma tai yhdyntä, urheilu, muut sairaudet, lääkitys, allergiat, veriryhmä (Rh), potilaan tuntemukset ja tukiverkosto.
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Uhkaava keskenmeno (raskaus voi vielä jatkua)
+
+Käynnissä oleva, epätäydellinen, täydellinen tai keskeytynyt keskenmeno -- Alkion tai kromosomien poikkeavuudet selittävät 50–60 % keskenmenoista. Muita ovat mm. tupakointi tai muiden nikotiinituotteiden käyttö sekä alkoholin ja päihteiden käyttö raskauden alkaessa ja sen aikana, krooniset sairaudet, infektiot yms. 
+
+Kohdunulkoinen raskaus
+
+Molaraskaus (trofoblastisairaus)
+
+Hyvänlaatuiset vuodon syyt: urheilu, aikaisempi gynekologinen tutkimus, kohdunkaulan ektopia tai polyyppi, kervisiitti (klamydia), yhdyntävuoto ja subkoriaalinen hematooma
+
+Muut: virtsatietulehdus, umpilisäketulehdus ja munasarjakysta
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+
+Lisätutkimukset: status, RR, lämpö, gyn status. PVKT, CRP, p-hcg-tot, kemseul, tarvittaessa veriryhmä. 
+
+Täydellinen spontaani keskenmeno ei usein tarvitse hoitoa, ellei vuoto ole huolestuttavan runsas. Hyvävointinen potilas hoidetaan kotona H 12+0 asti. Lähete gynekologian päivystyspoliklinikkaan tehdään, jos
+
+<li>epäillään kuumeista infektiota</li>
+<li>potilas on vuotanut niin runsaasti, että on anemiaa</li>
+<li>yleistila on heikentynyt tai</li>
+<li>Yli H12+0</li>
+
+---
+
+Ensimmäisen kolmanneksen uhkaavan keskenmenon (kohdunkaula kiinni ja niukkaa verenvuoto tulee + mahdollisesti sikiön sydämen toiminta todettavissa (vk 12 alkaen kaikututkimuksessa ja dopplerilla 2. kolmanneksella)) hoito ei yleensä ole mitään ihmeellistä, koska keskenmenoa pysäyttävää hoitoa ei ole: 
+
+<li>Tuki</li>
+<li>Jos H 8 tai yli niin RhD-suojaus tarvittaessa</li>
+<li>Sairauslomaa tavallisimmin 1-3pv</li>
+<li>Yhdyntäkielto verisen vuodon ajan</li>
+<li>Niukassa verenvuodossa lähettäminen ESH 1-7pv kiireellisyydellä; jos vuoto menee todella pahaksi niin voi hakeutua päivystykseen</li>
+
+---
+
+ESH:ssa UÄ
+
+<li>Sydäntoiminta+aikaa vastaava sikiö -> km riski pieni</li>
+<li>Jos ei selkeää raskautta -> hCG-seuranta ja UÄ-seuranta</li>
+<li>Niukassa verenvuodossa lähettäminen ESH 1-7pv kiireellisyydellä; jos vuoto menee todella pahaksi niin voi hakeutua päivystykseen</li>
+  <ul>
+    <li>Normaalisti hCG kaksinkertaistuu n. 2vrk:ssa, lasku viittaa km ja hidas lasku/nousu viittaa mm. kohdunulkoiseen raskauteen</li>
+    <li>Massiivinen hCG -> rypäleraskaus, näkyy myös UÄ</li>
+  </ul>
+
+---
+
+Toisen kolmanneksen uhkaavassa keskenmenossa: 
+
+<li>Lepo, sairausloma, yhdyntäkielto</li>
+<li>Keltarauhashormoni emättimeen 200mg/vrk h35 asti</li>
+<li>Kohdunkaulan tukilanka mahdollisesti, jos kohdunkaula aukeaa ilman supistuksia tai taustalla >3 keskenmenoa</li>
+
+
+---
+
+Ensimmäisen kolmanneksen potilaat hoidetaan kotona ja keskeytynyt keskenmeno (eloton sikiö CRL >7mm kohdussa) hoidetaan lääkkeellisesti tai tarvittaessa kirurgisesti pois kohdusta. Vuodon ja kivun hoito aiheellista.
+
+Jos keskenmeno todetaan kaikututkimuksella avoterveydenhuollossa ennen kuin vuoto on alkanut, potilas lähetetään gynekologian poliklinikkaan (kiireellisyys 1–7 vrk) lääkkeellistä tyhjennystä (tai harvoin kaavintaa) varten
+  </div>
+</div>

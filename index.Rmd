@@ -1,0 +1,17 @@
+--- 
+title: "Naistentautiopin tärpit"
+author: "Remo Kapanen"
+date: "`r Sys.Date()`"
+site: bookdown::bookdown_site
+documentclass: book
+bibliography: [book.bib, packages.bib]
+# url: your book url like https://bookdown.org/yihui/bookdown
+# cover-image: path to the social sharing image like images/cover.jpg
+description:
+link-citations: yes
+github-repo: rstudio/bookdown-demo
+---
+
+# About
+
+Tärppipankki sisältää sekä OSCE-tentin osuuden että itse oikean tentin osuuden. Monet kysymykset toistuvat vuodesta toiseen, ne tyypilliseen tapaan ohitettu ja kaikki kysymykset pyritty laittamaan tähän kokoelmaan vain kertaalleen. 
