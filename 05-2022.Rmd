@@ -1,6 +1,6 @@
 # 2022 
 
-## 27-vuotias potilas saapuu vastaanotollesi terveyskeskukseen toista päivää kestäneiden alavatsakipujen voimistuttuaa nyt häiritseviksi. Potilaalla on lisäksi hieman verensekaista vuotoa. Viikko sitten potilaalle on tehty imutyhjennys keskenmenon takia ja teknisesti toimenpiteessä ei ollut poikkeavaa [#Alavatsakipuja-imetyhjennys-1vk-sitten]
+## 27-vuotias potilas saapuu vastaanotollesi terveyskeskukseen toista päivää kestäneiden alavatsakipujen voimistuttuaa nyt häiritseviksi. Potilaalla on lisäksi hieman verensekaista vuotoa. Viikko sitten potilaalle on tehty imutyhjennys keskenmenon takia ja teknisesti toimenpiteessä ei ollut poikkeavaa {#Alavatsakipuja-imetyhjennys-1vk-sitten}
 
 - a. Mahdolliset työdiagnoosit, joista potilaan kohdalla voisi olla kysymys? 
 - b. Menettelytapasi seuraavissa asioissa: 1) Miten täydennät anamneesia? 2) Menettely terveyskeskuksessa? (4.5p) 
@@ -56,7 +56,7 @@
 </div>
 
 
-## Vastaanotollesi tulee huolestunut potilas, jonka selän magneettikuvauksessaa on saattumalta löytynyt kohdusta ”jotakin”. Radiologin lausunnossa lukee ”Kohdussa on lukuisia inaktiivisia fibroottisia kalkkeumia ja muutama sellulaarinen myooma, endomertriumpaksuus on 2mm. Suurin epäilty myooma on 3x4x5cm vasemmaalle funduksesta cornun seudussa”. Potilas kysyy sinulta: {#Potilas-kysyy-sinulta}
+## Vastaanotollesi tulee huolestunut potilas, jonka selän magneettikuvauksessa on saattumalta löytynyt kohdusta ”jotakin”. Radiologin lausunnossa lukee ”Kohdussa on lukuisia inaktiivisia fibroottisia kalkkeumia ja muutama sellulaarinen myooma, endometriumpaksuus on 2mm. Suurin epäilty myooma on 3x4x5cm vasemmaalle funduksesta cornun seudussa”. Potilas kysyy sinulta: {#Potilas-kysyy-sinulta}
 
 - a. Mikä on myooma? 
 - b. Onko se yleinen ja voiko se muuttua pahanlaatuiseksi?
@@ -144,6 +144,38 @@ Alkuraskauden ongelmia, jonka vuoksi raskaus ei voi jatkua:
 Lisäksi myös mm. tuulimunaraskaus, joka on alkuraskauden keskenmenon muoto, jossa hedelmöitynyt munasolu kehittää kohtuun sikiöpussin ja istukkakudosta, mutta sikiötä ei muodostu. Koska istukka tuottaa raskaushormonia (hCG), raskaustesti on positiivinen ja raskausoireita voi esiintyä normaalisti. Tuulimunaraskaus todetaan ultraäänitutkimuksella. 
 
 Raskaus ei voi muuttua normaaliksi, eikä siihen ole estolääkitystä. Raskaus menee usein kesken itsestään ensimmäisen kolmanneksen aikana. Jos kohtu ei tyhjene luonnollisesti, hoitona käytetään yleensä lääkkeellistä tyhjennystä tai harvemmin kaavintaa
+
+---
+
+**Kysymyksessä myös esitettiin vaihtoehto, että voi kertoa keskenmenojen eri tyyppejä. Käydään keskenmenojen terminologiaa siis hieman läpi:**
+
+Keskenmeno on yleisin raskauskomplikaatio. Kaikista alkaneista raskauksista vain 30 % päättyy synnytykseen. **Kliinisistä raskauksista (raskauskoe positiivinen ja arvioitu raskauden kesto vähintään kuusi viikkoa tai ultraäänitutkimuksella todettu kohdunsisäinen raskaus) keskeytyy 10–15 %.** Tässä tapauksessa puhutaan kliinisestä keskenmenosta. Osa raskauksista keskeytyy vielä varhaisemmassa vaiheessa, jolloin raskauskoe on positiivinen, mutta vuoto alkaa joko ajallaan tai mahdollisesti muutaman päivän myöhässä **(biokemiallinen raskaus).** Valtaosa (80 %) kliinisistä keskenmenoista tapahtuu ennen raskausviikkoa 13+.
+
+<li>Abortus imminens = Uhkaava keskenmeno</li>
+  <ul>
+    <li>Sikiö on elossa, mutta kohdusta tulee vuotoa. Potilas on hyväkuntoinen ja kivuton. Kohtu on suurentunut, ja kohdunkaula on kiinni. Sikiön sydämen toiminta on todettavissa kaikututkimuksessa ja 2. kolmanneksella myös dopplerilla.</li>
+  </ul>
+<li>Abortus incipiens = Käynnissä oleva keskenmeno</li>
+  <ul>
+    <li>Kohdunkaula on auki ja pehmeä, runsas vuoto alkanut</li>
+  </ul>
+<li>Abortus completus = Täydellinen keskenmeno</li>
+  <ul>
+    <li>Kohtu vuotaa runsaasti, kohdunkaula on pehmeä ja auki ja kohtuontelo on tyhjä raskausmateriaalista</li>
+  </ul>
+<li>Abortus incompletus = Epätäydellinen keskenmeno</li>
+  <ul>
+    <li>Kohtu vuotaa, kohdunkaula on pehmeä ja auki, mutta kohdussa on edelleen raskausmateriaalia ja tyhjeneminen on ”kesken”</li>
+  </ul>
+<li>Abortus inhibitus = Keskeytynyt keskenmeno (missed abortion)</li>
+  <ul>
+    <li>Sikiö on kuollut, mutta raskausmateriaali on vielä kohdussa, kohdunkaula on tai ei ole avautunut. Sikiö siis kuolee ja alkaa resorboitua. Jos keskenmeno todetaan kaikututkimuksella avoterveydenhuollossa ennen kuin vuoto on alkanut, potilas lähetetään gynekologian poliklinikkaan (kiireellisyys 1–7 vrk) lääkkeellistä tyhjennystä (tai harvoin kaavintaa) varten.</li>
+  </ul>
+<li>Abortus habitualis = Toistuva keskenmeno</li>
+  <ul>
+    <li>3 peräkkäistä kliinistä keskenmenoa (UÄ tai PAD tai vähintään 6 vk raskauden kesto); voi olla primaari (kaikki raskauden keskeytyneet) tai sekundaarinen (aikaisemmin onnistuneita raskauksia)</li>
+    <li>Lähetä ESH-tutkimuksiin kiireettä; syitä on mm. geneettiset, anatomiset, fosfolipidivasta-aineet, hormonaaliset, immunologiset; usein idiopaattinen</li>
+  </ul>
 
 ![](images/kmetiologia.png)
   </div>
@@ -271,7 +303,7 @@ Keskenmenon riskitekijöitä yleisesti ovat:
   </div>
 </div>
 
-## Arvio keskenmeno riskiprosentti (n. 10% marginaalilla) terveellä 42-vuotiaalla naisella. (1p) {42v-km-riski}
+## Arvio keskenmeno riskiprosentti (n. 10% marginaalilla) terveellä 42-vuotiaalla naisella. (1p) {#42v-km-riski}
 
 <div class="">
   <button class="solution-button"
@@ -292,7 +324,7 @@ Keskenmenon riskitekijöitä yleisesti ovat:
 
 ## 32-vuotias ensisynnyttäjä, raskauden aikana ei eritystä. H36+04 lapsivedenmeno, Str. agal. eli GBSS positiivinen ja saanut tulopäivänä yhden Cytotec-tabletin per oraalisesti, jolla synnytys käynnistyy. Synnyttää 2800g painavan tytön, joka saa 8/9/9 pistettä. Vuotoa synnytyksessä 800ml. Kotiutuu 6. synnytyksen jälkeisenä päivänä. Jälkitarkastus neuvolassa.
 
-- a. Mitkä epikriisistä lukemasi asiat kuuluvaaat normaaliin synnytykseen, miltä osin synnytys oli poikkeava? (4p)
+- a. Mitkä epikriisistä lukemasi asiat kuuluvat normaaliin synnytykseen, miltä osin synnytys oli poikkeava? (4p)
 - b. Miten toimit ja mitkä asiat otat huomioon synnytyksen jälkitarkastuksessa neuvolassa? (4p) 
 
 <div class="">

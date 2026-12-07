@@ -14,7 +14,7 @@
   </button>
   <div class="solution-content">
       
-hrHPV-positiivisuus tarkoittaa sitä, että kohdunkaulasta löytyi korkean riskin papilloomaviruksen perimää (esim. tyypit 16, 18, 31, 33, 45, 52, 58). Se ei suoraan tarkoita syöpää eikä edes solumuutosta. HPV on hyvin yleinen sukupuoliteitse tarttuva virus, ja 80-90 % infektioista häviää elimistön puolustuksen vaikutuksesta 1-2 vuodessa
+hrHPV-positiivisuus tarkoittaa sitä, että kohdunkaulasta löytyi korkean riskin papilloomaviruksen perimää (esim. tyypit 16, 18, 31, 33, 45, 52, 58; erityisesti 16, 18 ja 45 ovat korkeimman riskin (16 pahin) ja tutkimuksissa yleensä selvitetään, onko virus jokin näistä kolmesta, muuten ilmoitetaan, että "jokin muu"). Se ei suoraan tarkoita syöpää eikä edes solumuutosta. HPV on hyvin yleinen sukupuoliteitse tarttuva virus, ja 80-90 % infektioista häviää elimistön puolustuksen vaikutuksesta 1-2 vuodessa
 
 Pitkittyvä infektio voi kyllä aiheuttaa solumuutoksia (CIN), ja hoitamattomana ne voivat muuttua syöväksi vuosien kuluessa. Siksi seulonta ja seuranta on tärkeää. 
 
@@ -33,7 +33,7 @@ Tartunta ei kerro, milloin tai keneltä virus on saatu (se voi olla vuosia vanha
       
 Jos hrHPV-testi on positiivinen, niin jatketaan automaattisesti solujen tarkistamiseen mikroskoopilla (papa). Papa-kokeissa jatkot on sovittu vastauksen mukaan (Papa-näytevastauksessa on nykyään lausunto-osa, jossa sytologi antaa suosituksensa ja ohjeensa jatkotoimenpiteitä varten).
 
-Normaali papa: solumuutosten riski on pieni. Seuranta on toistettava hrHPV-testi (ja tarvittaessa solujen tarkistaminen eli papa) noin 1-2 vuoden kuluttua. Jos infektio on pitkittynyt tai papa on poikkeava, potilas ohjataan kolposkopiaan sytologian määräämällä kiireellisyydellä. 
+Normaali papa: solumuutosten riski on pieni. Seuranta on toistettava hrHPV-testi (ja tarvittaessa solujen tarkistaminen eli papa) noin (1-)2 vuoden kuluttua. Jos infektio on pitkittynyt tai papa on poikkeava, potilas ohjataan kolposkopiaan sytologian määräämällä kiireellisyydellä. 
 
 LSIL (low-grade squamous intraepithelial lesion) tarkoittaa lievää ja usein ohimenevää muutosta, jolla on korkea spontaani paranemistaipumus, varsinkin nuorilla. Kyseessä ei ole syöpä eikä edes sinänsä katsota esiastemuutokseksi (vain noin 10 % tapauksista etenee esiastetasoiseksi). Mm. tupakointia kannattaa välttää, koska tupakointi heikentää viruksen häviämistä.
 
@@ -135,7 +135,7 @@ Diagnoosi voidaan asettaa, mikäli naisella esiintyy **kaksi kolmesta seuraavast
   </button>
   <div class="solution-content">
 
-Oireyhtymän tausta on monimuotoinen ja vaikutuksia laajalti niin lisääntymisterveyteen, aineenvaihduntaan kuin yleiseen hyvinvointiin. PMOS:n katsotaan olevan heterogeeninen oireyhtymä, jossa sekä keskushermostoon että munasarjaan liittyvät tekijät vaikuttavat yhdessä aineenvaihdunnan häiriön kanssa. 
+Oireyhtymän tausta on monimuotoinen ja sillä on vaikutuksia laajalti niin lisääntymisterveyteen, aineenvaihduntaan kuin yleiseen hyvinvointiin. PMOS:n katsotaan olevan heterogeeninen oireyhtymä, jossa sekä keskushermostoon että munasarjaan liittyvät tekijät vaikuttavat yhdessä aineenvaihdunnan häiriön kanssa. 
 
 Ilmenee usein **kuukautiskierron poikkeavuutena** (oligomenorrea yleisin; amenorrea ja jopa polymenorrea myös mahdollinen); lapsettomuus koholla. **Androgeeniliikatuotanto ilmenee hirsutismina; akne myös yleistä.**
 
@@ -185,24 +185,31 @@ Raskauskomplikaatiot: pre-eklampsia, ennenaikainen synnytys ja keisarinleikkaus
 
 Valkojäkälä (lichen sclerosus et atrophicus (LSA), kraurosis vulvae) on kohtalaisen yleinen tulehduksellinen ihosairaus genitaalialueella. Se aiheuttaa iholle vaaleita läiskiä, haavautumista ja arpeutumista. Tyypillisesti sijaitsee karvattomilla vulvan alueilla (pienet häpyhuulet, klitoris, uretran suu). Voi olla paikallisesti rajoittunut tai levitä laajalti vulvan alueella (isot häpyhuulet, perineum) ja perianaalisesti. Ei koskaan esiinny emättimen limakalvoilla. Oireet: kutina, kipu, haavaumat ja verenpurkaumat, yhdyntäkipu, virtsaamisvaikeudet. Hoitamattomana saattaa aiheuttaa vulvan alueen arpeutumista ja kuroutumista.
 
-Tautiin liittyy hoitamattomana pieni syöpäriski (harvinainen, alle 5 %:lla potilaista). Diagnoosi tehdään kliinisten ja tarvittaessa histologisten löydösten perusteella. 
+Tautiin liittyy hoitamattomana pieni syöpäriski (harvinainen, alle 5 %:lla potilaista). Diagnoosi tehdään kliinisten ja tarvittaessa histologisten löydösten perusteella. Biopsiaa ei siis aina tarvita; on otettava, jos diagnoosi ei ole selvä kliinisen kuvan perusteella. Biopsian ottoa suositellaan myös, mikäli hoitovaste on huono. Biopsia otetaan ulkosynnytinalueelta samoin periaattein kuin muualtakin iholta tai limakalvolta. 
 
 Ensisijainen hoito (lapsilla pääasiassa samanlainen kuin aikuisilla; ehkä ryhmän III voiteita käytetään useammin) on **tarpeeksi pitkinä kuureina käytetty ryhmän IV (tai ryhmän III) glukokortikoidivoide.** Useimmiten käytetty hoito-ohjelma on seuraavanlainen: 
 
 <li>**Ryhmän IV glukokortikoidivoide iltaisin päivittäin 1 kk:n ajan, sen jälkeen joka 2. päivä 1 kk:n ajan ja sitten 2 kertaa viikossa 1 kk:n ajan**</li>
-<li>3–6 kk:n välein arvioidaan, onko tauti rauhoittunut. Jos oireet palaavat, hoitoa on jatkettava. **Monesti tarvitaan oireiden hallintaan ja arpeutumisen estoon ylläpitohoitoa,** esim. ryhmän III–IV glukokortikoidivoide 1–2 kertaa viikossa. Hyvä turvallisen hoidon nyrkkisääntö: alkuvaiheen tehostetun hoidon jälkeen rauhallisessa vaiheessa (ylläpito- tai ”tarvittaessa”-hoito) 30 g:n tuubin tulisi riittää 3 kk aikuisella ja 6 kk lapsella (ryhmän IV tai III glukokortikoidivoide). Hoitona voidaan kokeilla myös kuureittain ja/tai ylläpitohoitona kalsineuriininestäjävoiteita (3–6 kk:n kuureina). </li>
+<li>3–6 kk:n välein arvioidaan, onko tauti rauhoittunut. Valkojäkälällä on uusiutumistaipumus, ja uusiutuman yhteydessä potilas tulee ohjeistaa aloittamaan uudelleen glukokortikoidivoidekuuri. Viimeistään toisen hoitokuurin jälkeen on harkittava **ylläpitohoitoa,** esim. ryhmän III–IV glukokortikoidivoide 1–2 kertaa viikossa. </li>
+<li>Potilaat - toisinaan lääkärit ja apteekin henkilökuntakin - suhtautuvat varauksella glukokortikoidivoiteiden käyttöön ulkosynnytinalueella. Ehkä eniten pelätään paikallisen glukokortikoidin aiheuttavan mahdollisesti ihon atrofiaa. Australialaisessa tutkimuksessa valkojäkäläpotilaat käyttivät taudin aktiivisuuden mukaan erivahvuisia glukokortikoidivoiteita keskimäärin 4,7 vuoden ajan. Ohjeenmukaisesti voidetta käyttäneiden ryhmässä ihon atrofiaa todettiin 1 %:lla potilaista. Atrofiamuutokset korjaantuivat kaikilla potilailla, kun glukokortikoidivoiteen vahvuutta pienennettiin. Eurooppalaisen hoitosuosituksen mukaan valkojäkälän ylläpitohoitoa glukokortikoidivoiteella voi käyttää hyvinkin pitkiä aikoja turvallisesti. **Hyvä turvallisen hoidon nyrkkisääntö: alkuvaiheen tehostetun hoidon jälkeen rauhallisessa vaiheessa (ylläpito- tai ”tarvittaessa”-hoito) 30 g:n tuubin tulisi riittää 3 kk aikuisella** ja 6 kk lapsella (ryhmän IV tai III glukokortikoidivoide). Hoitona voidaan kokeilla myös kuureittain ja/tai ylläpitohoitona kalsineuriininestäjävoiteita (3–6 kk:n kuureina ja ylläpitohoitona). Voiteiden määrääminen edellyttää perehtymistä valmisteisiin. Toistaiseksi ei ole riittävästi kokemusta niiden pitkäaikaiskäytöstä. Kalsineuriinin estäjää voidaan ainakin harkita silloin, kun glukokortikoidivoidetta ei voida käyttää tai potilas ei uskalla sitä käyttää.</li>
 
 ---
 
 Lääkevoiteen lisäksi hoidossa saattavat hyödyttää: 
 
-<li>ärsyttävien tekijöiden vähentäminen (esim. tiukat alusvaatteet, mekaaninen ärsytys)</li>
+<li>ärsyttävien tekijöiden vähentäminen (esim. tiukat alusvaatteet, mekaaninen ärsytys, jatkuva siteiden käyttö)</li>
 <li>pelkät vesipesut tai miedot pesunesteet</li>
-<li>säännöllinen ihoöljyn tai perusvoiteen käyttö</li>
+<li>säännöllinen ihoöljyn tai perusvoiteen käyttö; postmenopausaalisille naisille paikallisestrogeenia kannattaa käyttää mieluummin voiteena kuin emätintabletteina myös ulkosynnytinalueelle oireita helpottamaan.</li>
 <li>tarvittaessa inkontinenssin ja hautumien hoito</li>
-<li>arpikomplikaatioita hoidetaan tarvittaessa operatiivisesti</li>
+<li>arpikomplikaatioita (pienten häpyhuulten adheesio, emättimen aukon ahtautuminen, klitoriksen fimoosi ja harvinainen virtsaputken kurouma) hoidetaan tarvittaessa operatiivisesti</li>
+
+---
+
+Jos potilaan kliiniset löydökset ovat parantuneet, mutta potilas oireilee yhä, voi kyseessä olla valkojäkälän komplikaationa syntynyt neuropaattinen kiputila (vulvodynia). Tähän ei glukokortikoidivoide auta, vaan hoito noudattaa vulvodynian hoitopolkua. 
+
 
 ![](images/lsa.png)
+![](images/lsa2.png)
   </div>
 </div>
 
@@ -232,6 +239,8 @@ Usein raskauden aikana vaiva saattaa olla varsin sitkeä. Hiivatulehdus ei kuite
 Virtsaputken karunkkeli on tavallinen ja usein oireeton löydös postmenopaussissa. Karunkkelin muodostumisen syynä pidetään estrogeenin puutteesta johtuvaa limakalvon veltostumista ja prolapsia sekä paikallisen ärsytyksen aiheuttamaa turvotusta. Hankautuessaan karunkkeli voi vuotaa hieman verta. Myös virtsaputken suun kirvelyä voi esiintyä. 
 
 **Oireisen karunkkelin hoidoksi aloitetaan paikallisestrogeenivoide.** Kookas oireinen karunkkeli kuuluu urologin hoitoon, samoin jos paikallishoito ei auta. Erotusdiagnostiikassa huomioidaan virtsaputken kasvain.
+
+![](images/karunkkeli.png)
   </div>
 </div>
 
@@ -245,6 +254,7 @@ Virtsaputken karunkkeli on tavallinen ja usein oireeton löydös postmenopaussis
   
 Episiotomian tai repeämän arpeen voi kehittyä limakalvon arpista paksuuntumaa, granulaatiokudosta. Se näyttää mansikanpunaiselta sormenpään kokoiselta "polyypilta". Granulaatiokudos vuotaa kosketuksesta herkästi verta. Se paranee yleensä itsestään, mutta sen **paranemista voi tarpeen mukaan edistää penslaamalla/laapistamalla muutoksen hopeanitraattitikulla.**
 
+![](images/granulation.png)
   </div>
 </div>
 
@@ -261,7 +271,7 @@ Selvitä runsaiden vuotojen syy: TSH, herkästi papa, kohdun ultraääni (myooma
 Hoitona idiopaattisessa runsaassa vuodossa käytetään kyllä usein _yhdistelmäehkäisyvalmisteita / hormonikierukkaa,_ mutta näitä potilas ei nyt halunnut. Ei-hormonaalisia hoitoja ovat: 
 
 <li>**Tulehduskipulääkkeet** (ei ASA) normaaliannoksella vähentävät kuukautisvuodon määrää 10–50 % ja helpottavat kuukautiskipuja. Verenvuototaipumus ei ole NSAID:n käytön ehdoton vasta-aihe, mutta on hyvä huomioida vuoto-oireilun mahdollinen lisääntyminen ja käyttää vuototaipumuspotilailla ensisijaisesti COX-2-selektiivisiä valmisteita.</li>
-<li>**Traneksaamihappo** 2–3 tbl × 3 (1–1,5 g x3) käytettynä 2–3 vrk:n ajan vuodon ollessa runsain vähentää vuotoa n. 20–60. Epidemiologisissa väestötutkimuksissa ei ole osoitettu tromboembolisia vaikutuksia. Tukosriskiin vaikuttavat tekijät, kuten ylipaino, on kuitenkin huomioitava lääkkeen säännöllisessä käytössä.</li>
+<li>**Traneksaamihappo** 2–3 tbl × 3 (1–1,5 g x3) käytettynä 2–3 vrk:n ajan vuodon ollessa runsain vähentää vuotoa n. 20–60%. Epidemiologisissa väestötutkimuksissa ei ole osoitettu tromboembolisia vaikutuksia. Tukosriskiin vaikuttavat tekijät, kuten ylipaino, on kuitenkin huomioitava lääkkeen säännöllisessä käytössä.</li>
 
   </div>
 </div>
@@ -276,9 +286,9 @@ Hoitona idiopaattisessa runsaassa vuodossa käytetään kyllä usein _yhdistelm�
 
 Tarkista käyttö: unohdukset ja ottoaika. Pitkässä syklissä käyttö on suositeltua (esim. käyttö jatkuvana tiputteluvuotoon saakka, sitten 4pv tauko), se vähentää kuukautiskipua. Tarvittaessa vaihto esim. Mirellaan, jos vaikeuksia säännöllisessä käytössä.
 
-Lisäksi voi käyttää tulehduskipulääkkeitä. Lääkkeettömistä hoidoista esim. liikunta ja lämpövoivat helpottaa kipuja.
+Lisäksi voi käyttää tulehduskipulääkkeitä. Lääkkeettömistä hoidoista esim. liikunta ja lämpö helpottaa kipuja.
 
-Jos oireet jatkuvat ja varsinkin jos kipuprofiilissa on tapahtunut muutos (esim. kivuttomat muuttuvat kivuliaiksi tai kipu alkaa jo ennen vuodon alkua), niin gynekologinen tutkimus ja tarvittaessa tulehdusnäytteet + papakoe tarpeen. Samoin ultraääni ja selvitys, jos epäily endometrioosista tai adenomyoosista. Hoito voidaan aloittaa oireiden perusteella perusterveydenhuollossa. Lähete gynekologille jos kipu ei helpota em. hoidoilla. 
+Jos oireet jatkuvat ja varsinkin jos kipuprofiilissa on tapahtunut muutos (esim. kivuttomat muuttuvat kivuliaiksi tai kipu alkaa jo ennen vuodon alkua), niin gynekologinen tutkimus ja tarvittaessa tulehdusnäytteet + papakoe tarpeen. Lähete gynekologille jos kipu ei helpota em. hoidoilla. 
   </div>
 </div>
 
@@ -365,19 +375,26 @@ Itse pitkittyneen vuodon tai tiputtelun hoitona progestiinitablettiehkäisyn aik
   </button>
   <div class="solution-content">
 
+Kohdunkaulan tilannetta seurataan perusterveydenhuollossa 1–3 viikon välein raskausviikolle 34+6 asti, jos esiintyy epäsäännöllisiä mutta potilasta häiritseviä supistuksia tai kohdun supistusherkkyyttä mutta kohdunkaula ei ole kypsä. Perusterveydenhuollosta kirjoitetaan tarvittaessa sairauslomaa ja suljetaan pois infektio supistelun syynä (virtsatieinfektio, klamydia).
+
+Ei myöskään tarvitse lähettää, jos on kypsä kohdunkaula ilman oireita raskauden kestettyä vähintään 35+0 viikkoa.
+
+---
+
 Päivystyslähete äitiyspoliklinikalle tehdään, jos
 
 <li>säännöllisiä kivuliaita supistuksia on alle kymmenen minuutin välein yli 60 minuutin ajan riippumatta kohdunkaulan tilanteesta tai raskauden kestosta</li>
 <li>ilmenee veristä vuotoa</li>
-<li>epäillään lapsivedenmenoa</li>
+<li>epäillään lapsivedenmenoa (voi sinänsä PTH:ssakin luotettavimmin varmentaa PAMG-1- (tai IGFBP-1-) testillä; näyte pumpulitikulla emättimen pohjukasta, verenvuoto voi 
+väärän pos; UÄ:llä EI diagnosoida vedenmenoa </li>
 <li>sikiökalvot ovat näkyvissä spekulatutkimuksessa < 35 rvk</li>
-<li>on epäsäännöllisiin supistuksiin tai painontunteeseen liittyvä kypsä kohdunkaula < 35 rvk</li>
+<li>on epäsäännöllisiin supistuksiin tai painontunteeseen liittyvä kypsä kohdunkaula < 35 rvk; Kohdunkaulakanavan kypsyyttä voi arvioida Bishopin pisteillä (kts. kuva alla)</li>
 
 ---
 
-Ajanvarauslähete äitiyspoliklinikalle tehdään ennen raskausviikkoa 34+0, jos raskaana olevalla on
+Ajanvarauslähete äitiyspoliklinikalle tehdään ennen raskausviikkoa 35+0, jos raskaana olevalla on
 
-<li>aikaisemmin ollut hyvin ennenaikainen synnytys tai myöhäinen keskenmeno (lähete jo alkuraskaudessa)</li>
+<li>aikaisemmin ollut hyvin ennenaikainen synnytys (<28rvk) tai myöhäinen keskenmeno (lähete jo alkuraskaudessa)</li>
 <li>aikaisemmin ollut hieman tai kohtalaisesti ennenaikainen synnytys yhdistyneenä kohdun supistusherkkyyteen</li>
 <li>muu ennenaikaisen synnytyksen riskitekijä yhdistyneenä kohdun supistusherkkyyteen</li>
 <li>kypsä kohdunkaula ilman supistustuntemuksia tai muita oireita</li>
@@ -387,7 +404,7 @@ Ajanvarauslähete äitiyspoliklinikalle tehdään ennen raskausviikkoa 34+0, jos
 Erikoissairaanhoitoon ei tarvitse lähettää raskaana olevaa, jolla on
 
 <li>epäsäännölliset supistukset, mutta kohdunkaula ei ole kypsä</li>
-<li>kypsä kohdunkaula ilman oireita raskauden kestettyä yli 34+0 viikkoa</li>
+<li>kypsä kohdunkaula ilman oireita raskauden kestettyä yli 35+0 viikkoa</li>
 
 ---
 
@@ -401,8 +418,11 @@ Seurantakäynnin sopiminen perusterveydenhuoltoon:
 Hoito: 
 
 <li>Jos synnytys on käynnistynyt, niin sitä ei sinänsä pysäytä mikään hoito</li>
-<li>Jos potilas täyttää sairaalahoidon kriteerit (lähetä jos et ole varma), niin sairaalahoidossa/siirron ajan (eivät siis ole avosektorilla rutiinisti käytettäviä lääkkeitä) voidaan käyttää po nifedipiiniä tai iv atosibaania (oksitosiinireseptoriantagonisti) tokolyysinä tarvittaessa (pyritään pitkittämään raskauden kestoa siten, että ehditään siirtymään sairaalahoitoon ja antamaan glukokortikoidihoito sikiön keuhkojen kypsyttämiseksi ja tarvittaessa magnesiumsulfaatti)</li>
+<li>Jos potilas täyttää sairaalahoidon kriteerit (lähetä jos et ole varma), niin sairaalahoidossa/siirron ajan (eivät siis ole avosektorilla rutiinisti käytettäviä lääkkeitä) voidaan käyttää po nifedipiiniä tai iv atosibaania (oksitosiinireseptoriantagonisti) tokolyysinä tarvittaessa (pyritään pitkittämään raskauden kestoa siten, että ehditään siirtymään sairaalahoitoon ja antamaan glukokortikoidihoito (< rv 35) sikiön keuhkojen kypsyttämiseksi ja tarvittaessa magnesiumsulfaatti (<rv 32)). Tokolyysi annetaan, kun raskaus on kestänyt 22+5–34+6 viikkoa ja kortikoidihoito on arvioitu tarpeelliseksi.</li>
+<li>Vaginaalisesti annosteltu progesteroni saattaa ehkäistä ennenaikaista synnytystä naisilla, joilla on aikaisemmin ollut hyvin ennenaikainen synnytys tai joilla kohdunkaulan pituus ennen raskausviikkoa 22+0 on alle 25 mm. Myös tukilanka cervixissä voi joskus olla aiheellinen, jos kohdunkaula on todellä lyhyt tai on historiassa ongelmia -- poistetaan H35-36 ja lanka poistettava heti mikäli supistukset alkavat (ettei cx repeydy). </li>
 
+![](images/bishop.png)
+![](images/eshperusteet.png)
   </div>
 </div>
 
@@ -419,7 +439,7 @@ Uusintareseptit esim. pitkäaikaislääkkeistä eivät käy vastauksista, esim. 
   <div class="solution-content">
 
 <li>Parasetamoli: kivun ja kuumeen hoito. Ensisijainen särkylääke raskaudessa (enintään 3-4 g/vrk). Tulehduskipulääkkeitä (NSAID) pääasiassa vältetään, erityisesti raskauden loppuvaiheessa</li>
-<li>Rautavalmisteet: raudanpuuteanemian tai pienten rautavarastojen (ferritiini) hoito. Esim. noin 100 mg elementtirautaa vuorokaudessa, ja Hb-seuranta</li>
+<li>Rautavalmisteet: raudanpuuteanemian tai pienten rautavarastojen (ferritiini) hoito. Esim. noin 100 mg joka toinen vrk, ja Hb-seuranta</li>
 <li>Foolihappo: hermostoputken sulkeutumishäiriöiden ehkäisy. Perusannos 0,4 mg/vrk ja suurempi annos riskiryhmille (1mg, jos diabetes, epilepsia-/litiumlääkitys, BMI yli 30 tai suoliston imeytymishäiriö; 4mg jos jommallakummalla vanhemmista tai aiemmalla lapsella keskushermostoputken sulkeutumishäiriö)</li>
 <li>Pahoinvointilääkkeet: raskauspahoinvoinnin ja oksentelun hoito. Ensisijaisesti antihistamiini joko yksin tai yhdistelmävalmisteena pyridoksiinin kanssa (B6-vitamiini+meklotsiini, meklotsiini, syklitsiini) ja tarvittaessa toissijaisena vaihtoehtona metoklopramidi tai proklooriperatsiini (huomioi ekstrapyramidaalisten haittavaikutusten riski) tai ondansetroni (suositellaan vasta raskausviikon 10 jälkeen mahdollisesti hieman suurentuneen sikiön suulakihalkioriskin takia)</li>
 <li>Närästys on yleistä ja saattaa myös voimistaa pahoinvointia. Omepratsoli 20–40 mg/vrk tai muut protonipumpun estäjät, sukralfaatti, antasidit, H2-reseptorin salpaajat... kaikki sallittuja perustasolla</li>
@@ -447,7 +467,7 @@ Hoida potilas ja laadi potilaan sairauskertomus (lisää puuttuvat tiedot kuvitt
   <div class="solution-content">
 
 
-Potilaalla selkeitä vaihdevuosioireita ja kierron epäsäännöllistymistä tyypilliseen ikään -> voidaan käytännössä hoitaa vaihdevuosina ilman sen suurempaa selvittelyä (tietysti anamnestisesti kysellään punaisen lipun oireista yms.). Raskaustestiä voidaan harkita, jos sille mahdollisuus. 
+Potilaalla selkeitä vaihdevuosioireita ja kierron epäsäännöllistymistä vaihdevuosille tyypillisessä iässä -> voidaan käytännössä hoitaa vaihdevuosina ilman sen suurempaa selvittelyä (tietysti anamnestisesti kysellään punaisen lipun oireista yms.). Raskaustestiä voidaan harkita, jos sille mahdollisuus. 
 
 Hoitovaihtoehtoja ovat yhdistelmähormonikorvaushoito (potilaalla kohtu tallella -> progestiini siis tarvitaan mukaan) ja sen eri annostelumuodot sekä niiden lisäksi hormonittomat hoitovaihtoehdot. Lisäksi kysellään paikallisoireista ja tarvittaessa aloitetaan paikallishoito. 
 
@@ -485,7 +505,7 @@ Lisäksi selvitetään mm. sydän- ja verisuonitautiriski (ensisijaista on hoita
 
 Gynekologinen tutkimus on aiheellinen, jos on esiintynyt seuraavia oireita: tiputteluvuoto, yhdynnänjälkeinen vuoto, postmenopausaalinen vuoto tai muu olennainen muutos vuodossa, alavatsakivut tai painontunne alavatsalla, hankalat limakalvo-oireet, poikkeava valkovuoto tai virtsankarkailu. Oireettomalle ei tarvitse tehdä gyn tutkimusta. Munasarjojen ultraäänitutkimus ei tuo lisäarvoa vaihdevuosien diagnostiikkaan; tehdään vain jos on UÄ:tä velvottavia oireita (vuoto, palpaatiolöydös yms). 
 
-Rinnat tutkitaan. Jos potilas on hoita aloitettaessa seulontaikäinen, varmistetaan, että kansallisen seulontaohjelman mukaiset mammografiatutkimukset on tehty kahden vuoden välein. Mielellään mammografia olisi viimeksi tehty n. vuoden sisällä hoidon aloituksesta. Mikäli seulontatutkimus on jäänyt väliin, potilas lähetetään mammografiaan. Jos potilas ei ole seulontaikäinen ja hän on oireeton, systeemisen hormonihoidon aloituksessa ja seurannassa ei tarvita mammografioita. 
+Rinnat tutkitaan. Jos potilas on hoitoa aloitettaessa seulontaikäinen, varmistetaan, että kansallisen seulontaohjelman mukaiset mammografiatutkimukset on tehty kahden vuoden välein. Mielellään mammografia olisi viimeksi tehty n. vuoden sisällä hoidon aloituksesta. Mikäli seulontatutkimus on jäänyt väliin, potilas lähetetään mammografiaan. Jos potilas ei ole seulontaikäinen ja hän on oireeton, systeemisen hormonihoidon aloituksessa ja seurannassa ei tarvita mammografioita. 
 
 Hoidon aloitusta varten riittää, että papa on otettu seulontajärjestelmän mukaisesti edeltävien viiden vuoden aikana, ellei aikaisempien solumuutosten takia tiheämpi seuranta ole tarpeen. Mahdollinen kohdunkaulan solumuutos tai papilloomaviruspositiivisuus eivät suoraan ole este systeemisen hormonihoidon aloittamiselle. 
 
@@ -522,15 +542,21 @@ Emättimen limakalvo lievästi atrofinen, muuten siistit limakalvot. Portiossa e
 
 Pituus 165 cm, paino 82 kg, BMI 30, RR 128/80, pulssi 74.
 
-Suunnitelma:
+**Suunnitelma:**
 
-Vaikuttaa vaihdevuosioireilta. Potilaalla kohtalaiset vasomotoriset oireet sekä lievä emättimen atrofia. Ei vasta-aiheita hormonikorvaushoidolle. Keskusteltu potilaan kanssa HRT:n hyödyt ja haitat sekä myös käyty läpi hormonittomia vaihtoehtoja sekä elämäntapahoitoja. Halukas kokeilemaan hormonikorvaushoitoa, ei tarvetta ehkäisylle eikä halua kierukkaa asennettavan. Aloitetaan divigel 0.5g kerran vuorokaudessa, voi sitä tarvittaessa nostaa 1g (eli 2 annospussia) 1x1. Syklisesti siihen liitetään Terolut 10mg 1 tabl 12-14 päivän ajan joka toinen kuukausi. 
+Vaikuttaa vaihdevuosioireilta. Potilaalla kohtalaiset vasomotoriset oireet sekä lievä emättimen atrofia. Ei vasta-aiheita hormonikorvaushoidolle. Keskusteltu potilaan kanssa HRT:n hyödyt ja haitat sekä myös käyty läpi hormonittomia vaihtoehtoja sekä elämäntapahoitoja. Halukas kokeilemaan hormonikorvaushoitoa, ei tarvetta ehkäisylle eikä halua kierukkaa asennettavan. Aloitetaan *divigel 1g 0.5 x1, voi sitä tarvittaessa nostaa 1g (eli 1 kokonainen annospussi) 1x1. Syklisesti siihen liitetään Terolut 10mg 1 tabl 12-14 päivän ajan joka toinen kuukausi. 
 
 Ylipaino pahentaa kuumia aaltoja. Keskusteltu terveellisistä elämäntavoista. 
 
 Paikallisoireisiin vagifem 10 mikrog 1x1 iltaisin 2 viikon ajan, sitten ylläpitona 1 puikko 2krt viikossa jatkuvana.
 
 Soittokontrolli 3kk jälkeen oireista. 
+
+---
+
+*Divigel on kotimaista tuotantoa ja sen takia sen saatavuus on yleensä parempi kuin muiden tuotteiden (HRT:n saatavuuden kanssa on paljon ongelmia). Sitä saa siis 1g ja 0.5g pusseissa, mutta 0.5g pussit ovat kalliimpia. Voi siis kirjoittaa 1g pusseja ja ohjata käyttämään puolikkaan (apteekista saattaa tulla potilaalle ohjeeksi, että näin ei saisi tehdä, mutta kyllä saa).
+
+Paikallishoitoon voidaan myös lisätä emätinpuikon rinnalle (/tilalle) esim. Vaginelle, joka on voide ja auttaa paremmin ulkosynnyttimien kuivuuteen, koska leviää. 
 
   </div>
 </div>
@@ -569,7 +595,7 @@ Sädehoito ei kuulu rutiinihoitoon, koska tauti leviää tyypillisesti koko vats
   <div class="solution-content">
       O
 
-Aurallinen migreeni on yhdistelmäehkäisyn (EE-pillerit) vasta-aihe, mutta se ei ole ehdoton vasta-aihe vaihdevuosien hormonikorvaushoidolle. Hormonikorvaushoidossa estrogeeniannos on pieni ja estrogeeni on luonnollista (estradioli), joten aivohalvausriski on pienempi kuin ehkäisypillereillä. Suositeltavin vaihtoehto on iholta annosteltava estradioli, joka ei vaikuta hyytymiseen. 
+Aurallinen migreeni on yhdistelmäehkäisyn (EE-pillerit) vasta-aihe, mutta se ei ole ehdoton vasta-aihe vaihdevuosien hormonikorvaushoidolle. Hormonikorvaushoidossa estrogeeniannos on pieni ja estrogeeni on luonnollista (estradioli), joten aivohalvausriski on pienempi kuin ehkäisypillereillä. Suositeltavin vaihtoehto on iholle annosteltava estradioli, joka ei vaikuta hyytymiseen. 
   </div>
 </div>
 
@@ -590,7 +616,7 @@ Sisältää _kypsiä kudoksia kaikista kolmesta itulehdestä_ (ektodermi, mesode
 
 Usein oireeton. Komplikaatioina voivat olla kiertymä, repeämä (kemiallinen peritoniitti) ja harvoin maligni transformaatio (levyepiteelikarsinooma, noin 1-2 %)
 
-Hoitona on joko dermoidin enukleaatio tai kohdun sivuelimen poisto
+Hoitona on tarvittaessa joko dermoidin enukleaatio tai kohdun sivuelimen poisto
 
 ---
 
@@ -626,7 +652,7 @@ Mammografiaseulonta on Suomessa maksuton ja vapaaehtoinen rintasyövän joukkota
   <div class="solution-content">
       V
 
-Trimetopriimi on foolihapon antagonisti, ja se vältetään raskauden aikana, erityisesti ensimmäisellä kolmanneksella (hermostoputken sulkeutumishäiriöiden ja sydänvikojen riski).
+Trimetopriimi on foolihapon antagonisti ja sen käyttöä vältetään raskauden aikana, erityisesti ensimmäisellä kolmanneksella (hermostoputken sulkeutumishäiriöiden ja sydänvikojen riski).
 
 Minkään mikrobilääkkeen ei ole osoitettu olevan ylivertainen muihin verrattuna raskaudenaikaisen bakteriurian tai akuutin kystiitin hoidossa. Sopivia mikrobilääkkeitä ovat **nitrofurantoiini, pivmesillinaami, beetalaktaamit ja fosfomysiini.** Nitrofurantoiinia ei suositella synnytyksen aikaan (raskausviikot 38–42), sillä vastasyntyneellä on kehittymättömän erytrosyyttientsyymijärjestelmän vuoksi hemolyyttisen anemian riski (hemolyysin riskiä pidetään kuitenkin hyvin pienenä (0,0004 %)). 
 
@@ -655,7 +681,7 @@ _Huom! Raskauden aikana seulotaan ja hoidetaan oireetonta bakteriuriaa poiketen 
 
 Riski sikiön vakavalle anemialle veriryhmäimmunisaatiosta johtuen on suurin kolmannella kolmanneksella, vaikka voikin jo alkaa toisella kolmanneksella. Äidin IgG-vasta-aineet siirtyvät istukan läpi sikiöön tehokkaammin loppuraskaudessa. Ensimmäisessä raskaudessa äiti immunisoituu yleensä vasta loppuraskaudessa tai synnytyksessä (sikiön solut pääsevät äidin verenkiertoon), joten ensimmäinen lapsi on useimmiten terve. Riski kohdistuu seuraaviin RhD-positiivisiin sikiöihin.
 
-Jos kysymyksessä tarkoitettiinkin rokottamista (onhan sekin immunisaatiota), niin elävien heikennettyjen rokotusten suhteen riski sikiölle on sinänsä (ainakin teoreettisesti) suurin ensimmäisellä kolmanneksella (elinten kehitys (organogeneesi) on käynnissä.), vaikkakin vasta-aihe säilyy koko raskauden aikana.  
+Jos kysymyksessä tarkoitettiinkin rokottamista (onhan sekin immunisaatiota), niin elävien heikennettyjen rokotusten suhteen riski sikiölle on sinänsä (ainakin teoreettisesti) suurin ensimmäisellä kolmanneksella (elinten kehitys (organogeneesi) on käynnissä), vaikkakin vasta-aihe säilyy koko raskauden aikana.  
 
 ---
 
@@ -725,16 +751,6 @@ Kattava anamneesi ja status sekä virtsaamispäiväkirja ovat tärkeimmät työk
   </button>
   <div class="solution-content">
       
-Elintapamuutoksilla voidaan helpottaa sekä pakko- että ponnistusinkontinenssia. Mm. _laihdutus_ (5–10 %) vähentää karkaamisongelmia ja parantaa elämänlaatua. Runsaasti nesteitä nauttiville voidaan suositella _nesterajoitusta_ (yleensä 1.5–2 l/vrk on riittävä nestemäärä) -- vältetään myös mahdollisesti _ärsyttäviä juomia_ (kahvi, tee, kofeiini, alkoholi ja hiilihappopitoiset juomat). _Ummetuksen hoito ja tupakoimattomuus auttavat._
-
-**Lantionpohjan lihasten harjoittelu** on tehokas hoito erityisesti ponnistusvirtsankarkailussa, mutta mahdollisesti myös muissa inkontinenssityypeissä. Jos ohjatulla harjoittelulla ei saada tuloksia 2 kk:ssa, ohjaa asiaan perehtyneelle fysioterapeutille biopalauteavusteiseen harjoitteluun. Pakkoinkontinenssin fysioterapiassa käytetään lisäksi säärihermon tai häpyhermon sähköstimulaatiota rakkolihaksen supistelun rauhoittamiseksi sekä **virtsarakon koulutusta (tietoinen virtsausvälien pidentäminen).**
-
----
-
-**Paikallinen estrogeenihoito:** Urogenitaaliatrofia korjaantuu, ulkosynnyttimien kutina vähenee, virtsarakon ärsytysoireet helpottuvat ja virtsatietulehdukset vähenevät. Hoidon alussa saattaa esiintyä kutinaa ja kirvelyä, josta on syytä kertoa potilaalle. Näyttää parantavan tai helpottavan erityisesti pakkoinkontinenssin oireita vaihdevuosi-iän ylittäneillä naisilla. 
-
----
-
 Ponnistusinkontinenssissa lääkehoidon merkitys on vähäinen, mutta pakkoinkontinenssissa käytetään erityisesti **antikolinergejä ja beeta-3-agonisteja** (mirabegroni, vibegroni), jos muut toimet eivät riitä. Varsinkin antikolinergien kanssa pitää huomioida mm. interaktiot, vasta-aiheet ja haittavaikutukset (esim. suun kuivuminen, näön hämärtyminen, asentohypotonia, ummetus ja virtsaumpi, jotka voivat olla hankalia iäkkäillä). 
 
 Tässä esimerkki lääkkeiden käyttömallista: 
@@ -744,6 +760,25 @@ Beeta-3-agonisti mirabegronilla (Betmiga) voidaan aloittaa esim. 50mg x1 2kk aja
 <li>Jos auttaa hyvin, niin voi jatkaa</li>
 <li>Jos auttaa vähän, mutta ei tarpeeksi -> voi kokeilla jotain antikolinergia rinnalla; esim. Spasmo-Lyt</li>
 <li>Jos ei apua ollenkaan, niin voi kokeilla pelkästään jollain antikolinergilla 2kk ajan; esim. Spasmo-Lyt</li>
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+      
+Elintapamuutoksilla voidaan helpottaa sekä pakko- että ponnistusinkontinenssia. Mm. _laihdutus_ (5–10 %) vähentää karkaamisongelmia ja parantaa elämänlaatua. Runsaasti nesteitä nauttiville voidaan suositella _nesterajoitusta_ (yleensä 1.5–2 l/vrk on riittävä nestemäärä) -- vältetään myös mahdollisesti _ärsyttäviä juomia_ (kahvi, tee, kofeiini, alkoholi ja hiilihappopitoiset juomat). _Ummetuksen hoito ja tupakoimattomuus auttavat._
+
+**Lantionpohjan lihasten harjoittelu** on tehokas hoito erityisesti ponnistusvirtsankarkailussa, mutta mahdollisesti myös muissa inkontinenssityypeissä. Jos ohjatulla harjoittelulla ei saada tuloksia 2 kk:ssa, ohjaa asiaan perehtyneelle fysioterapeutille biopalauteavusteiseen harjoitteluun. Pakkoinkontinenssin fysioterapiassa käytetään lisäksi säärihermon tai häpyhermon sähköstimulaatiota rakkolihaksen supistelun rauhoittamiseksi sekä **virtsarakon koulutusta (tietoinen virtsausvälien pidentäminen).**
+
+---
+
+**Paikallinen estrogeenihoito:** Urogenitaaliatrofia korjaantuu, ulkosynnyttimien kutina vähenee, virtsarakon ärsytysoireet helpottuvat ja virtsatietulehdukset vähenevät. Hoidon alussa saattaa esiintyä kutinaa ja kirvelyä, josta on syytä kertoa potilaalle. Näyttää parantavan tai helpottavan erityisesti pakkoinkontinenssin oireita vaihdevuosi-iän ylittäneillä naisilla. 
 
 ---
 
@@ -819,6 +854,11 @@ Luettele endometrioosityypit, kipuanamneesi, status, hoito ja hoidon tavoitteet 
 <li>Kirurginen hoito on aiheellista, kun oireisiin ei saada riittävää apua lääkkeillä, endometrioosi aiheuttaa obstruktio-oireita (hydronefroosi, suoli) tai tutkimuksissa todetaan kookas endometriooma (halkaisija > 5–6 cm). Leikkaushoidon pitkäaikaishyöty kivunhoidollisesti jää usein epävarmaksi ja varsinkin kipuoireet usein palaavat. Hormonihoidon säännöllinen käyttö on tärkeää myös mahdollisen leikkaushoidon jälkeen pesäkkeiden uusiutumien estämiseksi.</li>
 <li>Hedelmällisyyshoidot tarvittaessa, jos raskaus on toiveena.</li>
 
+![](images/endom.png)
+![](images/endometrioosiua.png)
+![](images/endometriooma.png)
+![](images/endometrioosihoito.png)
+![](images/endometrioosiesh.png)
   </div>
 </div>
 
@@ -850,7 +890,7 @@ Estradioli (esim. Vagifem-emätinpuikot), estrioli (esim. Vaginelle-emätinemuls
   </button>
   <div class="solution-content">
       
-Mirena
+Mirena (52 mg levonorgestreelia)
 
 ---
 
@@ -868,14 +908,14 @@ Mirena on ainoa kierukka, jolla on myös käyttöindikaatio vaihdevuosien yhdist
   </button>
   <div class="solution-content">
       
-Traneksaamihappo ja NSAID 
+**Traneksaamihappo ja NSAID**
 
---
+---
 
 Essentiaalisen menorragian (ei tunnistettua taustasyytä) hoito: 
 
 <li>Tulehduskipulääkkeet (ei ASA) normaaliannoksella vähentävät kuukautisvuodon määrää 10–50 % ja helpottavat kuukautiskipuja. Verenvuototaipumus ei ole NSAID:n käytön ehdoton vasta-aihe, mutta on hyvä huomioida vuoto-oireilun mahdollinen lisääntyminen ja käyttää vuototaipumuspotilailla ensisijaisesti COX-2-selektiivisiä valmisteita.</li>
-<li>Traneksaamihappo 2–3 tbl × 3 (1–1,5 g x3) käytettynä 2–3 vrk:n ajan vuodon ollessa runsain vähentää vuotoa n. 20–60. Epidemiologisissa väestötutkimuksissa ei ole osoitettu tromboembolisia vaikutuksia. Tukosriskiin vaikuttavat tekijät, kuten ylipaino, on kuitenkin huomioitava lääkkeen säännöllisessä käytössä.</li>
+<li>Traneksaamihappo 2–3 tbl × 3 (1–1,5 g x3) käytettynä 2–3 vrk:n ajan vuodon ollessa runsain vähentää vuotoa n. 20–60%. Epidemiologisissa väestötutkimuksissa ei ole osoitettu tromboembolisia vaikutuksia. Tukosriskiin vaikuttavat tekijät, kuten ylipaino, on kuitenkin huomioitava lääkkeen säännöllisessä käytössä.</li>
 <li>Yhdistelmäehkäisyvalmisteet vähentää vuotoa 35–70 %. Huomioi riskitekijät.</li>
 <li>Hormonikierukka, joka sisältää 52 mg levonorgestreelia (eli Mirena), vähentää vuodon määrää 70–95 % ja parantaa huomattavasti elämänlaatua. Pienempien kierukoiden tehosta runsaiden kuukautisvuotojen hoidossa ei ole tutkimuksia. Jos runsaat kuukautiset johtavat merkittävään anemiaan (esim. Hb < 115), progestiinikierukka (Mirena) asetetaan sairauden hoitona perusterveydenhuollossa kunnan maksamana. Hormonikierukka vähentää vuotoa tehokkaammin kuin suun kautta otettavat progestiinivalmisteet.</li>
 <li>Kohdun limakalvon tuhoaminen ei ole runsaiden kuukautisvuotojen ensisijainen hoito, mutta sitä voidaan harkita potilaille, joille muut hoitomuodot eivät sovi tai joilla leikkausriskit ovat suuret.</li>
@@ -902,11 +942,11 @@ Dydrogesteroni (Terolut) tai Medroksiprogesteroni (Provera)
 
 ---
 
-Jos potilaalla on (varsinkin sekundaarinen, mutta periaatteessa voidaan tehdä primäärissäkin) amenorrea, niin voidaan tehdä progestiinikoe, jossa annetaan 10–14 vuorokauden ajan progestiinia (esimerkiksi 10 mg dydrogesteronia (Terolut) kerran vuorokaudessa). Mikäli potilaan kohdun limakalvo (endometrium) on estrogeeninerityksen seurauksena paksuuntunut, seuraa kuurin jälkeen tyhjennysvuoto. 
+Jos potilaalla on (varsinkin sekundaarinen, mutta periaatteessa voidaan tehdä primäärissäkin) amenorrea, niin voidaan tehdä progestiinikoe, jossa annetaan 10–14 vuorokauden ajan progestiinia (esimerkiksi 10 mg dydrogesteronia (Terolut) kerran vuorokaudessa). Mikäli potilaan kohdun limakalvo (endometrium) on estrogeenierityksen seurauksena paksuuntunut, seuraa kuurin jälkeen tyhjennysvuoto. 
 
-Positiivisessa kokeessa siis ongelma on anovulaatio ja voidaan tilaa hoitaa progestiinikuureilla 3 kk:n välein tai aloittaa hoito yhdistelmäehkäisy- tai progestiinitableteilla tai asentamalla hormonikierukka. 
+Positiivisessa kokeessa siis ongelma on anovulaatio ja voidaan tilaa hoitaa progestiinikuureilla 3 kk:n välein tai aloittaa hoito yhdistelmäehkäisy- tai progestiinitableteilla tai asentamalla hormonikierukka. Tietysti myös juuriongelman hoito aiheellista (esim. laihdutus). 
 
-Jos vuotoa ei tule, viittaa se pidempiaikaiseen estrogeenivajeeseen. Progestiinikuurilla käynnistetty tyhjennysvuoto ei kuitenkaan korjaa amenorrean taustasyytä. -> fertiili-ikäisistä lähete jatkotutkimuksiin. 
+Jos vuotoa ei tule, viittaa se pidempiaikaiseen estrogeenivajeeseen -> lähete jatkotutkimuksiin. 
       
 ---      
 
@@ -1090,11 +1130,15 @@ Huonokuntoiselle, matalapaineiselle potilaalle (sokin vaara) asetetaan välittö
   </button>
   <div class="solution-content">
 
-Mirena (52mg levonorgestreelikierukka) 
+Mirena (52mg levonorgestreelikierukka), NSAID, traneksaamihappo
 
 ---
 
-Oireeton myooma ei vaadi hoitoa eikä seurantaa. Kookkaat, nopeakasvuiset ja oireita aiheuttavat myoomat hoidetaan
+Oireeton myooma ei vaadi hoitoa eikä seurantaa. 
+
+Lääkehoidolla myoomia ei voida poistaa, mutta oireita voidaan helpottaa. Traneksaamihappo niukentaa vuotoja. Tulehduskipulääkkeitä voidaan käyttää kuukautiskipujen hoitoon (ja vuotojen niukentamiseen). Hormonikierukka niukentaa myös myoomien aiheuttamia runsaita kuukautisvuotoja.
+
+Leikkaushoito tulee kyseeseen, jos oireet ovat hankalia tai myooma on kovin nopeasti kasvanut. Leikkaushoidon aiheellisuus perustuu yksilölliseen arvioon.
 
 <li>Submukoottiset myoomat soveltuvat erityisen hyvin hysteroskooppisesti poistettaviksi, jos myoomasta suurin osa on ontelon puolella ja koko on alle 4 cm</li>
 <li>Myoomien enukleaatioleikkaus voidaan tehdä, jos potilaalla on raskaustoive ja myoomien ajatellaan heikentävän raskaaksi tulemista. Myooma on kuitenkin harvoin (< 2 %) syynä lapsettomuuteen. Jos kohtuontelo avautuu leikkauksen aikana, suositellaan sektiota synnytystavaksi</li>
@@ -1165,7 +1209,8 @@ Tautiin liittyy hoitamattomana pieni syöpäriski (harvinainen, alle 5 %:lla pot
 Ensisijainen hoito (lapsilla pääasiassa samanlainen kuin aikuisilla; ehkä ryhmän III voiteita käytetään useammin) on **tarpeeksi pitkinä kuureina käytetty ryhmän IV (tai ryhmän III) glukokortikoidivoide.** Useimmiten käytetty hoito-ohjelma on seuraavanlainen: 
 
 <li>**Ryhmän IV glukokortikoidivoide iltaisin päivittäin 1 kk:n ajan, sen jälkeen joka 2. päivä 1 kk:n ajan ja sitten 2 kertaa viikossa 1 kk:n ajan**</li>
-<li>3–6 kk:n välein arvioidaan, onko tauti rauhoittunut. Jos oireet palaavat, hoitoa on jatkettava. **Monesti tarvitaan oireiden hallintaan ja arpeutumisen estoon ylläpitohoitoa,** esim. ryhmän III–IV glukokortikoidivoide 1–2 kertaa viikossa. Hyvä turvallisen hoidon nyrkkisääntö: alkuvaiheen tehostetun hoidon jälkeen rauhallisessa vaiheessa (ylläpito- tai ”tarvittaessa”-hoito) 30 g:n tuubin tulisi riittää 3 kk aikuisella ja 6 kk lapsella (ryhmän IV tai III glukokortikoidivoide). Hoitona voidaan kokeilla myös kuureittain ja/tai ylläpitohoitona kalsineuriininestäjävoiteita (3–6 kk:n kuureina). </li>
+<li>3–6 kk:n välein arvioidaan, onko tauti rauhoittunut. Valkojäkälällä on uusiutumistaipumus, ja uusiutuman yhteydessä potilas tulee ohjeistaa aloittamaan uudelleen glukokortikoidivoidekuuri. Viimeistään toisen hoitokuurin jälkeen on harkittava **ylläpitohoitoa,** esim. ryhmän III–IV glukokortikoidivoide 1–2 kertaa viikossa. </li>
+<li>Potilaat - toisinaan lääkärit ja apteekin henkilökuntakin - suhtautuvat varauksella glukokortikoidivoiteiden käyttöön ulkosynnytinalueella. Ehkä eniten pelätään paikallisen glukokortikoidin aiheuttavan mahdollisesti ihon atrofiaa. Australialaisessa tutkimuksessa valkojäkäläpotilaat käyttivät taudin aktiivisuuden mukaan erivahvuisia glukokortikoidivoiteita keskimäärin 4,7 vuoden ajan. Ohjeenmukaisesti voidetta käyttäneiden ryhmässä ihon atrofiaa todettiin 1 %:lla potilaista. Atrofiamuutokset korjaantuivat kaikilla potilailla, kun glukokortikoidivoiteen vahvuutta pienennettiin. Eurooppalaisen hoitosuosituksen mukaan valkojäkälän ylläpitohoitoa glukokortikoidivoiteella voi käyttää hyvinkin pitkiä aikoja turvallisesti. **Hyvä turvallisen hoidon nyrkkisääntö: alkuvaiheen tehostetun hoidon jälkeen rauhallisessa vaiheessa (ylläpito- tai ”tarvittaessa”-hoito) 30 g:n tuubin tulisi riittää 3 kk aikuisella** ja 6 kk lapsella (ryhmän IV tai III glukokortikoidivoide). Hoitona voidaan kokeilla myös kuureittain ja/tai ylläpitohoitona kalsineuriininestäjävoiteita (3–6 kk:n kuureina ja ylläpitohoitona). Voiteiden määrääminen edellyttää perehtymistä valmisteisiin. Toistaiseksi ei ole riittävästi kokemusta niiden pitkäaikaiskäytöstä. Kalsineuriinin estäjää voidaan ainakin harkita silloin, kun glukokortikoidivoidetta ei voida käyttää tai potilas ei uskalla sitä käyttää.</li>
 
 ---
 
@@ -1178,6 +1223,8 @@ Lääkevoiteen lisäksi hoidossa saattavat hyödyttää:
 <li>arpikomplikaatioita hoidetaan tarvittaessa operatiivisesti</li>
 
 ![](images/lsa.png)
+![](images/lsa2.png)
+
 
   </div>
 </div>
@@ -1286,7 +1333,7 @@ Positiivinen IgG-tulos yhdessä negatiivisen IgM-tuloksen viittaa aiemmin sairas
 
 Virus tartuttaa sikiön noin 30 %:ssa. 
 
-Se tuhoaa punasolujen esiasteita ja aiheuttaa **sikiön anemian ja mahdollisesti hydropsin** (turvotus, asiitti, sydämen laajentuminen), keskenmenon tai kohtukuoleman (riski noin 5-10 %, suurin viikoilla 9-20, kun maksassa on punasolutuotantoa).
+Se tuhoaa punasolujen esiasteita ja aiheuttaa **sikiön anemian ja mahdollisesti hydropsin** (turvotus, askites, sydämen laajentuminen), keskenmenon tai kohtukuoleman (riski noin 5-10 %, suurin viikoilla 9-20, kun maksassa on punasolutuotantoa).
 
   </div>
 </div>
@@ -1301,12 +1348,12 @@ Se tuhoaa punasolujen esiasteita ja aiheuttaa **sikiön anemian ja mahdollisesti
 
 Lähete äitiyspoliklinikalle (sikiölääketiede).
 
-Ultraääniseuranta 1-2 viikon välein noin 8-12 viikon ajan infektiosta: sikiön hydropsin merkit (asiitti, pleuranesteet, ihon turvotus, kardiomegalia, istukan turvotus, polyhydramnion). 
+Ultraääniseuranta 1-2 viikon välein noin 8-12 viikon ajan infektiosta: sikiön hydropsin merkit (doppler-virtauslöydökset, askites, pleuranesteet, ihon turvotus, kardiomegalia, istukan turvotus, polyhydramnion). 
 
   </div>
 </div>
 
-## Miten synnytyspelkoa hoidetaan suomessa? {#Miten-sype}
+## Miten synnytyspelkoa hoidetaan Suomessa? {#Miten-sype}
 
 - a. ensisynnyttäjillä 
 - b. uudelleensynnyttäjillä 
@@ -1328,6 +1375,11 @@ Lähete synnytyspelkopoliklinikalle (yleensä raskausviikoilla 20-30), jos pelko
 Vaikea pelko: psykoterapia (KKT) tai psykiatrinen arvio.
 
 Synnytystapa: pelon käsittelyn jälkeen valitaan alatie- tai keisarinleikkaus yhdessä. Jos pelko jatkuu, toiveesta tehtävä keisarinleikkaus on mahdollinen, ja potilasta voidaan tukea joka tapauksessa.
+
+![](images/sypekeskustelu.png)
+![](images/lisätietomateriaalia.png)
+![](images/sypevas.png)
+
   </div>
 </div>
 
@@ -1443,7 +1495,7 @@ Epäile istukan ennenaikaista irtoamista (abruptio) tai harvinaisemmin vasa prae
 <li>Hälytys ja kuljetus päivystyksellisesti TYKS:iin, ja ilmoita sairaalaan etukäteen (mahdollinen hätäsektio)</li>
 <li>ABC ja shokin ehkäisy: 2 isoa iv-yhteyttä, nesteytys ja happi. Seuraa verenpainetta, sykettä ja saturaatiota</li>
 <li>Asento: vasen kylkiasento (ei selällään)</li>
-<li>Tutkimus: vatsan palpaatio (kova ja arka kohtu), sikiön sydänäänet tai KTG. Spekulatutkimus kannattaa tehdä, jotta voi arvioida, mistä vuoto tulee. Vältä sisätutkimusta, koska se on vasta-aiheinen, kunnes etinen istukka tai vasa praevia (kohdunsuun päällä sijaitsevat sikiökalvojen verisuonet) on poissuljettu kaikututkimuksella.</li>
+<li>Tutkimus: vatsan palpaatio (kova ja arka kohtu), sikiön sydänäänet tai KTG. Spekulatutkimus kannattaa tehdä, jotta voi arvioida, mistä vuoto tulee. Vältä kohdunkaulan sisältä tutkimista, koska se on vasta-aiheista, kunnes etinen istukka tai vasa praevia (kohdunsuun päällä sijaitsevat sikiökalvojen verisuonet) on poissuljettu kaikututkimuksella.</li>
 
   </div>
 </div>
@@ -1615,7 +1667,7 @@ _Postmenopausaalisen vuodon ilmaantuessa onkin kohdun limakalvon tilanne syytä 
     Vastaus
   </button>
   <div class="solution-content">
-      O
+      V
 
 Kaikukatve (akustinen varjostuminen) viittaa pikemminkin hyvänlaatuiseen muutokseen, esimerkiksi dermoidikystaan (hampaat, luu, kalkki) tai kalkkiin. IOTA:n hyvänlaatuisuutta ennustavissa B-säännöissä akustiset varjot ovat yksi hyvänlaatuisuuden merkki
 

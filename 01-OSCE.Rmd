@@ -2,7 +2,7 @@
 
 ## About 
 
-OSCE-tentissa on käytännön osuus ja sitten yhteinen osuus; yhteinen osuus on Moodlessa ja on ollut jo vuosia samanlainen. Myös käytännön keissit vaikuttavat toistuvan vuodesta toiseen, joten täsä ei ole nyt eroteltu kysymyksiä vuosittain.
+OSCE-tentissa on käytännön osuus ja sitten yhteinen osuus; yhteinen osuus on Moodlessa ja on ollut jo vuosia samanlainen. Myös käytännön keissit vaikuttavat toistuvan vuodesta toiseen, joten tässä ei ole nyt eroteltu kysymyksiä vuosittain.
 
 ### Gynen käsitaidot {#Gynen-kasitaidot}
 
@@ -235,7 +235,7 @@ Aikaisemman kohdunulkoisen raskauden jälkeen suositetaan UÄ-varmistus viimeist
 
 #### Virtsankarkailupotilas vastaanotolla (anamneesi, toimet, hoito, lääkkeet ja haitat) {#osce-virtsankarkailu}
 
-Esim. yksi esimerkki tapauksesta, joka mainittu wikissä: 80+ v nainen, ei paikallisestrogeenia, muutama vti vuoden sisään, useamman vuoden pissankarkailua. Ei ehdi vessaan kun pissahätä iskee. Ei ole käynyt vaivan nolouden vuoksi lääkärissä. Ajoittain karkaa myös ponnistaessa. Mitä muuta kysyt? Mitä teet? 
+Yksi esimerkki tapauksesta, joka mainittu wikissä: 80+ v nainen, ei paikallisestrogeenia, muutama vti vuoden sisään, useamman vuoden pissankarkailua. Ei ehdi vessaan kun pissahätä iskee. Ei ole käynyt vaivan nolouden vuoksi lääkärissä. Ajoittain karkaa myös ponnistaessa. Mitä muuta kysyt? Mitä teet? 
 
 <div class="">
   <button class="solution-button"
@@ -247,9 +247,9 @@ Esim. yksi esimerkki tapauksesta, joka mainittu wikissä: 80+ v nainen, ei paika
       
 Anamneesi
 
-<li>Karkailun tyyppi: pakkotarve (äkillinen, vastustamaton tarve), rasitus (yskä, aivastus, nostaminen), sekamuoto tai jatkuva tiputtelu (ylivuoto). Määrä (suojat), kesto ja haitta.</li>
+<li>Karkailun tyyppi: pakkotarve (äkillinen, vastustamaton tarve), ponnistusinkontinenssi (stress incontinence; yskä, aivastus, nostaminen), sekamuoto tai jatkuva tiputtelu (ylivuoto). Määrä (suojat), kesto ja haitta.</li>
 <li>Virtsaaminen: päivä- ja yötiheys, suihku, tyhjenemisvaikeus, kipu, verivirtsaisuus ja toistuvat virtsatietulehdukset.</li>
-<li>Taustatekijät: synnytykset ja repeämät, vaihdevuodet ja emättimen kuivuus, laskeuma, leikkaukset ja säde, ummetus, tupakointi ja yskä.</li>
+<li>Taustatekijät: synnytykset ja repeämät, vaihdevuodet ja emättimen kuivuus, laskeuma, leikkaukset ja sädetys, ummetus, tupakointi ja yskä.</li>
 <li>Elintavat: neste, kahvi, alkoholi ja paino.</li>
 <li>Sairaudet ja lääkkeet: diabetes, neurologiset sairaudet, sydämen vajaatoiminta, kognitio sekä diureetit, kalsiumsalpaajat, rauhoittavat ja opioidit.</li>
 <li>Toimintakyky ja toiveet: WC-pääsy, elämänlaatu ja aiemmat hoidot. Virtsaamispäiväkirja.</li>
@@ -354,7 +354,7 @@ Kotiutumisen jälkeen tukea vauvan hoitoon saa neuvolasta. Jos vauvan voinnista 
 Haastattelu
 
 <li>Vointi ja sikiö: yleisvointi, sikiön liikkeet (muutokset?), supistukset, kivut, vuoto, lapsivesi, verenvuoto.</li>
-<li>Pre-eklampsian oireet: päänsärky, näköhäiriöt, yläperäkipu, turvotus, kutina (sappihapot).</li>
+<li>Pre-eklampsian oireet: päänsärky, näköhäiriöt, oikea ylävatsakipu, turvotus...</li>
 <li>Raskauden kulku: verenpainearvot, sokerirasitus ja muut riskitekijät, lääkitys (mini-ASA, rauta, D-vitamiini) ja päihteet.</li>
 <li>Infektiot: virtsatieoireet, emätinvuoto ja kutina sekä herpesoireet</li>
 <li>Synnytys: pelot ja odotukset, synnytystapatoive, kivunlievitys, synnytyssairaala, tuki ja valmennus. Aiempi synnytystapa, sektioarpi ja sen mahdolliset komplikaatiot.</li>
@@ -369,7 +369,7 @@ Tutkimukset
 <li>Äiti: paino, verenpaine, virtsan valkuainen (stiksi), turvotus, Hb (rautavaje).</li>
 <li>Vatsan tutkimus: kohdunpohjan korkeus, symfyysi-fundus-mitta (kasvukäyrä), sikiön tarjonta (pää alhaalla?) ja kohdun supistelu.</li>
 <li>Sikiö: sydämen syke ja liikkeet. Tarvittaessa ultraääni tarjonnan varmistamiseksi, jos epäily perätilasta tai poikkeavasta kasvusta.</li>
-<li>Synnytystapa-arvio: perätila (ulkokäännös rv 36-37 jälkeen tai suunniteltu sektio), aiempi sektio, sikiön koko ja sairaudet. Arvio synnytystavasta, johon liitetään keskustelu tilanteesta.</li>
+<li>Tarvittaessa ESH:ssa synnytystapa-arvio: esim. perätila (ulkokäännös rv 36-37 jälkeen tai suunniteltu sektio), 2 nnytyksessä hartidystokia, poikkeava sikiön koko ja sairaudet... Arvio synnytystavasta, johon liitetään keskustelu tilanteesta.</li>
 <li>Lantion tutkiminen voi olla aiheellista, ainakin jos potilas haluaa</li>
 
 ---
@@ -417,9 +417,9 @@ Diagnostiikassa vasta-ainemääritykset (S -ParvAb). Positiivinen IgG-tulos yhde
 
 ---
 
-Virus tartuttaa sikiön noin 30 %:ssa. Se tuhoaa punasolujen esiasteita ja aiheuttaa **sikiön anemian ja mahdollisesti hydropsin** (turvotus, asiitti, sydämen laajentuminen), keskenmenon tai kohtukuoleman (riski noin 5-10 %, suurin viikoilla 9-20, kun maksassa on punasolutuotantoa).
+Virus tartuttaa sikiön noin 30 %:ssa tapauksia. Se tuhoaa punasolujen esiasteita ja aiheuttaa **sikiön anemian ja mahdollisesti hydropsin** (turvotus, asiitti, sydämen laajentuminen), keskenmenon tai kohtukuoleman (riski noin 5-10 %, suurin viikoilla 9-20, kun maksassa on punasolutuotantoa).
 
-Kuuluu tehdä lähete äitiyspoliklinikalle (sikiölääketiede). Ultraääniseuranta 1-2 viikon välein noin 8-12 viikon ajan infektiosta: sikiön hydropsin merkit (asiitti, pleuranesteet, ihon turvotus, kardiomegalia, istukan turvotus, polyhydramnion). 
+Kuuluu tehdä lähete äitiyspoliklinikalle (sikiölääketiede). Ultraääniseuranta 1-2 viikon välein noin 8-12 viikon ajan infektiosta: sikiön hydropsin merkit (virtaukset, askites, pleuranesteet, ihon turvotus, kardiomegalia, istukan turvotus, polyhydramnion). 
 
   </div>
 </div>
@@ -525,9 +525,8 @@ Seurannasta:
 Sektiotoive
 
 <li>Ei päätöstä alkuraskaudessa. Synnytystapa-arvio tehdään yleensä viikoilla 34-36, ja sen perusteena on tilanne silloin.</li>
-<li>Kerro rehellisesti: alatiesynnytys on useimmille turvallisin ja nopein toipuminen. Sektion riskit: infektio, verenvuoto, tromboosi, kiinnikkeet, istukkaongelmat seuraavissa raskauksissa ja vastasyntyneen hengitysvaikeudet. Hyödyt: suunniteltavuus, vähemmän lantionpohjan vaurioita.</li>
-<li>Synnytyspelko: ohjaa synnytyspelkopoliklinikalle (psykologinen tuki, kokemusten käsittely, hoitosuunnitelma). Suuri osa pelkäävistä äideistä synnyttää lopulta alateitse.</li>
-<li>Jos pelko jatkuu hoidosta huolimatta: lähete sype-polille; sektio voidaan kuitenkin tehdä toiveesta ja pelon perusteella (lääkärin harkinta ja yhteinen päätös).</li>
+<li>Kerro rehellisesti: alatiesynnytys on useimmille turvallisin ja toipuminen siitä on nopeinta. Sektion riskit: infektio, verenvuoto, tromboosi, kiinnikkeet, istukkaongelmat seuraavissa raskauksissa ja vastasyntyneen hengitysvaikeudet. Hyödyt: suunniteltavuus, vähemmän lantionpohjan vaurioita.</li>
+<li>Synnytyspelko: keskustele ja tarvittaessa ohjaa synnytyspelkopoliklinikalle (psykologinen tuki, kokemusten käsittely, hoitosuunnitelma). Suuri osa pelkäävistä äideistä synnyttää lopulta alateitse; sektio voidaan kuitenkin tehdä toiveesta ja pelon perusteella (lääkärin harkinta ja yhteinen päätös).</li>
 
 ---
 
@@ -636,7 +635,7 @@ Yleensä myös mitataan PVKT, Na, K, krea, ALAT, TSH, T4v, glukoosi ja U-kemseul
 
 **Raskauspahoinvoinnissa ja hyperemeesiksessäkin kotihoito riittää yleensä; hyperemesis kylläkin joudutaan lähettämään ESH usein.** Ensisijaisia hoidossa ovat psyykkinen tukeminen, rauhoittaminen ja elintapaohjeet. Oksentelun kerrotaan häviävän yleensä 12 raskausviikkoon mennessä. On myös korostettava, että oksentelu ei vaaranna raskauden ennustetta eikä aiheuta epämuodostumia. Rohkaisu ja tuki on tärkeää myös siksi, että pahoinvointi ja oksentelu masentavat odottajaa ja hän voi kokea epäonnistumisen tunteita jo alkuraskaudessa
 
-Odottajaa ohjataan syömään kevyitä aterioita tiheästi, koska mahalaukun tyhjyys tai raju venyttyminen voi aiheuttaa oksentelun. Aamupala on hyvä nauttia sängyssä. Potilasta kehotetaan juomaan kylmiä, maultaan neutraaleja juomia pieniä määriä. On nautittava sitä ruokaa ja nestettä, joka tuntuu parhaiten pysyvän sisällä. Pillillä juominen saattaa vähentää epämiellyttävien hajukokemusten vaikutusta. Ympäristöstä voi hävittää voimakkaita hajuja, ja joskus ympäristönvaihdos voi poistaa pahoinvointia aiheuttavia elämyksiä. Sairausloma (1–2 viikkoa) on yleensä tarpeen, jotta odottaja voi levätä ja järjestää ruokailunsa siten, että oksentelukierre katkeaa. Vaihtelevia tuloksia on saatu B6-vitamiinin, inkiväärin ja P6-akupainannan avusta lievän hyperemeesin hoidossa.
+Odottajaa ohjataan syömään kevyitä aterioita tiheästi, koska mahalaukun tyhjyys tai raju venyttyminen voi aiheuttaa oksentelun. Aamupala on hyvä nauttia sängyssä. Potilasta kehotetaan juomaan kylmiä, maultaan neutraaleja juomia pieniä määriä. On nautittava sitä ruokaa ja nestettä, joka tuntuu parhaiten pysyvän sisällä. Pillillä juominen saattaa vähentää epämiellyttävien hajukokemusten vaikutusta. Ympäristöstä voi hävittää voimakkaita hajuja, ja joskus ympäristönvaihdos voi poistaa pahoinvointia aiheuttavia elämyksiä. Sairausloma (1–2 viikkoa) on yleensä tarpeen, jotta odottaja voi levätä ja järjestää ruokailunsa siten, että oksentelukierre katkeaa. Vaihtelevia tuloksia on saatu B6-vitamiinin, inkiväärin ja akupunktion avusta lievän hyperemeesin hoidossa.
 
 Hyperemeesipotilas lähetetään sairaalaan polikliiniseen tai osastohoitoon, jos paino on selvästi laskenut tai virtsassa esiintyy ketoaineita. Kalpea, hypotoninen, selvästi kuiva ja väsähtänyt potilas kuuluu sairaalaan. Myös silloin potilas on lähetettävä sairaalaan, jos yksikin laboratorioarvo (kalium- tai natriumpitoisuuden pieneneminen, hematokriitti-, hemoglobiini- tai kreatiniiniarvon kohoaminen, poikkeavat maksa-arvot) on poikkeava. 
 
@@ -700,15 +699,15 @@ Anamneesi: kivun alkaminen, luonne ja sijainti, supistukset, vuoto, lapsivedenme
 
 Status: elintoiminnot, vatsan tutkimus (kohdun kovuus ja arkuus, vatsakalvon ärsytys), SF-mitta, spekulatutkimus ja sikiön sydänäänet</li>
 
-Lisäksi myös KTG ja ultraääni sekä labroja tarvittaessa (PVKT, CRP, ALAT, LDH, kera, U-kemseul, mahdollisesti bil, sappihapot ja haimaentsyymit). Verenpaine mitataan. 
+Lisäksi myös KTG ja ultraääni sekä labroja tarvittaessa (PVKT, CRP, ALAT, LDH, krea, U-kemseul, mahdollisesti bil, sappihapot ja haimaentsyymit). Verenpaine mitataan. 
 
-Tarvittaessa MRI (esim. umpilisäke, ilman säteilyä)
+Tarvittaessa MRI (esim. umpilisäke)
 
 ---
 
 Päivystyslähete (äitiyspoliklinikka tai naistentautien päivystys), jos kipu on voimakas, jatkuva tai äkillinen, on vuotoa, nestevuotoa, kuumetta, sikiön liikkeiden vähenemistä, verenpaineen nousua tai muu hälyttävä oire. Kipulääkkeeksi parasetamoli. NSAID-lääkkeitä vältetään raskauden loppuvaiheessa
 
-Syyn hoito: pre-eklampsia ja HELLP (verenpaine, magnesiumsulfaatti, synnytys), istukan irtoaminen (vakautus ja synnytys), umpilisäketulehdus (tähystys, antibiootit), pyelonefriitti (suonensisäiset antibiootit), kolekystiitti (opetaatio) ja koriokalvontulehdus (antibiootit, synnytys). 
+Syyn hoito: pre-eklampsia ja HELLP (verenpaine, magnesiumsulfaatti, synnytys), istukan irtoaminen (vakautus ja synnytys), umpilisäketulehdus (laparoskopia, antibiootit), pyelonefriitti (suonensisäiset antibiootit), kolekystiitti (operaatio) ja koriokalvontulehdus (antibiootit, synnytys). 
 
 Harmittomat syyt: harjoitussupistukset (neuvonta ja nesteytys), symfyysi- ja lantiokipu (fysioterapia, tukivyö), pyöreän kohdunsiteen kipu (lepo ja lämpö) ja ummetus (kuitu, laktuloosi).
 
@@ -725,7 +724,7 @@ Harmittomat syyt: harjoitussupistukset (neuvonta ja nesteytys), symfyysi- ja lan
   </button>
   <div class="solution-content">
       
-Raskausviikko 22 muodostaa rajan keskenmenon ja synnytyksen välillä. Koska viikon 22 jälkeen sikiöllä alkaa olla reaalisia mahdollisuuksia selvitä hengissä kohdun ulkopuolella, viikon 22 jälkeisen verenvuodon yhteydessä myös sikiön voinnin selvittäminen on olennainen asia.
+Raskausviikko 22 muodostaa rajan keskenmenon ja synnytyksen välillä. Koska viikon 22 jälkeen sikiöllä alkaa olla mahdollisuuksia selvitä hengissä kohdun ulkopuolella, viikon 22 jälkeisen verenvuodon yhteydessä myös sikiön voinnin selvittäminen on olennainen asia.
 
 Runsas verenvuoto on useimmiten peräisin istukasta ja on oire joko etisestä istukasta tai istukan (osittaisesta) irtoamisesta. Usein vuoto voi olla myös peräisin kohdun tai kohdunkaulan limakalvolta, erityisesti synnytyksen käynnistymisen, kohdunkaulan kypsymisen tai supistusten yhteydessä. Emättimen tai kohdunkaulan tulehdus tai kohdunkaulan ektopia saattavat aiheuttaa niukkaa verenvuotoa. Yhdynnän tai sisätutkimuksen jälkeen saattaa joskus ilmetä niukkaa veristä vuotoa. Verenvuodon laadun selvittämiseksi tehdään neuvolassa spekulatutkimus.
 
@@ -737,7 +736,7 @@ Niukan vuodon ja mahdollisen infektion hoidon jälkeen on yleensä syytä sopia 
 
 ---
 
-Anamneesi on tärkeä. Vältä sisätutkimusta ainakin cercixin aukon suhteen, koska se on vasta-aiheinen, kunnes etinen istukka tai vasa praevia (kohdunsuun päällä sijaitsevat sikiökalvojen verisuonet) on poissuljettu kaikututkimuksella. Spekulatutkimus kannattaa tehdä, jotta voi arvioida, mistä vuoto tulee. Tarkista sikiön vointi: sydänäänet dopplerlaitteella tai kaikututkimus. 
+Anamneesi on tärkeä. Vältä sisätutkimusta ainakin cervixin aukon suhteen, koska se on vasta-aiheista, kunnes etinen istukka tai vasa praevia (kohdunsuun päällä sijaitsevat sikiökalvojen verisuonet) on poissuljettu kaikututkimuksella. Spekulatutkimus kannattaa tehdä, jotta voi arvioida, mistä vuoto tulee. Tarkista sikiön vointi: sydänäänet dopplerlaitteella tai kaikututkimus. 
 
 Jos vuoto on runsasta, laita laskimokanyyli ja lähetä pian ambulanssilla saattajan kanssa eteenpäin.
 
@@ -981,13 +980,13 @@ c: Kiinteä, haavautunut tai kyhmyinen kasvain ilman hiuksia
     Vastaus
   </button>
   <div class="solution-content">
-      d
+      a
 
 Levotyroksiiniannosta nostetaan heti raskauden toteamisen jälkeen (noin 25-30 %), koska tarve kasvaa jo alkuraskaudessa (hCG, estrogeenin vaikutus TBG:hen ja kasvanut jodin puhdistuma). 
 
 b: Neuvo ottamaan lääke tyhjään vatsaan ja erilleen raudasta ja kalkista (väli noin 4 tuntia). Foolihappoa ja D-vitamiinia suositellaan käyttämään suositusten mukaisesti. 
 
-c: Tarkista TSH ja vapaa T4 heti raskauden toteamisen yhteydessä. **Nosta levotyroksiiniannosta heti**, ei siis tarvitse odottaa labroja. **TSH-tavoite alle 2,5 mU/l (jo siinä vaiheessa, kun yritetään raskautta.** TSH tarkistetaan 4 viikon välein raskausviikkoon 20 asti, ja annosta muutetaan tarpeen mukaan. Synnytyksen jälkeen annos palautetaan raskautta edeltävälle tasolle.
+c: Tarkista TSH ja vapaa T4 heti raskauden toteamisen yhteydessä. **Nosta levotyroksiiniannosta heti**, ei siis tarvitse odottaa labroja. **TSH-tavoite alle 2,5 mU/l (jo siinä vaiheessa, kun yritetään raskautta).** TSH tarkistetaan 4 viikon välein raskausviikkoon 20 asti, ja annosta muutetaan tarpeen mukaan. Synnytyksen jälkeen annos palautetaan raskautta edeltävälle tasolle.
 
 d: Erikoissairaanhoitoon lähetetään, jos hoitotasapaino ei korjaannu PTH:ssa.
 
@@ -1046,7 +1045,7 @@ Potilas on 40-vuotias, perusterve ja säännöllisesti kuukautisia saava. Yhdynt
 
 a: Syövän esiaste: esiastemuutos näkyy kohdunkaulalla litteänä (etikkahappokokeessa valkoisena, mosaiikki- tai pisteverisuonituksena), ei erillisenä pehmeänä kasvannaisena
 
-c: Alkava keskenmeno: kohdunsuu voisi olla auki ja siinä näkyisi raskauskudosta ja vuotoa, ja potilaalla olisi raskaus. Kuukautiset ovat säännölliset ja ehkäisy kondomi ja tässä on selvästi erillinen kasvu.
+c: Alkava keskenmeno: kohdunsuu voisi olla auki ja siinä näkyisi raskauskudosta ja vuotoa, ja potilaalla olisi raskaus. Kuukautiset ovat säännölliset ja ehkäisy käytössä (vaikka onkin kondomi, joka ei tunnetusti ole todellisessa käytössä kovinkaan hyvä) ja tässä on selvästi erillinen kasvu.
 
 d: Endometrioosi: varsinkin takaforniksissa voi näkyä sinertäviä tai punaisia täpliä, mutta ei yleensä aiheuta kohdunkaulasta ulos työntyvää polyyppimaista kasvua
   </div>
@@ -1078,7 +1077,7 @@ Pieni Bartholinin rauhasen kysta on usein oireeton sattumalöydös gynekologises
 
 ---
 
-a: Kysta voi tulehtua, ja voi muodostua erittäin aristava märkäkertymä eli absessi. Potilas ei ole erityisen kipeä -> ei ole tulehtunut. 
+a: Kysta voi tulehtua, ja voi muodostua erittäin aristava märkäkertymä eli absessi. Tämä potilas ei ole erityisen kipeä -> ei ole tulehtunut. 
 
 c: Kondyloomien pinta on rosoinen tai nystyinen (kukkakaalimainen) ja kasvaimia on usein useita ja ne eivät ole näin isoja useimmiten
 
@@ -1111,9 +1110,9 @@ f: Vulvassa hyvin harvinainen (arpikudos), eikä tämä pullistuma sovi siihen
   <div class="solution-content">
       b
 
-Kyseessä on non-spesifi vaginiitti eli bakteerivaginoosi. Kuvassa juokseva piimämäminen valkovuoto, joka myös haisee kalamaisesti tympeälle. Ihon ja limakalvon punoitus on vähäistä, eikä näy rakkuloita, haavaumia tai kuivuvia kerrostumia. Ärsytysoireet (2-3 päivää) sopivat tähän, vaikka kutina on bakteerivaginoosissa usein vähäistä.
+Kyseessä on non-spesifi vaginiitti eli bakteerivaginoosi. Kuvassa juokseva piimäinen valkovuoto, joka myös haisee kalamaisesti tympeälle. Ihon ja limakalvon punoitus on vähäistä, eikä näy rakkuloita, haavaumia tai kuivuvia kerrostumia. Ärsytysoireet (2-3 päivää) sopivat tähän, vaikka kutina on bakteerivaginoosissa usein vähäistä.
 
-Hoidossa ensisijaisesti metronidatsoli-emätinpukot 500mg viikon ajan. Oireetonta (esim. papassa sivulöydöksenä havaittua) bakteerivaginoosia ei hoideta
+Hoidossa ensisijaisesti metronidatsoli-emätinpuikot 500mg viikon ajan. Oireetonta (esim. papassa sivulöydöksenä havaittua) bakteerivaginoosia ei hoideta
 
 ---
 

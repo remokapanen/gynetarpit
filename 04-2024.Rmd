@@ -95,8 +95,8 @@ Raskaushepatoosin yleensä ainoa oire on **terveen näköisen ihon kutina** -- k
 **Raskaushepatoosi on äidille vaaraton, mutta siihen liittyy kasvanut ennenaikaisen synnytyksen, sikiön mekoniumaspiraation ja kohdunsisäisen kuoleman riski.** 
 
 <li>Kuvatut sikiökuolemat ovat äkkikuolemia, eikä niihin liity merkkejä kasvunhidastumasta tai hapenpuutteesta. Sikiökuolemien etiologiaa ei tunneta, mutta niiden on ajateltu liittyvän äidin seerumin suurentuneisiin sappihappopitoisuuksiin.</li>
-<li>fS-sappihapot > 40umol/l on graavin hepatogestoosin raja ja silloin ajatellaan sikiön riskien olevan selvästi koholla. Kuitenkin usein vasta >50 ja varsinkin >100 -luokkaa olevia arvoja pidetään vaarallisina ja aikaisempaa synnytystä puoltavina.</li>
-<li>Ei yleensä tarvita päivystyslähetettä, vaikka sappihapot olisivat >40, toisin kuin alla olevassa algoritmissa ohjeistetaan. Äiti kyllä pääsee nopeasti hoitoon, vaikka tekisikin 1-7vrk lähetteen, jos sappihapot ovat merkittävästi koholla. Ehkä arvoa 100 ympäröivät arvot voi lähettää päivystyksellisesti.</li>
+<li>fS-sappihapot > 40umol/l on graavin hepatogestoosin raja ja silloin ajatellaan sikiön riskien olevan selvästi koholla. Kuitenkin usein vasta varsinkin >100 -luokkaa olevia arvoja pidetään erityisen vaarallisina ja aikaisempaa synnytystä puoltavina.</li>
+<li>Ei yleensä tarvita päivystyslähetettä, vaikka sappihapot olisivat >40, toisin kuin monissa algoritmeissa ohjeistetaan. Äiti kyllä pääsee nopeasti hoitoon, vaikka tekisikin 1-7vrk lähetteen, jos sappihapot ovat merkittävästi koholla. Ehkä arvoa 100 ympäröivät arvot voi lähettää päivystyksellisesti.</li>
 
 ---
 
@@ -363,7 +363,7 @@ Sukuhormonit säätelevät myoomien kasvua, ja myoomissa on sekä estrogeeni- et
 Jokaisella myoomalla on sille tyypillinen kasvu- ja käyttäytymistapa, jota on hankala ennustaa. Jotkut myoomat ovat suuria tai kasvavat nopeasti, ja jotkut pysyvät samanlaisina pitkiä aikoja. 
 
 <li>Usein on tyypillistä, että **raskauden aikana (hormonitasot korkealla) voi kasvaa nopeastikin** ja jopa mennä nekroosiin, jolloin ilmenee kovaa kipua (tavallisesti ei tarvitse leikkaushoitoa, vain kipuhoito tarpeellinen). Myoomat kuitenkin oireilevat harvoin raskausaikana.</li>
-<li>**Lähes poikkeuksetta myoomat pienenevät vaihdevuosi-iän jälkeen (hormonitasot laskevat).** Hormonikorvaushoito voi kkylläkin ylläpitää myoomaa vaihdevuosien jälkeenkin.</li>
+<li>**Lähes poikkeuksetta myoomat pienenevät vaihdevuosi-iän jälkeen (hormonitasot laskevat).** Hormonikorvaushoito voi kylläkin ylläpitää myoomaa vaihdevuosien jälkeenkin.</li>
 <li>**Ylipaino altistaa myoomien kasvulle,** koska rasvakudoksen kautta estrogeenialtistus lisääntyy.</li>
 <li>Tietysti myös mm. perimä, rotu, aikainen kuukautisten alkamisikä ja synnyttämättömyys voivat olla riskitekijöitä</li>
   <ul>
@@ -649,7 +649,7 @@ Kohdun tyhjennys ei riitä hoidoksi noin 8 %:ssa rypäleraskauksista. Tauti voi 
   </button>
   <div class="solution-content">
 
-**Antiprogestiini (progesteronireseptorin salpaaja) -- käytetään lääkkeellisessa raskaudenkeskeytyksessä** yhdessä misoprostolin kanssa ja synnytyksen käynnistämisessä sikiön kuoltua kohdussakeskenmenon hoidossa 
+**Antiprogestiini (progesteronireseptorin salpaaja) -- käytetään lääkkeellisessä raskaudenkeskeytyksessä** yhdessä misoprostolin kanssa ja synnytyksen käynnistämisessä sikiön kuoltua kohdussakeskenmenon hoidossa 
 
 ---
 

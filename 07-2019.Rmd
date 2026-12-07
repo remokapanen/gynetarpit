@@ -1,0 +1,305 @@
+# 2019 
+
+## Valkovuodosta 
+
+- a. Kaksi yleisintä syytä valkovuodolle
+- b. Miten erotat nämä toisistaan
+- c. Miten hoidat näitä? 
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+Emättimessä on aina jonkin verran valkovuotoa. Emättimen limakalvot erittävät nestettä, kohdunkaula erittää limaa ja limakalvojen pinnasta irtoaa kuolleita soluja. Yleisin valkovuoto-oireen aiheuttaja on siis ns. sytolyysi (solujen hajoaminen), joka kuitenkin on normaalitila.
+
+Valkovuodon määrä vaihtelee kuukautiskierron eri vaiheissa estrogeenivaikutuksen mukaan. Kuukautiskierron puolivälissä se on erityisen runsasta, ja samalla lima muuttuu kirkkaammaksi ja venyväksi. Emättimessä on aina jonkin verran bakteereita; runsas maitohappobakteerikanta pitää valkovuotoeritteen happamana, ja se on hyödyllistä limakalvojen toiminnalle. Emättimen normaali pH on 3,8–4,5.
+
+---
+
+Kysymyksessä todennäköisesti haetaan poikkeavan valkovuodon yleisimpiä syitä. Näitä ovat **hiivatulehdus ja bakteerivaginoosi.** Hieman harvinaisempia olisivat mm. trikomoniaasi (kupliva, vihertävä valkovuoto) ja muut seksitaudit (ja sisäsynnytintulehdus (PID), jos valkovuoto on verensekaista tai siihen liittyy kuumetta tai alavatsakipua). 
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Bakteerivaginoosi (BV) on emättimen mikrobiflooran dysbioosia, jossa laktobasillifloora korvautuu anaerobeilla (Gardnerella yms). 
+
+Hiiva on taas yleensä Candida albicansin aiheuttama tulehdus (vulvovaginaalinen kandidoosi)
+
+---
+
+<li>Vuodon luonne</li>
+  <ul>
+    <li>BV: Ohut, harmaanvalkoinen, tasaisesti emättimen seinämällä</li>
+    <li>Hiiva: Paksu, valkoinen, juustomainen tai rakeinen</li>
+  </ul>
+<li>Haju</li>
+  <ul>
+    <li>BV: Kalanhajuinen, korostuu yhdynnän jälkeen ja KOH-testissä</li>
+    <li>Hiiva: Ei hajua tai lievä</li>
+  </ul>
+<li>Oireet</li>
+  <ul>
+    <li>BV: Usein vain vuoto, ei kutinaa tai tulehdusta. Voi kyllä oireilla lievänä kirvelynä ja niukkana kutinana.</li>
+    <li>Hiiva: Kutina, polttelu, ulkosynnyttimien punoitus, turvotus, yhdyntäkipu</li>
+  </ul>
+<li>Emättimen pH</li>
+  <ul>
+    <li>Yli 4,5</li>
+    <li>Normaali (≤ 4,5)</li>
+  </ul>
+<li>Mikroskopia</li>
+  <ul>
+    <li>Clue-solut Ubakteerikuorutteiset vaginan epiteelisolut), ei tai vähän laktobasilleja, vähän valkosoluja</li>
+    <li>Rihmaiset hiivasienet (pseudohyyfit), itiöt</li>
+  </ul>
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c- Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+
+Oireetonta (esim. papassa sivulöydöksenä havaittua) bakteerivaginoosia ei hoideta. Oireellinen hoidetaan ensisijaisesti käyttämällä paikallishoitoa: **Metronidatsoli-emätinpuikot** (Flagyl; 500 mg viikon ajan) ovat ensisijaisia. Myös 2 %:n klindamysiini-voidetta (iltaisin asettimellinen viikon ajan) voi käyttää (ja on myös ensisijainen hoito deskvamoivassa inflammatorisessa vaginiitissa (DIV) eli aerobisessa vaginiitissa (AV): runsas, hajuton, usein kellertävä tai vihertävä vuoto, yhdyntäkivut ja anaerobimikrobilääkkeisiin (metronidatsoliin) reagoimaton vaiva viittaa tähän). Mikrobilääkehoidon aikana _suun kautta otetut probiootit_ saattavat muuttaa emättimen mikrobiomia laktobasillivaltaisempaan suuntaan. Muita vaihtoehtoja ovat mm. metronidatsoli 400 mg × 2 p.o. 5–7 vrk:n ajan tai dekvaliniumkloridi-emätintabletti iltaisin 6 vrk:n ajan. 
+
+Hiivan hoidossa ensisijaisia ovat yleensä **paikallishoitovalmisteet voiteena tai puikkoina 1–3 vrk:n ajan (klotrimatsoli, mikonatsoli, tiokonatsoli) tai kerta-annoshoitona flukonatsoli 150 mg suun kautta.** Raskauden aikana hiivatulehdus hoidetaan paikallisesti pidemmillä kuureilla (5–7 vrk; esim. klotrimatsoli). Imetyksen aikana voi käyttää flukonatsolia suun kautta. Oireettomia partnereita ei hoideta. Toistuva, viljelyllä varmistettu hiiva (yli 3 kertaa vuodessa) voi vaatia estohoidon. Tavallisesti käytetään flukonatsolia 150 mg kerran viikossa 3(–6) kk:n ajan.
+
+  </div>
+</div>
+
+## Mikä lääke voidaan antaa parantamaan vastasyntyneen ennustetta H33 gravidalle, jolla on merkittävä preeklampsia? {#Mika-laake-h33}
+
+Monivalintakysymys ilmeisesti, vaihtoehtoja ei wikissä. Myös muokattu hieman kysymystä, jotta se olisi vastattavissa ilman vaihtoehtoja.
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Vastasyntyneen ennusteen parantamiseksi **glukokortikoidien** (antenataalinen kortikosteroidi; betametasoni 12mg im, kahdesti 24h välein) antamista suositellaan ennen raskausviikkoa 35+0. Käytetään sikiön keuhkojen kypsytykseen (RDS-riskin pienentäminen), koska synnytys on todennäköisesti ennen rv 34, jos on merkittävä pre-eklampsia.
+
+Synnytystä sikiön indikaatioilla glukokortikoidien (ja ennen raskausviikkoa 32+0 magnesium-neuroprotektion) annon jälkeen suositellaan taulukon mukaan. 
+
+![](images/petaulukko.png)
+  </div>
+</div>
+
+## Minkä verenpainelääkkeen määräät pre-eklamptikolle? {#Mika-rr-laake-pe}
+
+Monivalintakysymys, mutta wikissä ei vaihtoehtoja. Koita vastata ilman apuja.
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Verenpainelääkkeiksi raskauden aikana suositellaan ensisijaisesti **alfa-beetasalpaajaa (labetaloli)** tai kalsiumkanavan salpaajaa (nifedipiini).
+  </div>
+</div>
+
+## Pre-eklamptikolla vilkastuneet refleksit, minkä lääkkeen aloitat ehkäisemään kouristuksia? {#Pre-eklampsiassa-rflx}
+
+Monivalintakysymys, mutta wikissä ei vaihtoehtoja. Koita vastata ilman apuja.
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+**Magnesiumsulfaatti**
+
+---
+
+Magnesiumsulfaatti-infuusio aloitetaan vaikea-asteista pre-eklampsiaa sairastaville ja se **ehkäisee eklampsiaa (raskauskouristusta)** pre-eklampsiaa sairastavilla potilailla. Laskimoon ensin latausannos (5g hitaasti boluksena), sitten jatkuva infuusio (2g/h infuusio)
+
+Vaikutus todennäköisesti perustuu useaan mekanismiin. Magnesium estää kalsiumin virtausta soluihin ja salpaa NMDA-reseptoria -> aivosolujen herkkyys ja kouristuskynnys pienenevät. On myös vasodilataattori -> aivojen verisuonten spasmi ja iskemia vähenevät, ja autoregulaation häiriö lievittyy (myös verenpaine voi hieman laskea). Endoteelin toiminnan paraneminen: prostasykliinin tuotanto lisääntyy, endoteliini-1 vähenee ja veri-aivoesteen läpäisevyys pienenee, jolloin aivoturvotuksen riski vähenee. 
+
+Magnesiumsulfaatin ja kalsiumkanavan salpaajan yhteiskäytössä on noudattava varovaisuutta (hypotoniariski)
+
+Itse eklampsiankin (raskauskouristus) ensisijainen hoito on magnesiumsulfaatti-infuusio. Se voidaan aloittaa jo ensihoidossa. Jos magnesiumsulfaattia ei heti ole saatavilla, ensihoidoksi voidaan antaa normaalin epileptisen kohtauksen hoidon mukaisesti intranasaalisesti tai bukkaalisesti midatsolaamia tai rektiolina diatsepaamia
+  </div>
+</div>
+
+## Pre-eklamptikko voi paremmin antamiesi hoitojen jälkeen mutta verenpaine edelleen vähän koholla. Voiko synnytyksen suhteen odotella rauhassa vai pitääkö käynnistää heti tai tehdä sektio? {#Vahan-koholla-hoitojen-jalkeenkin}
+
+Kysymystä ei ilmeisesti täydellisesti muistettu, mutta näin kirjoitettu wikiin. 
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Jos tila on todella vakiintunut ja mikään välittömän synnytyksen kriteeri ei täyty, odottelu on mahdollista. Se tehdään sairaalassa, mielellään tertiäärikeskuksessa, ja tarkassa seurannassa. Usein vaikea-asteisessa pre-eklampsiassa synnytetään viimeistään rv 34, kunhan synnyttäjän vointi on stabiloitu ja sikiötä kypsyttävä glukokortikoidi on annettu.
+
+![](images/pesynnytysaika.png)
+  </div>
+</div>
+
+## O/V: Munasarjasyöpä on yleisin gynekologinen syöpä Suomessa. {#ov-yleisin-gyn-syopa}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      V
+
+
+**Yleisin gynekologinen syöpä on endometriumkarsinooma (kohdunrungon syöpä).** Munasarjasyöpä on 2. yleisin gynekologinen syöpä. 
+
+---
+
+Gynekologisten syöpien yleisyysjärjestys ilmaantuvuuden mukaan (yleisimmästä harvinaisimpaan) Suomessa on seuraava: 
+
+<li>1 - Endometriumsyöpä (kohdunrungon syöpä, ca corpus uteri)</li>
+  <ul>
+    <li>V. 2021 ilmeni 925 uutta tapausta; kuolleisuus 213 potilasta.</li>
+    <li>Sairastuminen keskimäärin 63-vuotiaana (20-25% ennen menopaussia, 5% < 40v)</li>
+  </ul>
+<li>2 - Munasarjasyöpä (ja munanjohtimen syöpä, joka itsenään on kylläkin harvinainen)</li>
+  <ul>
+    <li>Munasarjasyöpään sairastui 562 vuonna 2020; 352 kuoli</li>
+    <li>Munasarjasyövän ennuste on yleisesti ottaen gynekologisista syövistä huonoin</li>
+    <li>Itse munanjohtimen syöpiä n. 40/v. Uusimpien tutkimusten mukaan suuri osa epiteliaalisista munasarjasyövistä saa itse asiassa alkunsa juuri munanjohtimesta.</li>
+  </ul>
+<li>3 - Kohdunkaulan syöpä</li>
+  <ul>
+    <li>Kohdunkaulan syöpä on harvinaistunut seulonnan ja HPV-rokotuksen ansiosta; vuosina 2017-2021 keskimäärin 184 potilasta sairastui vuodessa </li>
+    <li>Riski sairastua on suurimmillaan 35-39 vuotiailla; 40% on < 45 v diagnoosihetkellä</li>
+    <li>Keskimääräinen kuolemien määrä vuodessa oli 52</li>
+  </ul>
+<li>4 - Ulkosynnyttimien (vulvan) syöpä</li>
+  <ul>
+    <li>Vulvan syöpiä todetaan n. <120/vuosi; ilmaantuvuus kasvaa iän myötä</li>
+    <li>Taustalla on yleensä nuorilla potilailla HPV ja vanhemmilla taas valkojäkälä (/punajäkälä). Myös mm. melanooma tulee pitää mielessä</li>
+  </ul>
+<li>5 - Emättimen syöpä</li>
+  <ul>
+    <li>Emättimen syövät ovat harvinaisia, mutta mahdollisia. Noin 20 uutta tapausta vuodessa Suomessa. Ihmisen papilloomavirus (HPV) on keskeinen taustatekijä, samoin kuin emättimen tai kohdunkaulan aiemmat esiastemuutokset. Joskus harvoin emättimessäkin voi olla melanooma</li>
+  </ul>
+
+---
+
+Rintasyöpä ei ole gynekologinen syöpä, mutta se olisi naisten yleisin syöpä. Rintasyöpään sairastuu Suomessa vuosittain noin 5 000 naista
+
+
+  </div>
+</div>
+
+## O/V: Munasarjasyövän yleisiä oireita ovat vatsan turvotus ja hydronefroosi.
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      O?
+
+Vatsan turvotus on hyvin yleinen munasarjasyövän oire ja se liittyy usein sairauden etenemiseen, askitekseen (vatsaontelon nestekertymään) tai kasvaimen massavaikutukseen. Siihen liittyy usein myös nopea kylläisyyden tunne, alavatsan paineen tai kivun tunnetta sekä muutoksia suolen toiminnassa tai virtsaamistarpeessa.
+
+Hydronefroosiakin kyllä voi esiintyä, vaikka ei olekaan yleinen ensioire.. Syntyy kun lantion alueen kasvainmassa tai imusolmukesuurentuma painaa tai ahtauttaa virtsanjohdinta.
+
+![](images/ovarycaoireet.png)
+![](images/munasarjasyopaoireet2.png)
+  </div>
+</div>
+
+
+## Munasarjasyövän radikaalin leikkauksen toteutustapa {#Munasarjasyovan-radikaalin-leikauksen-toteutus}
+
+Osa laajempaa tehtävää munasarjasyövästä, mutta tämä on ainoa "uusi" kysymys tämän tärppikokoelman suhteen. 
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      
+Jos todetaan kliinisesti paikallinen munasarjasyöpä, niin leikkaushoidossa useimmiten **poistetaan kohtu, adneksit bilateraalisesti ja usein myös lantion imusolmukkeet ja para-aortaaliset imusolmukkeet munuaislaskimotasolle saakka.**
+
+Hedelmällisyyden säästävää leikkausta voidaan harkita, jos potilaalla on hyvin tai kohtalaisesti erilaistunut paikallinen syöpä. Hedelmällisyyden säästävän leikkauksen tarvetta ei yleensä ole, koska sporadinen epiteliaalinen munasarjasyöpä on harvinainen alle 40-vuotiailla naisilla. Hedelmällisyyden säästävä leikkaus tulee useammin kyseeseen silloin kun potilaalla on rajalaatuinen kasvain, koska nämä potilaat ovat yleensä nuorempia kuin syöpään sairastuneet naiset. Kohtu ja terve munasarja voidaan tällöin säästää. Jos hedelmällisyyden säästämisen tarvetta ei ole, tehdään tavanomainen levinneisyystutkimusleikkaus sillä erotuksella, että imusolmukkeita ei poisteta.
+
+---
+
+**Munasarjasyövän leikkaushoitoa täydennetään lähes aina solunsalpaajahoidolla.**
+
+Jos potilaalla on huolellisella levinneisyystutkimusleikkauksella todettu paikallinen hyvin erilaistunut (levinneisyysaste I A, erilaistumisaste 1) syöpä, ennuste on hyvä eikä solunsalpaajahoidolla saavuteta lisähyötyä pelkkään leikkaukseen verrattuna.
+
+Epiteliaalisen munasarjasyövän ensisijainen solunsalpaajahoito on paklitakselin ja karboplatiinin yhdistelmä. Yleisenä käytäntönä on antaa kuusi hoitoa kolmen viikon välein. Useammat hoidot eivät paranna ennustetta, mutta lisäävät hoidon haittavaikutuksia. Yhdistelmähoidon sijasta voidaan käyttää pelkkää karboplatiinia, jos potilas on iäkäs tai huonokuntoinen.
+
+Munasarjasyövän hoidossa voidaan käyttää sytostaattihoidon rinnalla/ylläpitohoitona mm. bevasitsumabia, joka on vaikutukseltaan verisuonikasvutekijän (VEGF) estäjä. Voidaan aloittaa sytostaattihoidon rinnalle ja jatkaa ylläpitohoitona -- aloitetaan varsinkin erityisen korkean riskin potilailla (high-grade seröösi tuumori, askitesta kehittynyt komplikaationa, suboptimaalisesti leikatut) ja uusiutuneissa tapauksissa. Lisää tautivapaata aikaa oikein valituilla potilailla aikaa n. 4kk
+
+Munasarjasyövän täsmälääkehoidossa on nykyään käytössä myös mm. PARP-inhibiittorit, joita käytetään erityisesti BRCA- ja HRD-positiivisessa taudissa.
+
+---
+
+Jos munasarjasyöpä on toteamisvaiheessa levinnyt niin laajasti, ettei sen täydellinen poisto heti ensivaiheessa ole mahdollista, niin **voidaan toteuttaa ns. intervallileikkaushoito, jossa ensiksi annetaan 3 solunsalpaajakuuria, sitten tehdään laaja leikkaus (TAS+BSO+omentin resektio+muut tuumorit) ja vielä tämän jälkeen annetaan solunsalpaajahoitoa.**
+
+![](images/munasarjasyopahoito3.png)
+  </div>
+</div>
+
+## Miten paikallisestrogeenia ohjeistetaan annostelemaan limakalvoatrofian hoidossa? 
+
+Ei tarkempaa kysymyksenasettelua, mutta kerro annostelutiheys, ajoitus ja yleiset ohjeet
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      
+Paikallisestrogeenin (emätinpuikot, -tabletit, -voide tai -rengas) annostelu emättimen ja virtsateiden limakalvoatrofian hoidossa etenee tyypillisesti kaksivaiheisesti: ensin limakalvot elvytetään aloituskuurilla ja sen jälkeen vaikutusta ylläpidetään säännöllisellä ylläpitoannoksella.
+
+---
+
+**Aloitusvaiheessa annostellaan kerran päivässä 2 viikon ajan. Ylläpitovaiheessa annostellaan 2krt/vk.** Jos oireet palaavat, annostelua voidaan tilapäisesti tihentää tai säätää yksilöllisesti.
+
+Limakalvoatrofia on krooninen tila, joka johtuu estrogeenitason laskusta. Oireet palaavat tyypillisesti muutaman viikon tai kuukauden kuluessa hoidon lopettamisesta, joten ylläpitohoito on tarkoitettu pitkäaikaiseksi ja jopa koko loppuelämän kestäväksi hoidoksi.
+
+---
+
+Yleensä annostelu toteutetaan illalla ennen nukkumaanmenoa. Makuuasento estää sulavan puikon tai voiteen valumisen heti ulos, jolloin vaikuttava aine ehtii imeytyä limakalvoille yön aikana.
+
+---
+
+Hyvä huomauttaa potilaalle, että ensimmäisinä päivinä limakalvoilla voi tuntua lievää kirvelyä tai kuumotusta; Oire menee ohi hoidon jatkuessa.
+
+  </div>
+</div>

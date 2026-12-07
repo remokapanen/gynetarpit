@@ -21,7 +21,7 @@ Jälkitarkastustodistusta ei anneta, koska Kela ei perhevapaauudistuksen jälkee
 
 Keskusteluaiheena on **synnyttäneen ja koko perheen fyysinen ja psyykkinen vointi.** Mieliala ja kokemukset raskaudesta sekä synnytyksestä ovat keskeisiä keskusteluaiheita. Muita keskusteluteemoja ovat vanhemmuus, parisuhde ja varhainen vuorovaikutus sekä perheen tukiverkosto. Tarkastuksessa pyritään arvioimaan vanhempien jaksamista sekä sitä, miten imetys ja vauvanhoito ovat lähteneet liikkeelle. Myös mielialaa ja masennuksen merkkejä kartoitetaan. Keskustelua käydään myös perheen mahdollisten muiden lasten suhtautumisesta vastasyntyneeseen. _Synnytyksen jälkitarkastuksen lähtökohtana ovat siis naisen ja hänen perheensä kokonaistilanteen arviointi._
 
-Tutkitaan verenpaine, paino ja BMI, virtsan stix, tarvittaessa PLV ja bakteeriviljely infektio-oireiden perusteella, Hb, 
+Tutkitaan verenpaine, paino ja BMI, virtsan stix, Hb, tarvittaessa muutakin. 
 
 Jälkitarkastuksen yhteydessä voidaan tehdä gynekologinen tutkimus, mutta se ei ole välttämätön, jos synnytys on ollut ongelmaton.
 
@@ -52,7 +52,7 @@ Mahdollisia ongelmia ovat mm:
   </ul>
 <li>**Imetysongelmat ja rintatulehdus**</li>
   <ul>
-    <li>Voi olla onbgelmia itse imettämisen kanssa (heikko imetystekniikka / heikko maidontuotanto) tai voi kehittyä puerperaalinen mastiitti (tarkoittaa lapsivuodeajan mastiittia eli rintatulehdusta, joka todetaan 6–8 viikon kuluessa synnytyksestä imettävällä äidillä; esiintyy jopa neljännellä kaikista imettävistä äideistä). Rintatulehduksen oireita ovat kuume, arka punoittava kiinteä alue rinnassa ja yleinen heikotus. Kuume on usein hyvin korkea, mikä erottaa taudin maitotiehyeen tukkiutumisesta. Tavallisin aiheuttaja on Staphylococcus aureus, mutta aiheuttajana voi olla myös Staphylococcus epidermidis tai streptokokki.</li>
+    <li>Voi olla ongelmia itse imettämisen kanssa (heikko imetystekniikka / heikko maidontuotanto) tai voi kehittyä puerperaalinen mastiitti (tarkoittaa lapsivuodeajan mastiittia eli rintatulehdusta, joka todetaan 6–8 viikon kuluessa synnytyksestä imettävällä äidillä; esiintyy jopa neljännellä kaikista imettävistä äideistä). Rintatulehduksen oireita ovat kuume, arka punoittava kiinteä alue rinnassa ja yleinen heikotus. Kuume on usein hyvin korkea, mikä erottaa taudin maitotiehyeen tukkiutumisesta. Tavallisin aiheuttaja on Staphylococcus aureus, mutta aiheuttajana voi olla myös Staphylococcus epidermidis tai streptokokki.</li>
     <li>Imetysongelmissa terveydenhoitajat osaavat usein auttaa. Rintatulehdusten alkuvaiheessa tulehduksen oireet saattavat hävitä, kun imetystä jatketaan ja maitotiehyttukos laukeaa (hoitona siis imetyksen jatkuminen ja lypseminen; lapsi saa jatkaa tulehtuneestakin rinnasta juomista); kliinisesti selvässä infektiossa aloitetaan myös ab-hoito, kun staffaripenisilliini, kefaleksiini tai erytromysiini).</li>
   </ul>
 <li>**Ehkäisy ja seksuaalisuus**</li>
@@ -89,13 +89,13 @@ Mahdollisia ongelmia ovat mm:
   </button>
   <div class="solution-content">
 
-Lähes kaikki raskaana olevat jännittävät synnytystä, erityisesti ensisynnyttäjät. Taustalla on usein pelko kivusta, ennalta-arvaamattomuudesta, kontrollinen/hallinan menettämisestä ja epävarmuudesta. Voi jopa olla ahdistunut lapsen ja/tai oman voinnin puolesta tai jopa pelkää kuolemaa synnytyksestä johtuen. Kaikilla ei ole aikaisempaa kokemusta synnytyksestä tai aikaisemmat kokemukset voivat olla huonoja. Tyypillisin potilas on synnyttäjä, jolla 1. synnytys on johtanut suunnittelemattomaan keisarileikkaukseen tai imukuppisynnytykseen. Pahimmillaan pelko johtaa siihen, ettei äiti uskalla tulla raskaaksi.
+Lähes kaikki raskaana olevat jännittävät synnytystä, erityisesti ensisynnyttäjät. Taustalla on usein pelko kivusta, ennalta-arvaamattomuudesta, kontrollin/hallinnan menettämisestä ja epävarmuudesta. Voi jopa olla ahdistunut lapsen ja/tai oman voinnin puolesta tai jopa pelkää kuolemaa synnytyksestä johtuen. Kaikilla ei ole aikaisempaa kokemusta synnytyksestä tai aikaisemmat kokemukset voivat olla huonoja. Tyypillisin potilas on synnyttäjä, jolla 1. synnytys on johtanut suunnittelemattomaan keisarileikkaukseen tai imukuppisynnytykseen. Pahimmillaan pelko johtaa siihen, ettei äiti uskalla tulla raskaaksi.
 
 Synnytyspelosta (sype) voidaan puhua, kun se haittaa normaalia elämää ja varjostaa raskauden tuomaa iloa, n. 10% raskauksista. Synnytyspelko johtaa usein sektiosynnytystoiveeseen (välttämiskäyttäytyminen, tilanteen hallinta). 
 
 Synnytykseen liittyvät asiat tulevat usein puheeksi äitiysneuvolassa jo alkuraskauden aikana, ja niistä on hyvä puhua pitkin raskautta. Synnytyspelkoa seulotaan kaikilta odottajilta raskausviikoilla 22–24, ja tässä tilanteessa asia tulee viimeistään luontevasti esiin. Synnytyspelkoa hoidetaan neuvolassa neuvolalääkärin neuvonnalla ja keskustelulla; tarvittaessa mikäli neuvolan tuki, synnytysvalmennus ja lisämateriaalit eivät riitä ja odottaja selvästi pelkää synnytystä, neuvolassa tehdään lähete erikoissairaanhoitoon, jossa synnytyspelkopolilla käsitellään asiaa kätilön, synnytyslääkärin tai psykologin antaman neuvonnan, psykoterapian tai ryhmässä annetun psykoedukaation avulla. 
 
-Synnytyspelkoa on tärkeää hoitaa mm., koska tutkimusten mukaan synnytyspelon yhteydessä raskauskomplikaatioita on enemmän ja synnytykset sujuvat huonommin kuin synnytystä pelkäämättömillä. Synnytykset kestävät pidempään, ja keisarileikkaukseen (myös päivystys-) ja imukuppisynnytykseen päätyvien osuus on suurempi kuin pelkäämättömien joukossa (14,15). Myös huonon synnytyskokemuksen, synnytyksenjälkeisen masennuksen ja traumaperäisen stressihäiriön (PTSD) riski on suurentunut. Synnytyspelon tiedetään myös vaikuttavan kielteisesti perheen suunnitelmiin hankkia jatkossa lisää lapsia.
+Synnytyspelkoa on tärkeää hoitaa mm., koska tutkimusten mukaan synnytyspelon yhteydessä raskauskomplikaatioita on enemmän ja synnytykset sujuvat huonommin kuin synnytystä pelkäämättömillä. Synnytykset kestävät pidempään, ja keisarileikkaukseen (myös päivystys-) ja imukuppisynnytykseen päätyvien osuus on suurempi kuin pelkäämättömien joukossa. Myös huonon synnytyskokemuksen, synnytyksenjälkeisen masennuksen ja traumaperäisen stressihäiriön (PTSD) riski on suurentunut. Synnytyspelon tiedetään myös vaikuttavan kielteisesti perheen suunnitelmiin hankkia jatkossa lisää lapsia.
 
 Hyvin hoidetulla raskausajalla ja synnytyksellä on myönteinen merkitys sekä äidin ja syntyvän lapsen väliselle suhteelle että naisen hyvinvoinnille synnytyksen jälkeen. Se myös ehkäisee synnytyspelkoa seuraavissa raskauksissa. Synnytyspelon hoidon tarkoitus ei ole vain vähentää keisarileikkauksia vaan myös vaikuttaa perheiden hyvinvointiin raskausaikana ja sen jälkeen. Raskaus- ja vauva-ajan mielen hyvinvoinnin omahoito-ohjelmasta voi myös olla apua.
 
@@ -170,7 +170,7 @@ Sitten voi kertoa mm. että:
     <li>Keisarileikkaukseen liittyy moninkertainen riski laskimotukokseen (laskimotrombi ja keuhkoembolia) alatiesynnytykseen verrattuna. Keuhkoveritulppariski keisarileikkauksen jälkeen on yli 20-kertainen alatiesynnytyksen verrattuna. Veritulppien muut riskitekijät, muun muassa ylipaino, ikä ja tupakointi, lisäävät riskiä edelleen. Riskin vähentämiseksi keisarileikkauksen yhteydessä laitetaan kaikille tukisukat, ja riskiarvion perusteella aloitetaan tarvittaessa lisäksi tukoksia ehkäisevä pistoshoito.</li>
     <li>Keisarileikkauksen jälkeen haavakivut voivat olla voimakkaita. Vahvoja kipulääkkeitä voi tarvita useita päiviä. Haavan paraneminen kestää noin kuukauden, mutta leikkaushaava-alueella voi olla tuntopuutoksia useiden kuukausien ajan.</li>
     <li>Välittömästi leikkauksen jälkeen suolisto on lamassa, ja vatsa voi olla erittäin turvoksissa ennen kuin suoli alkaa jälleen toimia. Tämä voi aiheuttaa jopa kovempia kipuja kuin itse leikkaushaava</li>
-    <li>Kuten kaikissa gynekologisissa leikkauksissa, myös keisarileikkauksessa on 4 - 8 prosentin riski virtsarakon, virtsajohdinten ja suolen vaurioitumisen</li>
+    <li>Kuten kaikissa gynekologisissa leikkauksissa, myös keisarileikkauksessa on 4 - 8 prosentin riski virtsarakon, virtsajohdinten ja suolen vaurioitumiseen</li>
     <li>Joskus (muutamassa prosentissa) tarvitaan uusintaleikkaus jälkiverenvuodon vuoksi muutaman tunnin kuluttua keisarileikkauksesta</li>
     <li>Kotiutuminen leikkauksen jälkeen tapahtuu myöhemmin kuin alatiesynnytyksen jälkeen.</li>
     <li>Toipuminen on hitaampaa ja työlästä, se kestää usein 1 - 2 kuukautta. Toipumisen ajan tarvitaan apua lapsen hoitamisessa ja kotitöiden tekemisessä leikkauksesta johtuvien rajoitusten vuoksi.</li>
@@ -310,7 +310,7 @@ _Ei kuitenkaan ole sinänsä mitään syytä pitää taukoa vain pelkän vuodon 
   </button>
   <div class="solution-content">
  
-Ehkä tärkeimmät yksittäiset vasta-aiheet muistaa on laskimotukoshistoria itsellä/1. asteen sukulaisella, 3kk synnytyksestä, aurallinen migreeni ja yli 35-vuotiaana tupakointi Alla olevasta Käypä Hoidon taulukosta löytää kaikki vasta-aiheet. 
+Ehkä tärkeimmät yksittäiset vasta-aiheet muistaa on laskimotukoshistoria itsellä/1. asteen sukulaisella, ajanjakso 3kk synnytyksestä, aurallinen migreeni ja yli 35-vuotiaana tupakointi. Alla olevasta Käypä Hoidon taulukosta löytää kaikki vasta-aiheet. 
 
 Yleisimmät lääkeaineinteraktiot liittyvät epilepsialääkkeisiin. Entsyymejä indusoivia lääkkeitä (esimerkiksi tietyt epilepsia- ja HIV-lääkkeet) käyttävillä tulee suosia säännöllisenä ehkäisynä kierukoita. 
 
@@ -430,7 +430,7 @@ Estemenetelmät (kondomi, pessaari, spermisidit) ja sterilisaatio eivät myösk�
 <li>Yleisstatus (ml. pituus, paino)</li>
 <li>Gynekologinen status (yskäisytesti, sormitesti lantionpohjan lihasten kunnon arvioimiseksi, limakalvojen kunto, mahdolliset laskeumat, palpointi kasvainten poissulkemiseksi)</li>
 <li>Äkillinen vti, joka voi olla uutena alkaneen inkontinenssin taustalla</li>
-<li>Virtsan stix (kemseul), muit alabroja (glukoosi, HbA1c, krea, Na, K, tarpeen mukaan)</li>
+<li>Virtsan stix (kemseul), muita labroja (glukoosi, HbA1c, krea, Na, K, tarpeen mukaan)</li>
 <li>Jäännösvirtsan mittaus (UÄ tai kertakatetrointi), jos potilaalla on rakon tyhjenemisvaikeuksia (normaaliarvoille ei ole tarkkoja kriteereitä, mutta alle 150 ml on normaali ja iäkkäillä hyväksyttävä määrää on alle 300 ml)</li>
 <li>Virtsaamispäiväkirja</li>
 
@@ -535,7 +535,7 @@ Tyhjentynyt follikkeli muuttuu keltarauhaseksi (corpus luteum), joka erittää p
 Kuukautiskierto voidaan jakaa kohdun limakalvon kierron suhteen seuraavasti:
 
 <li>Kuukautiset (menstruaatio; n. 2-8pv, keskimäärin 5vrk) = limakalvon pintakerros irtoaa ja vuotaa, kun estrogeeni ja progesteroni laskevat</li>
-<li>proliferaatiovaihe (limakalvon kasvuvaihe, noin pv 5–14): estrogeeni saa limakalvon kasvamaan ja paksuuntumaan. Tämä vastaa munasarjan follikkelivaihetta</li>
+<li>Proliferaatiovaihe (limakalvon kasvuvaihe, noin pv 5–14): estrogeeni saa limakalvon kasvamaan ja paksuuntumaan. Tämä vastaa munasarjan follikkelivaihetta</li>
 <li>Sekretorinen vaihe (eritysvaihe, noin pv 15–28): progesteroni muuttaa limakalvon eritysrauhaset eritystoimintaan ja valmistaa sen alkion kiinnittymiseen. Tämä vastaa luteaalivaihetta</li>
 
   </div>
@@ -699,7 +699,7 @@ Yksittäisen potilaan vaaran arvioinnissa tärkein seikka on anamneesi: erityise
 
 ---
 
-Potilailla, jotka ovat aiemmassa raskaudessa tai ehkäisytablettien käytön aikana sairastaneet tukoksen tai joilla on todettu periytyä tukosalttius, tukosriski on raskauden aikana ja synnytyksen jälkeen selvästi suurentunut, ja siksi he **tarvitsevat hepariinia (LMWH subkutaanisti) estolääkityksenä yleensä jo raskauden aikana ja aina sen jälkeen.** Hoidon kesto ja aloitusajankohta riippuvat siitä, onko synnyttäjä sairastanut tukoksia aikaisemmin vai onko hänellä ainoastaan tukoksille altistava tekijä, kuten hyytymistekijän V geenimutaatio. Sukututkimuksissa paljastuneen tukostaipumuksen (geenivirhe ilman potilaan aiempaa laskimotukosta) vuoksi määritetään ennalta ehkäisevän hepariinihoidon aloitusajankohta tapauskohtaisesti, mutta käyttö on aina tarpeen kuusi viikkoa synnytyksen jälkeen, jolloin tukosriski on suurimmillaan. **Kannattaa konsultoida / lähettää ESH asian suunnitteluksi.**
+Potilailla, joilla on aiemmassa raskaudessa tai ehkäisytablettien käytön aikana todettu tukos tai joilla on todettu periytyä tukosalttius, tukosriski on raskauden aikana ja synnytyksen jälkeen selvästi suurentunut, ja siksi he **tarvitsevat hepariinia (LMWH subkutaanisti) estolääkityksenä yleensä jo raskauden aikana ja aina sen jälkeen.** Hoidon kesto ja aloitusajankohta riippuvat siitä, onko synnyttäjä sairastanut tukoksia aikaisemmin vai onko hänellä ainoastaan tukoksille altistava tekijä, kuten hyytymistekijän V geenimutaatio. Sukututkimuksissa paljastuneen tukostaipumuksen (geenivirhe ilman potilaan aiempaa laskimotukosta) vuoksi määritetään ennalta ehkäisevän hepariinihoidon aloitusajankohta tapauskohtaisesti, mutta käyttö on aina tarpeen kuusi viikkoa synnytyksen jälkeen, jolloin tukosriski on suurimmillaan. **Kannattaa konsultoida / lähettää ESH asian suunnitteluksi.**
 
 ---
 
@@ -758,9 +758,7 @@ Toisin kuin nivelreuma, aktiivinen SLE rauhoittuu harvoin raskauden aikana ja ra
 
 Reumasairauksia sairastavan naisen perhesuunnittelu on tärkeää, sillä suunniteltujen raskauksien ennuste on yleensä hyvä. Raskaus tulisi olla suunniteltu, koska lääkehoitoa saatetaan joutua muuttamaan. Olennaisinta on hyvä sairauden hoitotasapaino ennen raskautta ja raskauden aikana. 
 
-**Lähetä SLE-potilaat äitiyspoliklinikalle raskauden suunnitteluun ennen raskauden alkamista / ehkäisyn purkamista** (tai jos ei ole tätä ennen niin heti raskauden alussa). ESH:ssa tarkistetaan mm. vasta-aineita (raskauden aikana äidin autovasta-aineet saattavat läpäistä istukan ja aiheuttaa todennäköisimmin immunologisin mekanismein sikiön sydämeen johtoratavaurion raskausviikolla 18–24. Vaurio johtaa eteis-kammiokatkokseen ja sikiön pysyvään bradykardiaan. Vaara on suurin (1–2 %) äideillä, joilla on todettu IgG-luokan SS-A- (anti-Ro-) tai SS-B-(anti-La)-vasta-aineita), arvioidaan taudin aktiivisuutta, aikaisempien raskauksien kulkua, aiempia verisuonitukoksia/hypertensiota ja käytössä olevia lääkkeitä. 
-
-_Nivelreumaa voidaan seurata neuvolassa, jos sairaus on tasapainossa._ Seuranta ÄPKL, jos sairaus tasapainossa, mutta suuret glukokortikoidiannokset tai jos tilanne epästabiili. Raskauden kannalta sallittuja reumalääkkeitä tärkeää käyttää vaikka hyvä remissio olisikin saavutettu ennen raskautta.
+**Lähetä SLE-potilaat äitiyspoliklinikalle raskauden suunnitteluun ennen raskauden alkamista / ehkäisyn purkamista** (tai jos ei ole tätä ennen lähetetty niin heti raskauden alussa). ESH:ssa tarkistetaan mm. vasta-aineita (raskauden aikana äidin autovasta-aineet saattavat läpäistä istukan ja aiheuttaa todennäköisimmin immunologisin mekanismein sikiön sydämeen johtoratavaurion raskausviikolla 18–24. Vaurio johtaa eteis-kammiokatkokseen ja sikiön pysyvään bradykardiaan. Vaara on suurin (1–2 %) äideillä, joilla on todettu IgG-luokan SS-A- (anti-Ro-) tai SS-B-(anti-La)-vasta-aineita), arvioidaan taudin aktiivisuutta, aikaisempien raskauksien kulkua, aiempia verisuonitukoksia/hypertensiota ja käytössä olevia lääkkeitä. 
 
 ---
 
@@ -810,7 +808,7 @@ Potilaalla kyllä on kuitenkin selkeitä kuumia aaltoja, jotka ovat todennäköi
 
 ---
 
-Selkeitä häiritseviä vaihdevuosioireita tyypillisessä iässä olevalla naisella -> **aloitetaan hormonikorvaushoito (HRT).** Jos ei ole vasta-aiheita oraaliselle hoidolle, niin sitäkin voi periaatteessa suositella, mutta useimmiten transdermaalinen estrogeeni (geeli tai laastari) on paras. **Progestiini kuuluu myös hoitoon, koska kohtu on tallella.* **
+Selkeitä häiritseviä vaihdevuosioireita tyypillisessä iässä olevalla naisella -> **aloitetaan hormonikorvaushoito (HRT).** Jos ei ole vasta-aiheita oraaliselle hoidolle, niin sitäkin voi periaatteessa suositella, mutta useimmiten transdermaalinen estrogeeni (geeli tai laastari) on paras. **Progestiini kuuluu myös hoitoon, koska kohtu on tallella.**
 
 Aloitetaan hoito pienellä annoksella (voidaan nostaa tarvittaessa; voi periaatteessa ohjeistaa jo etukäteen potilasta nostamaan omatoimisesti, jos oireet eivät lievity riittävästi) **syklisesti, koska viimeisistä kuukautisista on alle vuosi.** Jaksoittaisessa hoidossa estrogeeniä otetaan joka päivä, ja progestiini lisätään 12-14pv ajaksi 1-2kk välein. Voidaan myös asettaa Mirena, jolloin siihen vain lisätään jatkuva estrogeenihoito. 
 
@@ -835,7 +833,7 @@ Hoito:
 
 Tupakoinnin lopetus (tärkein), painonhallinta ja viileys, alkoholin ja tulisten ruokien vähennys.
 
-Lievissä oireissa ei aina tarvita hormonihoitoa, vaan voidaan aloittaa elämäntapamuutoksilla, mutta HRT on mahdollinen potilaan toiveesta -- tässä tapauksessa unikin jo kyllä häiriintyy, joten voi olla järkevää ihan suositellakin potilaalle. **Valitaan transdermaalinen estradioli (tupakoinnin ja lihavuuden vuoksi laskimotukosriski on pienempi kuin suun kautta otettavalla) ja progestiini (koska kohtu tallella).** 
+Lievissä oireissa ei aina tarvita hormonihoitoa, vaan voidaan aloittaa elämäntapamuutoksilla, mutta HRT on mahdollinen potilaan toiveesta -- tässä tapauksessa unikin jo kyllä häiriintyy, joten voi olla järkevää ihan suositellakin potilaalle. **Valitaan transdermaalinen estradioli (tupakoinnin ja lihavuuden vuoksi laskimotukosriski on pienempi kuin suun kautta otettavalla) ja progestiini (koska kohtu tallella).** Voidaan toteuttaa jatkuvana, koska viimeisistä kuukautisista yli 1v. 
 
 _Libido: hoida emättimen kuivuus paikallisella estrogeenilla ja liukuvoiteilla, HRT voi parantaa libidoa._
 
@@ -895,7 +893,7 @@ O/V
   <div class="solution-content">
       V
       
-Kutsuikä on lakisääteisesti Suomessa 30-65 vuotta (jotkut kunnat alkaa 25v). Nykyisin seulonta perustuu pääosin hrHPV-testiin (nestepapa), ja papakoe arvioidaan vasta positiivisen HPV-tuloksen jälkeen.
+Kutsuikä on lakisääteisesti Suomessa 30-65 vuotta (jotkut kunnat alkaa 25v) 5v välein. Nykyisin seulonta perustuu pääosin hrHPV-testiin (nestepapa), ja papakoe arvioidaan vasta positiivisen HPV-tuloksen jälkeen.
   </div>
 </div>
 
