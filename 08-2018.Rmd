@@ -1,0 +1,627 @@
+# 2018 
+
+## Ikääntyminen {#Ikaantyminen}
+
+- a. Mitä naisen hedelmällisyydelle tapahtuu ikääntyessä? 
+- b. Mitä keskenmenoriskille tapahtuu ikääntyessä? 
+- c. Koeputkihedelmöityksen onnistumisen todennäköisyys naisen ikääntyessä?
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+Ikä on tärkein naisen hedelmällisyyteen vaikuttava tekijä. 
+
+---
+
+Yleistäen voi sanoa, että molemmat sukupuolet ovat hedelmällisimmillään 20-vuotiaina tai hieman sen jälkeen. Naisten keskimääräinen hedelmällisyyden huippu on noin 20–24-vuotiaana. Sen jälkeen naisten hedelmällisyys alkaa laskea, mutta voi jatkua suhteellisen korkeana melkein 30-vuotiaaksi asti. Jyrkempi lasku alkaa sen jälkeen ja viimeistään noin 35-vuotiaana väestöstä ja mittaustavoista riippuen.
+
+Hedelmällisyyden laskun taustalla on mm: 
+
+<li>Munasolujen määrä (ovarireservi, AFC) pienenee. Viitteenä tästä mm. AMH laskee, FSH nousee.</li>
+<li>Munasolujen laatu heikkenee: meioosin virheet lisäävät kromosomipoikkeavuuksia (aneuploidia, esim. trisomiat), minkä seurauksena hedelmöittyminen ja alkion kehitys heikkenevät</li>
+<li>Kiertohäiriöt ja anovulaatio lisääntyvät. Myös myoomien, endometrioosin, munanjohdinvaurioiden ja muiden sairauksien todennäköisyys kasvaa.</li>
+
+![](images/kmriski2.png)
+![](images/hedelmällisyys.png)
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Myös keskenmenon riski kasvaa iän myötä. Pääasiallinen syy on sikiön kromosomipoikkeavuudet (iän myötä huonompi munasolulaatu). Lisäksi nousevat äidin sairauksien (diabetes, verenpainetauti, lihavuus) ja muiden riskitekijöiden vaikutus.
+
+Yli 40v naisella on jo n. 50% riski keskenmenolle. 
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+
+Onnistumistodennäköisyys laskee jyrkästi iän myötä, koska sekä munasolujen määrä että laatu heikkenevät. 
+
+---
+
+IVF-hoidon tuloksiin vaikuttavat sekä naisen ikä, lapsettomuuden kesto että hoidon aihe. Tulos on käytännössä yhtä hyvä, on sitten taustalla munanjohtimien vaurio, endometrioosi, selittämätön lapsettomuus, siemennestevika tai monitekijäinen lapsettomuus. Alle 38-vuotiailla kliinisen raskauden todennäköisyys on 30–40 % hoitokertaa kohti ja synnytykseen päästään 25–30 %:ssa hoitokerroista. Kolmen alkionsiirron jälkeen yli puolet pareista on saanut lapsen. Mikroinjektiohoitojen tulokset ovat samanlaiset kuin tavanomaisen koeputkihedelmöityksen. **Naisen omilla munasoluilla saavutetut tulokset ovat 40. ikävuoden jälkeen alle 10 % hoitokertaa kohti ja erittäin huonot 43. ikävuoden jälkeen.**
+
+Julkisessa terveydenhuollossa **ei saa hedelmöityshoitoja, jos naisen ikä ≧ 40 v.**
+  </div>
+</div>
+
+## HRT, vastaa ranskalaisin viivoin
+
+- a. Indikaatiot (2p)
+- b. Kontraindikaatiot (4p)
+- c. Miten hoidat: kohtu tallella, <1v menopaussista?
+- d. Miten hoidat: kohtu tallella >1v menopaussista?
+- e. Miksi et hoida c) kohtaa samalla tavalla kuin d) kohtaa?
+- f. Miten hoidat: Kohtu poistettu?
+- g. Miten hoidat: Potilaalla vain limakalvoatrofian aiheuttamia paikallisoireita (yhdyntäkipuja, virtsatieinfektioita yms)?
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+<li>Vaihdevuosien oireet, jotka heikentävät elämänlaatua: pääasiassa vasomotoriset oireet (kuumat aallot, yöhikoilu), joskus unihäiriöissä hoitokokeiluna (taustalla voi olla kuumia aaltoja, joita nainen ei tunnista heräilyjen syynä)</li>
+<li>Vaikka HRT:llä on monia terveyshyötyjä, sitä ei pääsääntöisesti aloiteta sairauksia ehkäisevässä mielessä; **vaihdevuosien hormonikorvaushoito on oireiden hoitoa.**</li>
+  <ul>
+    <li>Joskus hoitoa voidaan kyllä harkita osteoporoosin estoon alle 60-vuotiaalle tai alle 10 vuotta menopaussista olevalle naiselle, jolla on suuri riski osteoporoosiin/murtumaan (esim. FRAX-laskurilla), vaikka itse vaihdevuosioireet eivät hoitoa välttämättä edellytä -> käytännössä ainoa MHT:n "taudinestohoito"-tyyppinen käyttö</li>
+  </ul>
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Vasta-aiheet vaihdevuosien systeemisen hormonihoidon aloitukselle perusterveydenhuollossa (ei siis absoluuttisia vasta-aiheita aina) ovat:
+
+<li>rintasyöpä</li>
+<li>kohdunrungon syöpä ja muut hormoniriippuvaiset gynekologiset syövät</li>
+<li>sairastettu syvä laskimotukos, keuhkoveritulppa tai todettu tukostaipumus*</li>
+<li>vaikeahoitoinen sydämen vajaatoiminta</li>
+<li>hoitoresistentti verenpainetauti (verenpainelääkitys ei ole este)</li>
+<li>vaikea maksasairaus*</li>
+<li>selittämätön verinen emätinvuoto (syy selvitettävä)</li>
+<li>sairastettu aivoinfarkti tai TIA</li>
+<li>sepelvaltimotauti</li>
+<li>yleistynyt ASO-tauti</li>
+<li>SLE, jossa fosfolipidivasta-aineet ovat positiiviset (tromboosin vaara)</li>
+
+---
+
+Kaikissa edellä mainituissa tilanteissa voidaan hormonihoitoa harkita painavin syin (vaikeat oireet, naisen nuori ikä), mutta hoidon aloitus edellyttää gynekologin arviota
+
+Käytännön työssä hyvä huomioida, että **esim. maksasairaus ja varsinkin aikaisempi laskimotukos eivät ole vasta-aiheita transdermaaliselle hoidolle (ovat kylläkin oraaliselle).** Käypä Hoidossa kyllä sanotaan, että olisivat tk-tasolla vasta-aiheita yleisesti systeemiselle hoidolle, mutta voi kyllä käyttää transdermaalista hoitoa näiden kanssa ilman gynekologin konsultaatiotakin, kunhan tietää mitä tekee (maksa-arvoja voi olla hyvä seurata maksasairaudessa).
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+
+Kohtu tallella, alle 1 v kuukautisten loppumisesta -> **syklinen yhdistelmähoito**
+
+---
+
+Mieluiten transdermaalinen estradioli (po sinänsä ok jos ei vasta-aiheita) jatkuvasti ja progestiini 10-14 vrk kuukaudessa. 
+
+Vaihtoehtoisesti voi asettaa Mirenan (52mg levonorgestreeli-kierukka), joka toimii yhdistelmähoidon progestiiniosana. Ei haittaa, että sen progestiinivaikutus on jatkuva. 
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="d"
+          data-hide-label="d - Piilota vastaus">
+    d
+  </button>
+  <div class="solution-content">
+
+Kohtu tallella, yli 1 v kuukautisten loppumisesta -> **jatkuva yhdistelmähoito**
+
+---
+
+Jatkuva yhdistelmähoito: estradioli ja progestiini päivittäin ilman taukoa. 
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="e"
+          data-hide-label="e - Piilota vastaus">
+    e
+  </button>
+  <div class="solution-content">
+
+Munasarjat voivat vielä <1v viimeisistä kuukautisista (eli siis ennen varmaa menopaussia) tuottaa vielä ajoittain omia hormonejaan ja jopa ovulaatioita voi tapahtua. **Jatkuva hoito aiheuttaisi tällöin herkästi epäsäännöllisiä vuotoja.** Syklinen hoito tekee vuodoista säännöllisiä ja ennustettavia -> vältytään turhilta vuotoa selvitteleviltä tutkimuksilta ja hoito on myös mukavampaa ilman ennustamattomia vuotoja.
+
+  </div>
+</div>
+
+
+<div class="">
+  <button class="solution-button"
+          data-label="f"
+          data-hide-label="f - Piilota vastaus">
+    f
+  </button>
+  <div class="solution-content">
+
+**Pelkkä estrogeeni, progestiinia ei tarvita,** koska ei ole endometriumia suojattavana. 
+
+Poikkeus: kohtu poistettu vaikean endometrioosin takia -> progestiinia harkitaan suojaamaan endometrioosipesäkkeiden uudelleensyttymiseltä.
+
+![](images/hrtsyklit.png)
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="g"
+          data-hide-label="g - Piilota vastaus">
+    g
+  </button>
+  <div class="solution-content">
+
+**Pelkät paikallisoireet hoidetaan paikallishoidolla (paikallinen estrogeenihoito).** Lisäksi esim. liukuvoiteet ja kosteuttavat valmisteet (esim. hyaluronihappo). Rasvapesut voivat auttaa ehkäisemään pesuista johtuvaa kuivumista.
+
+Vaihtoehtona esim. DHEA (prasteroni = Intrarosa), jos estrogeeni ei auta, joskus voidaan vaikeissa tapauksissa käyttää paikallisestrogeenin kanssa. 
+  </div>
+</div>
+
+## Potilastapaus, jossa raskaana oleva nainen huolissaan epäsäännöllisistä kivuttomista supistuksista. {#Huolissaan-epasaannollisista}
+
+Ei sen suurempaa vastausta nyt tässä. Piti vain kertoa mikä on kyseessä (harjoitussupistukset eli Braxton Hicks -supistukset) ja mitä sanot naiselle (kerrot vian hyvänlaatuisuudesta ja siitä, millaiset supistukset ovat merkki alkavasta synnytyksestä (säännölliset (10min välein) ja kivuliaat)). 
+
+## 25-v nainen, tulee tk-vastaanotolle ja haluaa kirurgisen AAP:n. Ei vakituista parisuhdetta, ei ehkäisyä. Kuukautiskierto varsin epäsäännöllinen. Palpaatiossa kohtu varsin kookas, vastaa h13-14. Teet lähetteen naistentautien pkl. {#Kerro-aap-25v}
+
+- a. Mitä kerrot keskeytystavasta? Minkä valitset ja miksi?
+- b. Mitä lääkkeitä käytetään lääkkeellisessä keskeytyksessä?
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+Ensin: kohdun koko ja epäsäännöllinen kierto viittaavat siihen, että raskaus on todennäköisesti yli 12 viikkoa.
+
+Raskauden kesto on varmistettava ultraäänellä (gyn pkl), koska se ratkaisee menetelmän ja luvan (yli 12 viikon keskeytys vaatii valviran luvan). Siksi lähete tehdään kiireellisenä, jotta aika ei kulu.
+
+---
+
+Keskeytystavasta voi sen kertoa, että kirurginen tyhjennys ei yleensä ole ensisijainen. **Kirurginen keskeytys tehdään myös vain alle 12 raskausviikolla.** Yli 12 viikkoa kestänyt raskaus keskeytetään Suomessa aina lääkkeellisesti ja tätä ennenkin yleensä lääkkeellisesti (98% tapauksista). Kirurginen keskeytys (imukaavinta) voidaan tehdä raskausviikkojen 7–12 välillä. 
+
+Imukaavinta tehdään päiväkirurgisesti klassisesti yleisanestesiassa (voidaan myös sinänsä paikallispuudutuksessa polikliinisesti) ja kohtu tyhjennetään imulla. Se on sinänsä nopeampi toimenpide (kestää vain 10-20min) kuin lääkkeellinen aap ja jälkivuoto yleensä kestää vähemmän aikaa.
+
+Kirurgisen keskeytyksen yhteydessä käytetään antibioottiprofylaksiaa. Anti-D-Ig, jos Rh-negatiivinen äiti. 
+
+Ennen toimenpidettä annetaan prostaglandiinivagitorio/tabletti (Cytotec®) 4 t ennen tp kohdunsuun pehmentämiseksi. 
+
+SVA 2 - 3 vuorokautta. Hormonaalisen ehkäisyn voi aloittaa heti, kierukka usein asetetaan tmp yhteydessä. 
+
+Jälkitarkastus 2 - 3 viikon kuluttua (perusterveydenhoito- hCG)
+
+Riski epätäydelliselle keskeytykselle on n. 2,3 /1000 ja riski vakavalla komplikaatiolle eli kohdun seinämän perforaatiolle n. 1-4 / 1000. 
+
+![](images/laakvskir.png)
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Lääkkeellisellä raskaudenkeskeytyksellä tarkoitetaan **antiprogestiinin (mifepristonin) ja prostaglandiinin (misoprostoli)** yhdistelmällä aikaansaatua raskauden keskeytymistä
+
+Mifepristoni sitoutuu progesteronireseptoreihin ja estää progesteronin normaalit vaikutukset kohdun limakalvolla ja kohtulihaksessa. Se herkistää kohtulihaksen prostaglandiinien aiheuttamille supistuksille ja pehmentää kohdunkaulaa. 
+
+Misoprostoli on prostaglandiini, joka saa aikaan kohdunkaulan pehmenemisen ja kohtulihaksen supistelun. On nykyään Suomessa ainoa lääkkeellisessä keskeytyksessä käytetty prostaglandiinijohdos (PGE1-johdos). 
+ 
+---
+
+Raskaudenkeskeytyksen kulku normaalisti: 
+
+<li>Ensimmäinen päivä, terveydenhuollon yksikössä</li>
+  <ul>
+    <li>Mifepristoni 200 mg suun kautta hoitohenkilökunnan läsnä ollessa</li>
+    <li>Rh-negatiiviselle anti-D-immunoglobuliiniprofylaksi, jos raskauden kesto on > 8 vk.</li>
+  </ul>
+<li>Kolmas päivä (vaihtoehtoina tarvittaessa 2.–4. päivä)</li>
+  <ul>
+    <li>Misoprostoli 0.8 mg (4 tablettia à 0.2 mg) laitetaan emättimeen, tai jos runsas vuoto on alkanut, kielen alle</li>
+    <li>Suurin osa abortoi 3–4 tunnin aikana</li>
+    <li>Kipulääkitys tarpeen mukaan paikallisen ohjeen mukaisesti</li>
+  </ul>
+<li>Misoprostolin voi ottaa kotona, jos raskaudenkesto on enintään 10+0 viikkoa ja nainen on täysi-ikäinen, terve ja omaa riittävän kielitaidon ymmärtääkseen ohjeita</li>
+<li>Jos kotihoidon kriteerit eivät täyty tai raskauden kesto on 10+1–12+0, annetaan misoprostoli polikliinisessä seurannassa (valvonta, lisälääkityksen tarpeen ja vuodon arvio) tai sairaalan osastolla</li>
+<li>Toisen trimesterin keskeytys tapahtuu osastoseurannassa, sillä moni tarvitsee toistuvia misoprostoli- ja kipulääkeannoksia</li>
+
+  </div>
+</div>
+
+## Syöpäriskistä {#Syopariski}
+
+- a. Mitä nainen/tyttö voi tehdä gynekologisen syöpäriskinsä alentamiseksi, mihin syöpiin vaikuttaa ja missä elämän vaiheessa/iässä? (14p)
+- b. Minkä syöpien riskitekijä ylipaino on ja millä mekanismilla? (3p)
+- c. Millä tavoin tupakointi vaikuttaa naisen ja miehen lisääntymisterveyteen? 
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+Naiset voivat vaikuttaa syöpäriskiinsä monella tavalla:
+
+---
+
+**Yleisesti elämänvaiheesta riippumatta: ravinto, painonhallinta, liikunta, tupakoimattomuus, liiallisen UV-altistuksen välttäminen**
+
+---
+
+**Lapsuus ja nuoruus:**
+
+<li>HPV-rokote -> suositellaan kaikille</li>
+
+---
+
+**Hedelmällinen ikä:**
+
+<li>Liiallisten irtosuhteiden välttäminen (HPV-infektioiden määrä vähenee)</li>
+<li>E-pillerit – kokonaissyöpäriski ↓ ja varsinkin ovario ca (ja endometriumsyövän) riski ↓; lievästi kylläkin rintasyöpäriski nousee pitkäaikaisessa käytössä käytön ajan</li>
+<li>Hormonikierukka (varsinkin esim. PMOS-potilailla) – varsinkin corpus ca riski ↓</li>
+<li>Osallistuminen kohdunkaulan syövän seulontoihin (PAPA, märkä-papa) – kohdunkaulan syövän riski ↓</li>
+
+---
+
+**Perimenopaussi ja postmenopaussi:**
+
+<li>Systeemisen yhdistelmähormonikorvaushoidon käyttöajan rajoittaminen sopivan lyhyeksi ja aloittaminen oikeaoppisesti -- varsinkin rintasyöpäriskin alentaminen (pitkäaikaisessa käytössä nostaa hieman riskiä)</li>
+<li>Mammografiat ja suolistosyöpäseulonnat –  rintasyöpä ja suolistosyöpä ↓</li>
+<li>Poikkeavan vuodon tutkiminen tärkeää -> hakeudu tutkimuksiin</li>
+<li>Ulkosynnyttimien kutina, ihomuutokset ja haavaumat -> hakeudu tutkimuksiin</li>
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+Lihavuus nostaa riskiä erityisesti rinta- ja endometriumsyövälle, koska rasvakudoksen aromataasi muuttaa androgeeneja estrogeeniksi (lisäksi usein häiritsee hormonitoimintaa enemmänkin ja voi johtaa anovulatorisiin kiertoihin) ja siten lisää estrogeenialtistusta. Lihavuuteen liittyvä insuliiniresistenssi, hyperinsulinemia ja krooninen tulehdus myös edistävät solujen kasvua. 
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+
+Alentaa sekä naisen että miehen hedelmällisyyttä sekä häiritsee myös muita osia lisääntymisterveyttä.
+
+Naisilla 
+
+<li>munasolujen kuolema nopeutuu (munasarjareservi pienenee), munasolun ja alkion laatu heikkenee</li>
+<li>menopaussi aikaistuu 1-2 vuodella</li>
+<li>munanjohdinten toiminta häiriintyy: kohdunulkoisen raskauden riski kasvaa</li>
+<li>keskenmenon riski suurenee, ja IVF:n onnistumistodennäköisyys pienenee</li>
+<li>raskauden komplikaatiot: istukan irtoaminen, etinen istukka, kalvojen ennenaikainen puhkeaminen, ennenaikainen synnytys, sikiön kasvun hidastuma (FGR), pieni syntymäpaino...</li>
+<li>tupakointi yli 35-vuotiaana on vasta-aihe yhdistelmäehkäisylle (sydän- ja verisuonitautien ja tukosten riski)</li>
+<li>lisää varsinkin kohdunkaulan syövän (HPV:n pysyvyys) riskiä</li>
+
+---
+
+Miehellä
+
+<li>siemennesteen laatu huononee: siittiöiden määrä, liikkuvuus ja rakenne heikkenevät, DNA-vauriot lisääntyvät</li>
+<li>erektiohäiriöt (verisuoniperäinen ongelma)</li>
+<li>hedelmällisyys pienenee ja hedelmöitys- sekä hoitotulokset (IVF) heikkenevät</li>
+<li>hedelmällisyys pienenee ja hedelmöitys- sekä hoitotulokset (IVF) heikkenevät</li>
+
+  </div>
+</div>
+
+## Kohdunpoistosta taulukko. Väittämiä, piti laittaa rasti joko pysyvä vaikutus, ohimenevä vaikutus tai ei vaikutusta. 
+
+- a. vaikeuttaa seksuaalielämää
+- b. aiheuttaa vaihdevuodet
+- c. aiheuttaa vaihdevuosioireita
+- d. kuukautiset loppuvat
+- e. aiheuttaa virtsankarkailua
+- f. aiheuttaa virtsarakon yliärsytystä
+- g. aiheuttaa virtsaamisvaikeuksia
+- h. aiheuttaa suolen toiminnan häiriöitä
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+      Ohimenevä 
+    
+Yhdyntäkieltoa voi olla noin 6-8 viikkoa leikkauksen jälkeen (emättimen pohjukan paraneminen). Pitkällä aikavälillä seksuaalielämä on useimmilla entisellään tai parempi, kun kivut ja vuoto vähenevät   
+  </div>
+</div>
+
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+      Ei vaikutusta
+    
+Pelkkä kohdunpoisto (hysterektomia) ei sinänsä aiheuta vaihdevuosia, mutta leikkauksen yhteydessä tehtävä molempien munasarjojen poisto käynnistäisi ne välittömästi. 
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+      Ohimenevä
+
+Mahdolliset voi olla ohimeneviä oireita. Heti leikkauksen jälkeen voi siis esiintyä tilapäisiä vaihdevuosioireita, kuten kuumia aaltoja, koska munasarjojen verenkierto saattaa häiriintyä tilapäisesti. Oireet yleensä tasoittuvat elimistön toipuessa
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="d"
+          data-hide-label="d - Piilota vastaus">
+    d
+  </button>
+  <div class="solution-content">
+      Pysyvä
+
+Kohtua eikä siten limakalvoa ole. Kierto jatkuu hormonaalisesti, mutta vuotoa ei tule.
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="e"
+          data-hide-label="e - Piilota vastaus">
+    e
+  </button>
+  <div class="solution-content">
+      Ei vaikutusta
+
+Ei selvää vaikutusta. Pitkällä aikavälillä mahdollinen pieni riski rasituskarkailuun (lantionpohjan tukirakenteiden muutos), mutta yleisesti ei lisää
+  </div>
+</div>
+
+
+<div class="">
+  <button class="solution-button"
+          data-label="f"
+          data-hide-label="f - Piilota vastaus">
+    f
+  </button>
+  <div class="solution-content">
+      Ohimenevä
+
+Leikkauksen jälkeen turvotus ja ärsytys, tihentynyt virtsaamistarve, joka hellittää nopeasti
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="g"
+          data-hide-label="g - Piilota vastaus">
+    g
+  </button>
+  <div class="solution-content">
+      Ohimenevä
+
+Rakon toiminta voi heikentyä leikkauksen jälkeen (turvotus, kipu, virtsaretentio), jolloin voidaan tarvita väliaikaisesti katetria. Laajassa leikkauksessa kylläkin sinänsä pysyvä rakon hermovaurio on mahdollinen.
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="h"
+          data-hide-label="h - Piilota vastaus">
+    h
+  </button>
+  <div class="solution-content">
+      Ohimenevä
+
+Ummetus ja suolen toiminnan hidastuminen leikkauksen jälkeen (ileus, kipulääkitys). Pysyvä muutos on harvinainen.
+
+![](images/hex.png)
+  </div>
+</div>
+
+## 30-vuotias ensisynnyttäjä soittaa sinulle. h36. Hänellä on voimakasta päänsärkyä ja huonovointisuutta. Hän kysyy, voiko ottaa särkyyn Burana 400mg x1. {#Buranaa}
+
+- a. Mitä vastaat? (1p)
+- b. Miten toimit? (5p)
+- c. Mikä voisi olla kyseessä? (2p) 
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+      
+Ei Buranaa. Tulehduskipulääkkeitä (NSAID) ei käytetä raskauden aikana (varsinkin 3. kolmanneksella vaara sikiölle: valtimotiehyen sulkeutuminen, munuaisvaurio ja vähävetisyys, verenvuotoriski), ja ne nostavat verenpainetta
+
+---
+
+Älä jää kotiin kokeilemaan särkylääkkeitä, vaan tule heti arvioitavaksi.
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+      
+Puhelimessa kysyn: onko verenpainemittari kotona ja viimeisimmät arvot, näköhäiriöt (sumentuminen, välkkyminen), päänsärky tai ylävatsakipu, pahoinvointi ja oksentelu, turvotus (kasvot, kädet), sikiön liikkeet (muuttuneet?), supistukset, verenvuoto, lapsivesi, kuume ja niskajäykkyys, aiemmat migreenit ja raskauden aikaiset verenpaineet.
+
+Ohjaan heti sairaalaan (synnytyssairaala/naistentautien päivystys) hakemaan arviota samana päivänä. Ei omalla autolla ainakaan itse ajaen, jos oireet ovat vaikeat, vaan tarvittaessa ambulanssilla. 
+
+Parasetamoli (esim. 1 g) on sallittu, mutta se ei saa viivyttää arviointia. 
+
+---
+
+Paikan päällä arvioidaan RR, pulssi, kuume, neurologinen status, virtsan stiksi, PVKT, ALAT, LD, krea... KTG ja UÄ myös usein aiheellisia. 
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+ 
+**Tärkein epäily on (vaikea-asteinen) pre-eklampsia;** muita tietysti mm. migreeni, jännityspäänsärky, infektio (esim. influenssa) ja harvinaisemmin mm. aivolaskimotromboosi, aivoverenvuoto, PRES, aivokalvontulehdus, nestehukka...
+
+---
+
+Hoito: verenpainelääke (labetaloli) jos BP ≥ 150/100, magnesiumsulfaatti kouristusprofylaksiaan vaikeassa taudissa. Lopullinen hoito kuitenkin on synnytys, jonka ajoitus riippuu tilanteesta.
+  </div>
+</div>
+
+## Vastaanotollesi tulee 24-vuotias ensisynnyttäjä. Hän kertoo, että on nyt ollut kuumeinen ja flunssaa. Potilas on ollut juuri matkalla Intiassa ja päätät ottaa potilaalta vasta-aineita, mm. toksoplasma-va. Vastaus on seuraava: IgM -, IgG 50, aviditeetti 30% {#Toksoplasmoosi}
+
+- a. Mistä on kyse? (1p)
+- b. Miten toimit? (1p)
+- c. Seulotaanko toksoplasmaa rutiinisti neuvolassa? Ympyröi oikea vastaus: Kyllä/Ei (1p)
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+      
+Toksoplasma-vasta-aineet viittaavat **aiemmin sairastettuun infektioon:** IgG positiivinen (potilaalla on ollut kontakti), IgM negatiivinen (ei akuuttia infektiota tällä hetkellä. 
+
+Aviditeetti 30 % on rajatapauksinen (korkea aviditeetti > 35 % sulkee pois tuoreen infektion noin 3-4 kk ajalta). Aviditeettia ei kyllä edes usein lasketa, jos IgM on negatiivinen.
+
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+      
+Jos IgG-vasta-aineet ovat positiiviset ja IgM-vasta-aineet negatiiviset ennen raskautta tai ensimmäisen raskauskolmanneksen aikana otetussa ensimmäisessä näytteessä, kyseessä on vanha immuniteetti ja sikiö on turvassa.
+
+**Voisi siis sanoa potilaalle, että hänellä ei todennäköisesti ole toksoplasmoosia -- voi kylläkin konsultoida infektiolääkäriä tarvittaessa (borderline IgG:n aviditeetti).** Konsultaatiota voi miettiä senkin kannalta, että kyseessä on kuumeinen potilas Intian matkan jälkeen: selvitä muut syyt, erityisesti malaria (pikatesti tai paksu veripisara), denguekuume, lavantauti, hepatiitti A/E ja muut matkailijoiden infektiot. Raskaana olevan hoito ja päivystys heti, jos epäilty malaria. 
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+      
+Raskaudenaikaisen toksoplasmoosiseulonnan hyödyistä on keskusteltu laajasti. Toistaiseksi Suomessa **ei ole katsottu olevan riittäviä perusteita seulonnan aloittamiseksi.**
+
+---
+
+Taustaa toksoplasmoosista luettavaksi: 
+
+Toksoplasmainfektio on yleensä oireeton perusterveillä lapsilla ja aikuisilla ja kyseessä on ihmisen yleisin piilevä alkueläininfektio (Toxoplasma gondii on itiöeläimiin (Coccidia) kuuluva alkueläin). Infektio on yleensä vaarallinen vain raskauden aikana tai immuunipuutteiselle potilaalle. Tartunta saadaan yleensä kissan ulosteesta, maaperästä tai huonosti kypsennetystä lihasta.
+
+Tavallisin ilmenemismuoto on lymfadenopatia. Toksoplasma aiheuttaa 3–7 % kliinisistä lymfadenopatioista. Yleisimmät oireet ovat kuume, väsymys, yöhikoilu, kurkkukipu ja lihassärky. Myös hepatosplenomegaliaa ja makulopapulaarista ihottumaa voi ilmetä. Immuunipuutospotilaiden taudinkuva on usein raju. Potilas voi saada aivotulehduksen, keuhkokuumeen tai sydänlihastulehduksen, ja infektio voi johtaa kuolemaan. Joskus taudinkuva voi olla raju immunokompetentillakin potilaalla.
+
+Tauti on seurausta äidin raskaudenaikaisesta primaari-infektiosta. Transmissioriski on ensimmäisellä raskauskolmanneksella 10 %, kolmannella raskauskolmanneksella 70 %. Alkuraskaudessa siirtymisen todennäköisyys on siis pieni, mutta vauriot ovat vakavia. Raskauden loppua kohden siirtymisriski kasvaa, mutta sikiölle aiheutuvat riskit ovat tuolloin vähäisempiä. Suomessa arvioidaan syntyvän yli 50 toksoplasmoosin vaurioittamaa lasta vuosittain. Infektio jatkuu kroonisena syntymän jälkeen ja aiheuttaa lisääntyvää vammautumista vuosikymmenien ajan.
+
+Primaarinen toksoplasmoosi voi aiheuttaa keskenmenon, sikiökuoleman, ennenaikaisuuden tai synnynnäisen kehityshäiriön. Tyypillisiä löydöksiä ovat aivotulehdus eli enkefaliitti ja sen seurauksena henkisen kehityksen taantuminen, mikro- tai hydrokefalia, aivojen kalkkiumat, korioretiniitti, mikroftalmia, karsastus, nystagmus, katarakta ja näköhermon atrofia. Toksoplasmoosiin viittaavat kliiniset oireet raskauden aikana ovat selittämätön sikiön kasvun hidastuminen, hydrops sekä aivojen kehityshäiriöt ja kallonsisäiset kalkkiumat.
+
+---
+
+Diagnoosi perustuu serologiseen tutkimukseen, jonka avulla voidaan arvioida myös primaari-infektion ajankohta. Mikäli IgG-vasta-aineet ovat positiiviset ja IgM-vasta-aineet negatiiviset ennen raskautta tai ensimmäisen raskauskolmanneksen aikana, on kyseessä vanha immuniteetti ja sikiö on turvassa. Serokonversio on aina merkki tuoreesta infektiosta. Usein havaitaan sekä IgG- että IgM-vasta-aineita, jolloin IgG:n aviditeetin tutkimuksessa voidaan arvioida, onko primaari-infektio tapahtunut raskauden aikana, jolloin sikiön vammautumisriski on suuri, vai jo ennen raskautta, jolloin vaaraa ei enää ole. Heikko IgG:n aviditeetti IgM-positiivisella viittaa tuoreeseen primaari-infektioon. Kun äidillä todetaan serologisesti vahva epäily tuoreesta toksoplasmoosista, voidaan lapsiveden toksoplasma-DNA:n PCR-määrityksellä arvioida, onko infektio edennyt kohtuun asti.
+
+---
+
+Jos olisi raskaudenaikainen toksoplasmoosi, niin sen hoito kuuluu aina erikoissairaanhoitoon; lähetä potilas äitiyspoliklinikalle jatkotutkimuksiin (esim. lapsivesipunktio). Hoitona: 
+
+<li>Asitromysiini 500 mg × 1 kolmena peräkkäisenä päivänä, ja tämä toistetaan seuraavien viikkojen aikana vähintään 3 kertaa. Jos lapsivedessä toxoplasman nukleiinihapon osoitustutkimus (PCR) on negatiivinen, niin hoito päättyy. Myös spiramysiiniä on käytetty (saa vain erityisluvalla)</li>
+<li>Jos infektio on edennyt kohtuun (PCR+), aloitetaan kolmoishoito: sulfadiatsiini (3 g/vrk), pyrimetamiini (25 mg/vrk), foolihappo (5 mg p.o. kahdesti viikossa) kolmen viikon ajan. Sen jälkeen kolmen seuraavan viikon aikana otetaan yksi kolmen vuorokauden mittainen jakso asitromysiiniä viikossa, jolloin annos on 500 mg x 1. Näitä kolmen viikon jaksoja vuorotellaan synnytykseen asti. Hoidolla pystytään estämään n. 40–50 % infektioista.</li>
+
+---
+
+Toksoplasmoosin ehkäisemiseksi raskauden aikana kannattaa mm. välttää kissakontakteja ja varsinkin uuden kissan ottamista kotiin. Kannattaa syödä vain läpi kypsennettyä lihaa ja pestä/kuoria hedelmät ja vihannekset ennen käyttöä. 
+
+  </div>
+</div>

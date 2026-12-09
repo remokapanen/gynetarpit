@@ -2,14 +2,105 @@
 
 ## About 
 
-OSCE-tentissa on käytännön osuus ja sitten yhteinen osuus; yhteinen osuus on Moodlessa ja on ollut jo vuosia samanlainen. Myös käytännön keissit vaikuttavat toistuvan vuodesta toiseen, joten tässä ei ole nyt eroteltu kysymyksiä vuosittain.
+OSCE-tentissä on käytännön osuus ja sitten yhteinen osuus; yhteinen osuus on Moodlessa ja on ollut jo vuosia samanlainen. Myös käytännön keissit vaikuttavat toistuvan vuodesta toiseen, joten tässä ei ole nyt eroteltu kysymyksiä vuosittain.
 
 ### Gynen käsitaidot {#Gynen-kasitaidot}
 
-- Kierukka (kupari ja hormoni) 
-- Papa 
-- Ehkäisykapselin asetus ja poisto
-- Pipellen otto 
+- a. Kierukka (kupari ja hormoni) 
+- b. Papa 
+- c. Ehkäisykapselin asetus ja poisto
+- d. Pipellen otto 
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+      
+Ennen kierukan asettamista tulisi varmistaa, että potilas ei ole raskaana eikä ole hoitamatonta gynekologista tulehdusta. 
+
+<li>Raskauden mahdollisuus suljetaan pois luotettavan ehkäisyn käytöllä, ajoittamalla asetus kuukautisvuodon alkuun tai tekemällä raskaustesti ennen toimenpidettä.</li>
+<li>Oireettomalta henkilöltä ei kuitenkaan tarvitse rutiininomaisesti ottaa papa- tai tulehdusnäytteitä etukäteen.</li>
+
+---
+
+<li>[Nova-kuparikierukan asennus](images/nova.pdf)</li>
+<li>[Mirenan asennus](https://www.mirenahcp.com/insertion-and-removal?redirect=false)</li>
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+      
+Perinteinen kohdunkaulan papa-koe otetaan seuraavalla tavalla:
+
+<li>0 -  lasilevy on karhennettu merkintäpää ylöspäin ja karhennetulle merkintäpuolelle kirjoitetaan lyijykynällä potilaan nimi ja henkilötunnus</li>
+<li>1 - spaattelilla pyöräistään kohdunkaulan ympäriltä fornikseista ja sivellään lasin distaalisimpaan osaan</li>
+<li>2 - spaattelilla pyöräistään portion pinnalta (spaattelin pidempi uloke voi olla kohdunkaulan kanavassa tukena ja siitä pyöritetään), minkä jälkeen se sivellään lasin keskiosaan</li>
+<li>3 - pienellä pehmeällä harjalla otetaan näyte kohdunkaulakanavan sisältä harjaa kevyesti pyöräyttäen ja rullataan lasin proksimaalisimpaan osaan</li>
+<li>4 - solut kiinnitetään välittömästi (ennen niiden kuivumista) joko 95-prosenttisella alkoholilla tai erillisellä kiinnitesumuttimella::Mistä ja miten näyte otetaan, miten näytteet kerätään</li>
+
+---
+
+Usein nykyään (varsinkin ESH:ssa) otetaan myös hrHPV-näyte, joka otetaan aika samalla tavalla harjalla kuin kohdunkaulan sisältä otettava papanäyte. Tikku laitetaan nesteeseen. 
+
+Seulontanäytteet otetaan nykyään rutiinisti ns. nestepapana yhdellä näytteenottotikulla kohdunnapukasta ja näyte laitetaan nesteeseen. 
+
+![](images/papapapa.png)
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+      
+Ehkäisykapseli on pieni progestiinia vapauttava muovisauva, joka asetetaan paikallispuudutuksessa olkavarteen ihon alle (yleensä nondominanttiin raajaan 8-10cm mediaalisesta epikondyylistä proksimaalisesta sulcuksen alapuolelle tricepsin päälle subkutaanisti). Poistetaan myös paikallispuudutuksessa pienestä viillosta; ei tarvitse yleensä tikkiä laittaa poiston jälkeen. Käytännössä käytetään Nexplanonia (etonogestreeli), jota tarvitaan vain yksi implantti -- käyttöaika 5v. 
+
+[Esim. täältä osiosta "Ohjeet terveydenhuollon ammattilaiselle"](https://laakeinfo.fi/documents/86496) löytyy ohjeet asettamiseen ja poistoon. 
+
+![](images/implantaatti.png)
+![](images/implant.png)
+![](images/milloinimplant.png)
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="d"
+          data-hide-label="d - Piilota vastaus">
+    d
+  </button>
+  <div class="solution-content">
+
+Pipelle viedään kohdunkaulan läpi kohtuun ja vedetään muovista sisäosaa taakse, jonka jälkeen voidaan pyörittää ja hinkata putkea kohdussa. Putki täyttyy punaisella materiaalilla ja sisäosaa voidaan vetää enemmän taakse, jotta saadaan enemmän näytettä. N. 10s voi pyörittää pipelleä kohdussa, jonka jälkeen se voidaan ottaa pois. 
+
+Kerätty materiaali työnnetään sisäosaa takaisin sisälle painamalla pois näyteastiaan ja tarkistetaan, että on saatu kerättyä matomainen näyte. 
+
+Näytettä ottaessa voi ohjata potilasta puhaltamaan ulos ja esim. hieman tukemaan vatsaansa ylhäältä; voivat auttaa kipuun. 
+
+[Jokseenkin toimiva opetusvideo](https://youtu.be/iQWoS7DmImg?si=685JiuFjNf3XgAys)
+
+![](images/e1.png)
+![](images/e2.png)
+![](images/e3.png)
+![](images/e4.png)
+![](images/e5.png)
+
+  </div>
+</div>
 
 ### Maija ja Hilla 
 
@@ -316,6 +407,12 @@ Vastaus (wikistä): Yhdistelmäehkäisy kontraindisoitu (aurallinen migreeni). K
   </button>
   <div class="solution-content">
 
+Poissulje infektiot (endometriitti,vti, mahd. sektiohaava, mastiitti, mahd episiotomiahaava), kysy jälkivuodon määrä, onko imetys lähtenyt käyntiin, palpoi kohtu ja tarkasta mahd. sektio-/episiotomiahaava. Muistuta lantiopohjan lihasten harjoittamisesta alateitse synnyttäneelle. Kysy/kerro imettämisestä (suos. 6kk) ja muistuta imetyksestä mastiitin ehkäisijänä etenkin, jos rinnat kipeät. Yhdynnät saa aloittaa heti, kun siltä tuntuu; ehkäisyksi kondomi.
+
+Kannattaa keskustella äidin kanssa hänen voinnistaan, mielialastaan ja tarvittaessa lievittää stressiä gynekologisesta palautumisesta tutkimalla ja vakuuttelemalla mm. repeämien nopeasta parantumisesta.
+
+---
+
 Kotiutumisen (ainakin varhaisen) edellytyksiä: 
 
 <li>Lapsi on terve, täysiaikainen (syntynyt aikaisintaan 38. raskausviikolla) ja raskauden kestoon nähden normaalipainoinen.</li>
@@ -329,10 +426,6 @@ Kotiutumisen (ainakin varhaisen) edellytyksiä:
 <li>Perheen aiemmalla lapsella / aiemmilla lapsilla ei ole ollut vastasyntyneenä ongelmia, jotka mahdollisesti toistuisivat perheen seuraavilla lapsilla.</li>
 <li>Äidin ja vauvan jatkoseurannat ja mahdollisesti tarvittava hoito on suunniteltu yhdessä neuvolan ja synnytyssairaalan kanssa.</li>
 <li>Perheen välitön yhteyden saaminen neuvolaan tai synnytyssairaalaan on tarvittaessa mahdollista.</li>
-
----
-
-Kannattaa keskustella äidin kanssa hänen voinnistaan, mielialastaan ja tarvittaessa lievittää stressiä gynekologisesta palautumisesta esim. tutkimalla ja vakuuttelemalla mm. repeämien nopeasta parantumisesta.
 
 ---
 

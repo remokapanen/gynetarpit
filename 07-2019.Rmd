@@ -1,5 +1,124 @@
 # 2019 
 
+## Nainen joka haluaa abortin. Mitä teet {#Haluaa-abortin-mita-teet}
+
+- a. terveyskeskuksessa
+- b. gyn polilla? 
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+Kuuntele ja neuvo ei-tuomitsevasti: selvitä tilanne ja syyt (suunnittelematon raskaus, elämäntilanne, parisuhde, terveys). Varmista, että päätös on hänen oma ja vapaaehtoinen. Kerro vaihtoehdoista (raskauden jatkaminen, keskeytys, adoptio) ja anna tukea.
+
+Varmista raskaus: raskaustesti tai hCG. 
+
+Laske raskauden kesto. 
+
+<li>Raskauden kesto voidaan määrittää luotettavasti viimeisten kuukautisten alkamispäivämäärän perusteella henkilöltä, joka ei käytä hormonaalista ehkäisyä tai kierukkaa ja jolla on säännöllinen kuukautiskierto. </li>
+  <ul>
+    <li>Arvio ei ole luotettava, jos kierto on epäsäännöllinen tai pitkä (yli 6 viikkoa) tai käytössä on hormonaalinen ehkäisy tai nainen imettää</li>
+  </ul>
+<li>Lisäkeinoja keston määrittämiseksi</li>
+  <ul>
+    <li>Yhdyntäpäivämäärä (jos vain yksittäisiä yhdyntöjä)</li>
+    <li>Raskausoireiden alku</li>
+    <li>Positiivisen raskaustestin päivämäärä</li>
+  </ul>
+<li>Kaikututkimusta ei tarvita, jos raskauden kesto on enintään 10+0 viikkoa ja se voidaan määrittää luotettavasti kuukautisten perusteella</li>
+  <ul>
+    <li>Kaikututkimus tulee kuitenkin tarjota sitä toivovalle</li>
+  </ul>
+<li>Jos kaikututkimusta ei tarvita, potilaan voi sinänsä hoitaa myös etänä</li>
+  <ul>
+    <li>Keskeytyslääkkeiden saamiseksi hänen tulee kuitenkin saapua terveydenhuollon yksikköön tunnistautumaan</li>
+  </ul>
+
+---
+
+Anamneesi ja riskit: aiemmat raskaudet ja synnytykset, sektio, sairaudet (verenvuotohäiriö, astma, sydän- tai maksasairaus, anemia), lääkitys, allergiat, päihteet, ehkäisyn käyttö (kierukka, joka voi viitata kohdunulkoiseen raskauteen), oireet (kipu, vuoto).
+
+---
+
+Tutkimukset:
+
+<li>Klamydian ja tippurin seulontaa tulee tarjota kaikille</li>
+<li>Hemoglobiini</li>
+  <ul>
+    <li>Mitataan raskausviikkoon 10+0 asti, jos potilaalla on verenvuototaipumus tai verenvuodolle altistava lääkitys tai anemiaoireita tai aiemmin ollut anemia tai jos kuukautiset ovat hyvin runsaat</li>
+    <li>Raskausviikosta 10+1 alkaen hemoglobiini mitataan aina</li>
+  </ul>
+<li>Veriryhmä tutkitaan</li>
+  <ul>
+    <li>raskausviikkoon 10+0 asti, jos hemoglobiinin määrittäminen on tarpeen (ks. yllä) ja varaudutaan mahdolliseen verensiirtoon</li>
+    <li>raskausviikosta 10+1 alkaen anti-D-suojauksen tarpeen määrittämisen vuoksi (raskausviikosta 10+1 alkaen profylaksia suositellaan, sillä immunisaatioriski kasvaa raskauden edetessä)</li>
+  </ul>
+
+---
+
+Kirjaa anamneesi, ratkaisu ja neuvonta. Yleensä raskaudenkeskeytys toteutetaan gyn polilla, joten tehdään lähete gynekologian poliklinikalle mahdollisimman pian (mielellään ennen h12, koska silloin ei tarvitse suurempia lupia). Tuen tarve (kuraattori, psykologi) ja mielenterveyden arviointi tarvittaessa. 
+
+Periaatteessa AB1-lomakke (lomake, joka pitää täyttää aborteissa) voi toimia lähetteenä terveydenhuollon toimintayksikköön, jossa keskeytys suoritetaan. 
+
+![](images/eshpth.png)
+![](images/ab1lomake.png)
+![](images/onkouatarpeellinen.png)
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+ESH:ssa tarkistetaan aikaisempia yllä mainittuja asioita, suunnitellaan keskeytysmenetelmä ja toteutetaan itse raskaudenkeskeytys. Suunnitellaan myös ehkäisy jatkossa. Ennen keskeytystä
+
+---
+
+Yli 98 % keskeytyksistä tehdään Suomessa lääkkeellisesti. Lääkkeellinen keskeytys on mahdollinen raskausviikosta 4 alkaen ja yli 12 viikkoa kestänyt raskaus keskeytetään Suomessa aina lääkkeellisesti. Kirurginen on vaihtoehto, jos potilas sitä absoluuttisesti toivoo, lääkkeet ovat kontraindisoituja, IUD in situ tai istukasta halutaan oikeuslääketieteellinen kudosnäyte. 
+
+**Lääkkeellinen keskeytys tehdään mifepristonin (antiprogestiini) ja misoprostolin (prostaglandiini) yhdistelmää käyttäen.** Keskeytys koetaan keskenmenon kaltaiseksi; ei tarvita anestesiaa, vaan hyvä po-kipulääkitys. Kulku:
+
+<li>Ensimmäinen päivä, terveydenhuollon yksikössä</li>
+  <ul>
+    <li>Mifepristoni 200 mg suun kautta hoitohenkilökunnan läsnä ollessa</li>
+    <li>Rh-negatiiviselle anti-D-immunoglobuliiniprofylaksi, jos raskauden kesto on > 10+0.</li>
+  </ul>
+<li>Kolmas päivä (vaihtoehtoina tarvittaessa 2.–4. päivä)</li>
+  <ul>
+    <li>Misoprostoli 0.8 mg (4 tablettia à 0.2 mg) laitetaan emättimeen, tai jos runsas vuoto on alkanut, kielen alle.</li>
+    <li>Suurin osa abortoi 3–4 tunnin aikana.</li>
+    <li>Misoprostolin voi ottaa kotona, jos raskaudenkesto on enintään 10+0 viikkoa ja nainen on täysi-ikäinen, terve ja omaa riittävän kielitaidon ymmärtääkseen ohjeita.</li>
+    <li>Jos kotihoidon kriteerit eivät täyty tai raskauden kesto on 10+1–12+0, annetaan misoprostoli polikliinisessä seurannassa (valvonta, lisälääkityksen tarpeen ja vuodon arvio) tai sairaalan osastolla. Toisen trimesterin keskeytys tapahtuu osastoseurannassa, sillä moni tarvitsee toistuvia misoprostoli- ja kipulääkeannoksia.</li>
+  </ul>
+
+---
+
+**Jälkihoidossa huolehditaan jatkoehkäisyn ja jälkitarkastuksen järjestymisestä.**
+
+**Valitaan naiselle sopiva ehkäisymenetelmä ja aloitetaan se heti keskeytyksen jälkeen** -- keskeistä toistuvien keskeytysten vähentämiseksi. Pitkäkestoiset ehkäisymenetelmät ovat erityisen suositeltavia niille naisille, joilla on toistuvia keskeytyksiä. Kapseli voidaan asettaa jo antiprogestiinilääkityksen (mifepristonin) annon yhteydessä. Kierukka voidaan asentaa heti, kun keskeytyksen onnistuminen on varmistunut. 
+
+**Jälkitarkastus toteutetaan 3–5 viikkoa keskeytyksestä, mieluiten ennen kuin 12 viikkoa viimeisistä kuukautisista täyttyy.** Kliininen tutkimus tarvitaan harvoin, joten etähoito on riittävä ongelmattomissa tilanteissa. Keskeistä on varmistaa onko raskaus keskeytynyt, onko ehkäisy aloitettu sekä sosiaalisen/psyykkisen tuen tarve. 
+
+**Keskeytyksen varmistaminen onnistuu joko mittaamalla virtsan hCG-pitoisuus kotona tai määrittämällä veren hCG-pitoisuus (P-hCG-tot).** Jos käytössä on epäsensitiivinen virtsatesti (raja 1 000 IU/l), voidaan testi tehdä n. 2–3 viikkoa keskeytyksestä. Jos tulos on epävarma tai positiivinen, hCG-pitoisuus on varmistettava verinäytteestä. hCG on alle mittausrajan 5–6 viikon kuluttua onnistuneesta keskeytyksestä. Tällöin myös apteekin herkkä virtsatesti (raja 25 IU/l) on negatiivinen. Virtsatestit annetaan potilaalle mukaan keskeytyksen yhteydessä.
+
+Jatkoselvittelyt ja kliininen tutkimus, johon sisältyy gynekologinen kaikututkimus, suoritetaan, jos hCG on yli 1 000 tai hCG-tasosta riippumatta, jos jälkivuoto ei lopu 4–6 viikossa tai runsastuu uudestaan jo niukennettuaan tai jos ilmenee kohtutulehdukseen viittaavia oireita, kuten alavatsakipua ja kuumetta tai haisevaa jälkivuotoa. hCG 1 000–5 000 IU/l jälkitarkastuksessa viittaa epätäydelliseen keskeytykseen. hCG yli 10 000 IU/l viittaa raskauden jatkumiseen. 
+
+![](images/laakabortti.png)
+![](images/ehkäisynaloitusabortti.png)
+![](images/aborttiriskit.png)
+
+  </div>
+</div>
+
+
 ## Valkovuodosta 
 
 - a. Kaksi yleisintä syytä valkovuodolle
@@ -56,13 +175,13 @@ Hiiva on taas yleensä Candida albicansin aiheuttama tulehdus (vulvovaginaalinen
   </ul>
 <li>Emättimen pH</li>
   <ul>
-    <li>Yli 4,5</li>
-    <li>Normaali (≤ 4,5)</li>
+    <li>BV: Yli 4,5</li>
+    <li>Hiiva: Normaali (≤ 4,5)</li>
   </ul>
 <li>Mikroskopia</li>
   <ul>
-    <li>Clue-solut Ubakteerikuorutteiset vaginan epiteelisolut), ei tai vähän laktobasilleja, vähän valkosoluja</li>
-    <li>Rihmaiset hiivasienet (pseudohyyfit), itiöt</li>
+    <li>BV: Clue-solut (bakteerikuorutteiset vaginan epiteelisolut), ei tai vähän laktobasilleja, vähän valkosoluja</li>
+    <li>Hiiva: Rihmaiset hiivasienet (pseudohyyfit), itiöt</li>
   </ul>
 
   </div>
@@ -229,7 +348,7 @@ Rintasyöpä ei ole gynekologinen syöpä, mutta se olisi naisten yleisin syöp�
 
 Vatsan turvotus on hyvin yleinen munasarjasyövän oire ja se liittyy usein sairauden etenemiseen, askitekseen (vatsaontelon nestekertymään) tai kasvaimen massavaikutukseen. Siihen liittyy usein myös nopea kylläisyyden tunne, alavatsan paineen tai kivun tunnetta sekä muutoksia suolen toiminnassa tai virtsaamistarpeessa.
 
-Hydronefroosiakin kyllä voi esiintyä, vaikka ei olekaan yleinen ensioire.. Syntyy kun lantion alueen kasvainmassa tai imusolmukesuurentuma painaa tai ahtauttaa virtsanjohdinta.
+Hydronefroosiakin kyllä voi esiintyä, vaikka ei olekaan yleinen ensioire (tämän takia kysymyksen vastaus hieman epäselvä). Syntyy kun lantion alueen kasvainmassa tai imusolmukesuurentuma painaa tai ahtauttaa virtsanjohdinta.
 
 ![](images/ovarycaoireet.png)
 ![](images/munasarjasyopaoireet2.png)
@@ -295,7 +414,7 @@ Limakalvoatrofia on krooninen tila, joka johtuu estrogeenitason laskusta. Oireet
 
 ---
 
-Yleensä annostelu toteutetaan illalla ennen nukkumaanmenoa. Makuuasento estää sulavan puikon tai voiteen valumisen heti ulos, jolloin vaikuttava aine ehtii imeytyä limakalvoille yön aikana.
+Yleensä annostelu toteutetaan **illalla ennen nukkumaanmenoa.** Makuuasento estää sulavan puikon tai voiteen valumisen heti ulos, jolloin vaikuttava aine ehtii imeytyä limakalvoille yön aikana.
 
 ---
 

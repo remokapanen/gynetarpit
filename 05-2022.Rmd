@@ -13,8 +13,8 @@
   </button>
   <div class="solution-content">
       
-<li>Endometriitti tai lantiotulehdus (PID) keskenmenon hoidon jälkeen (todennäköisin)</li>
-<li>Jäänyt istukkakudos (RPOC) tai hematometra (kohtuun kertynyt veri, kohdunsuun kouristus)</li>
+<li>**Endometriitti tai lantiotulehdus (PID) keskenmenon hoidon jälkeen (todennäköisin)**</li>
+<li>**Jäänyt istukkakudos (RPOC)** tai hematometra (kohtuun kertynyt veri, kohdunsuun kouristus)</li>
 <li>Kohdunulkoinen raskaus (jos raskauden sijaintia ei ollut varmistettu)</li>
 <li>Kohdun perforaatio (harvinainen, jos toimenpide oli tekniseltä kannalta ongelmaton)</li>
 <li>Muut: virtsatietulehdus, umpilisäke, munasarjakystan kiertymä tai repeämä, jatkuva tai molaraskaus, sepsis)</li>
@@ -52,6 +52,9 @@
     <li> Laajakirjoinen, suonensisäinen mikrobilääkehoito ja lähete päivystykseen on tarpeen, jos on kuumetta, CRP korkea, potilas hyvin kipeä, peritonismia, epäily abskessista, heikko yleisvointi yms.  Vaikeassa infektiossa hoito on Kefalosporiini + Doksisykliini + Metronidatsoli i.v. (”kolmoisantibiootti”). Operatiivista hoitoa eli märkäkertymien tyhjennystä ja vatsaontelon huuhtelua tulee harkita, mikäli konservatiiviselle hoidolle ei tule vastetta 48 - 72 tunnin aikana tai potilas on huonokuntoinen. </li>
   </ul>
 
+---
+
+Sairaalassa voisi ottaa labroja kuten edellä, Vag UÄ ja tarvittaessa iv-antibiootit tai jopa laparoskopia + residiivin abraasio, jos materiaalia jäljellä. 
   </div>
 </div>
 
@@ -604,7 +607,7 @@ Karunkkelit (prolapsit) ovat yleisempiä
   </button>
   <div class="solution-content">
 
-Vuodon määrä ja kesto: onko vuodossa tapahtunut muutosta suojien tai tamponien kulutus tunnissa, hyytymät, vuotaminen läpi yöllä, pitkittyneet vuodot (yli 7 vrk) ja kierron muutos.
+Vuodon määrä ja kesto: onko vuodossa tapahtunut muutosta? suojien tai tamponien kulutus tunnissa? hyytymät, vuotaminen läpi yöllä, pitkittyneet vuodot (yli 7 vrk) ja kierron muutokset
 
 Anemian oireet: esim. väsymys, hengästyminen, huimaus ja sydämentykytys.
 
@@ -675,8 +678,8 @@ Enemmän välivuotoja syistä aiheuttaa mm. polyyppi, maligniteetti, ovulaatioh�
 
 ## Miten 
 
-- a. estrogeeni vaikuttaa gynekologissa elimissä? (1.5p)
-- b. progesteroni vaikuttaa gynekologissa elimissä? (1.5p) 
+- a. estrogeeni vaikuttaa gynekologisissa elimissä? (1.5p)
+- b. progesteroni vaikuttaa gynekologisissa elimissä? (1.5p) 
 
 <div class="">
   <button class="solution-button"
@@ -1102,7 +1105,7 @@ Ravitsemushoidettua raskausdiabetesta voidaan seurata neuvolassa. Jos ≥ 3 ylit
 
 ---
 
-Seuranta äitiyspoliklinikalla: sikiön kasvun ultraäänet (viikoilla 32-36), lapsiveden määrä, verenpaine ja virtsa.
+Lääkehoidetun GDM:n seuranta äitiyspoliklinikalla: mm. sikiön kasvun ultraäänet (viikoilla 32-36), lapsiveden määrä, verenpaine ja virtsa.
 
 Synnytys suunnitellaan: ruokavaliohoidolla viikolle 40 mennessä, lääkehoidolla viikoille 39-40. Verensokeri seurataan synnytyksen aikana ja vastasyntyneeltä.
 
@@ -1113,7 +1116,7 @@ Sokerirasitus 6-12 viikon kuluttua synnytyksestä, jos lääkehoidettu (1v sisä
 
 ## Saat soiton äitiysneuvolaan. Potilas on 32-vuotias uudelleensynnyttäjä, jonka raskaus on sujunut normaalisti, raskausviikkoja on 30. {#Aitiysneuvolaan-soitto}
 
-- a. Hänen esikoiselleen on eilen puhtennut vesirokko eikä hän itse tiedä sairastaeensa sitä eikä hänen äitinsäkään muista hänen sairastaeensa sitä. Miten toimit? Vastaa ranskalaisin viivoin. (3p)
+- a. Hänen esikoiselleen on eilen puhtennut vesirokko eikä hän itse tiedä sairastaneensa sitä eikä hänen äitinsäkään muista hänen sairastaneensa sitä. Miten toimit? Vastaa ranskalaisin viivoin. (3p)
 - b. Hänen esikoisensa sairastaa parvorokkoa. Miten toimit? Vastaa ranskalaisin viivoin. (3p) 
 
 <div class="">
@@ -1173,7 +1176,7 @@ Jos tulos negatiivinen (IgG− ja IgM−)
 
 ---
 
-Jos infektio, niin ultraääniseuranta 1-2 viikon välein noin 8-12 viikon ajan infektiosta: sikiön hydropsin merkit (asiitti, pleuranesteet, ihon turvotus, kardiomegalia, istukan turvotus, polyhydramnion). 
+Jos infektio, niin ultraääniseuranta 1-2 viikon välein noin 8-12 viikon ajan infektiosta: sikiön hydropsin merkit (virtaukset, askites, pleuranesteet, ihon turvotus, kardiomegalia, istukan turvotus, polyhydramnion). 
 
 Sikiön anemiassa tarvittaessa kohdunsisäinen punasolutransfuusio. 
 
@@ -1261,8 +1264,9 @@ Jatkoseuranta tulosten mukaan.
     b
   </button>
   <div class="solution-content">
-
-Munasarjasyövän oireet ovat usein epäspesifisiä ja liittyvät vatsaan: turvotus ja vatsan koon kasvu, vatsakipu, kylläisyyden tunne, ruokahalun muutokset, virtsaamistiheys, ummetus ja väsymys. Emätinvuoto on harvinaisempi oire (toisin kuin endometriumsyövässä ja kohdunkaulasyövässä, joissa se on tyypillinen). Varsinkin estrogeeniä tuottavat kasvaimet voivat kuitenkin kyllä usein aiheuttaa vuotohäiriöitä. 
+      V?
+      
+Munasarjasyövän oireet ovat usein epäspesifisiä ja liittyvät vatsaan: turvotus ja vatsan koon kasvu, vatsakipu, kylläisyyden tunne, ruokahalun muutokset, virtsaamistiheys, ummetus ja väsymys. Emätinvuoto on harvinaisempi oire (ehkä luokkaa 10-15%) (toisin kuin endometriumsyövässä ja kohdunkaulasyövässä, joissa se on tyypillinen). Varsinkin estrogeeniä tuottavat kasvaimet voivat kuitenkin kyllä usein aiheuttaa vuotohäiriöitä. 
 
 ![](images/endomcaoireet.png)
 ![](images/ovarycaoireet2.png)

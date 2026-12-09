@@ -190,7 +190,7 @@ Tautiin liittyy hoitamattomana pieni syöpäriski (harvinainen, alle 5 %:lla pot
 Ensisijainen hoito (lapsilla pääasiassa samanlainen kuin aikuisilla; ehkä ryhmän III voiteita käytetään useammin) on **tarpeeksi pitkinä kuureina käytetty ryhmän IV (tai ryhmän III) glukokortikoidivoide.** Useimmiten käytetty hoito-ohjelma on seuraavanlainen: 
 
 <li>**Ryhmän IV glukokortikoidivoide iltaisin päivittäin 1 kk:n ajan, sen jälkeen joka 2. päivä 1 kk:n ajan ja sitten 2 kertaa viikossa 1 kk:n ajan**</li>
-<li>3–6 kk:n välein arvioidaan, onko tauti rauhoittunut. Valkojäkälällä on uusiutumistaipumus, ja uusiutuman yhteydessä potilas tulee ohjeistaa aloittamaan uudelleen glukokortikoidivoidekuuri. Viimeistään toisen hoitokuurin jälkeen on harkittava **ylläpitohoitoa,** esim. ryhmän III–IV glukokortikoidivoide 1–2 kertaa viikossa. </li>
+<li>Tämän jälkeen kontrolli ja arvioidaan hoitovastetta. Jos erinomainen vaste, niin voidaan miettiä hoidon tauottamista ja uusiutuman yhteydessä potilas tulee ohjeistaa aloittamaan uudelleen glukokortikoidivoidekuuri. Viimeistään toisen hoitokuurin jälkeen on harkittava **ylläpitohoitoa,** esim. ryhmän III–IV glukokortikoidivoide 1–2 kertaa viikossa. 3–6 kk:n välein siis rutiinisti arvioidaan, onko tauti rauhoittunut ja pohditaan tarvitaanko pitkäkestoista hoitoa tai hoidon vaihtoa. Hyvässä hoitotasapainossa voidaan kontrolloida esim. vuosittain.</li>
 <li>Potilaat - toisinaan lääkärit ja apteekin henkilökuntakin - suhtautuvat varauksella glukokortikoidivoiteiden käyttöön ulkosynnytinalueella. Ehkä eniten pelätään paikallisen glukokortikoidin aiheuttavan mahdollisesti ihon atrofiaa. Australialaisessa tutkimuksessa valkojäkäläpotilaat käyttivät taudin aktiivisuuden mukaan erivahvuisia glukokortikoidivoiteita keskimäärin 4,7 vuoden ajan. Ohjeenmukaisesti voidetta käyttäneiden ryhmässä ihon atrofiaa todettiin 1 %:lla potilaista. Atrofiamuutokset korjaantuivat kaikilla potilailla, kun glukokortikoidivoiteen vahvuutta pienennettiin. Eurooppalaisen hoitosuosituksen mukaan valkojäkälän ylläpitohoitoa glukokortikoidivoiteella voi käyttää hyvinkin pitkiä aikoja turvallisesti. **Hyvä turvallisen hoidon nyrkkisääntö: alkuvaiheen tehostetun hoidon jälkeen rauhallisessa vaiheessa (ylläpito- tai ”tarvittaessa”-hoito) 30 g:n tuubin tulisi riittää 3 kk aikuisella** ja 6 kk lapsella (ryhmän IV tai III glukokortikoidivoide). Hoitona voidaan kokeilla myös kuureittain ja/tai ylläpitohoitona kalsineuriininestäjävoiteita (3–6 kk:n kuureina ja ylläpitohoitona). Voiteiden määrääminen edellyttää perehtymistä valmisteisiin. Toistaiseksi ei ole riittävästi kokemusta niiden pitkäaikaiskäytöstä. Kalsineuriinin estäjää voidaan ainakin harkita silloin, kun glukokortikoidivoidetta ei voida käyttää tai potilas ei uskalla sitä käyttää.</li>
 
 ---
@@ -207,7 +207,8 @@ Lääkevoiteen lisäksi hoidossa saattavat hyödyttää:
 
 Jos potilaan kliiniset löydökset ovat parantuneet, mutta potilas oireilee yhä, voi kyseessä olla valkojäkälän komplikaationa syntynyt neuropaattinen kiputila (vulvodynia). Tähän ei glukokortikoidivoide auta, vaan hoito noudattaa vulvodynian hoitopolkua. 
 
-
+![](images/valkojakalahoito.png)
+![](images/lsaseurannat.png)
 ![](images/lsa.png)
 ![](images/lsa2.png)
   </div>
@@ -1263,27 +1264,40 @@ Paikallishoitovalmisteet voiteena tai puikkoina 1–3 vrk:n ajan (klotrimatsoli,
 
 ---
 
-Lapsettomuuden alkututkimukset tehdään perusterveydenhuollossa vuoden yrittämisen jälkeen. Kliininen tutkimus on tärkein: potilaan olemus ja ulkomuoto kertovat jo paljon hormonaalisesta tilasta.
+Tätä aiemmin selvittelyt kannattaa aloittaa, jos nainen on yli 38-vuotias, kuukautiskierrot ovat epäsäännölliset tai kuukautiset puuttuvat, taustalla on sairastettuja pahoja lantion alueen tulehduksia tai jos taustalla on muita gynekologisia ongelmia, esimerkiksi voimakkaita vatsakipuja. Jos miehellä on ollut sairauksia, joiden tiedetään huonontavan hedelmällisyyttä, kannattaa siemennestetutkimus suorittaa jo varhaisessa vaiheessa.
+
+---
+
+Lapsettomuuden alkututkimukset tehdään perusterveydenhuollossa vuoden yrittämisen jälkeen. 
 
 <li>Molempien puolisoiden tutkimukset pyritään aloittamaan samanaikaisesti ja kaikki alkututkimukset suoritetaan (yksi syy ei sulje pois toista). Parin yleisterveys sekä gynekologinen ja seksuaalihistoria kartoitetaan. Parin perussairaudet, käytössä olevat lääkitykset ja psykososiaalinen tilanne selvitetään ja tasapainotetaan.</li>
   <ul>
     <li>Parin yleisterveys sekä gynekologinen ja seksuaalihistoria kartoitetaan.</li>
     <li>Parin perussairaudet, käytössä olevat lääkitykset ja psykososiaalinen tilanne selvitetään ja tasapainotetaan</li>
   </ul>
-<li>Kliininen tutkimus on tärkein: potilaan olemus ja ulkomuoto kertovat jo paljon hormonaalisesta tilasta.</li>
+<li>**Kliininen tutkimus on tärkein: potilaan olemus ja ulkomuoto kertovat jo paljon hormonaalisesta tilasta.**</li>
   <ul>
     <li>Verenpaine, pituus, paino, karvoitus ja sekundaariset sukupuoliominaisuudet kirjataan</li>
     <li>PVKT, TSH, T4V sekä tarvittaessa muut peruslaboratoriotutkimukset, esim. paastoglukoosi, HbA1c, määritetään</li>
     <li>Naiselta otetaan gynekologisen tutkimuksen yhteydessä klamydia ja tippurinäyte (tikkunäyte ensisijaisesti tai ensivirtsanäyte). Tarkistetaan, että HPV-seulonta on toteutunut seulontaohjelman mukaisesti</li>
   </ul>
-<li>Epäsäännöllinen kuukautiskierto kertoo ovulaatiohäiriöstä ja edellyttää jatkotutkimuksia (esim. prolaktiini, FSH).</li>
-<li>Miehen tutkimusten perusta on sperma-analyysi</li>
-<li>Jos sperma-analyysi on poikkeava tai miehellä on sukupuolielinten alueella oireita, on syytä tehdä miehen kliininen tutkimus</li>
+<li>**Epäsäännöllinen kuukautiskierto kertoo ovulaatiohäiriöstä ja edellyttää jatkotutkimuksia (esim. prolaktiini, FSH; otetaan PD 3-5).** Ovulaatio varmennetaan noin viikko ennen oletettuja kuukautisia tehtävällä progesteronin määrityksellä. Jos progesteronitaso on yli 10 nmol/l, sitä voidaan pitää ovulaation merkkinä. Ovulaation ajankohta voidaan tarvittaessa määrittää myös seuraamalla päivittäin LH:n erittymistä virtsaan. Kaupalliset kotona suoritettavat virtsan LH-testit ovat suhteellisen luotettavia. Näitä käytetään erityisesti hedelmöityshoidoissa (esim. inseminaatio) ovulaation ajankohdan määrittämiseksi. Virtsatestejä ei yleensä kannata käyttää yhdyntöjen ajoittamiseen normaalin kuukautiskierron aikana – hedelmällisin ajankohta voi jopa olla takana, kun LH-testi muuttuu positiiviseksi.</li>
+<li>**Miehen tutkimusten perusta on sperma-analyysi**</li>
+<li>Jos sperma-analyysi on poikkeava tai miehellä on sukupuolielinten alueella oireita, on syytä tehdä miehen kliininen tutkimus (tietysti kannattaisi ohjeistaa miestä tutkimaan itsekin kiveksiään säännöllisesti)</li>
   <ul>
     <li>Pienet ja pehmeät kivekset viittaavat korjautumattomaan kivesperäiseen häiriöön</li>
     <li>Kiveskohju on useimmiten vasemmanpuoleinen ja näkyy kiveksen yläpuolella pehmeinä sinertävinä suonien pullistumina</li>
     <li>Kivesten kaikututkimus paljastaa rakenteelliset viat ja kasvaimet</li>
   </ul>
+
+---
+
+Perustutkimusten perusteella tehdään lähete ESH, jos kriteerit täyttyvät (ikä, BMI, lapsiluku...). Tietysti jo PTH-tasolla voi alkaa hoitamaan mm. ylipainoa ja hypotyreoosia, jos sellaista todetaan. 
+
+![](images/lahete.png)
+![](images/kriteerit.png)
+![](images/kriteerit2.png)
+
   </div>
 </div>
 
@@ -1420,11 +1434,15 @@ Synnytyksen jälkeen tarjotaan jälkipuinti ja seuranta.
 
 Tutkimukset aloitetaan yleensä, jos raskausyritys on kestänyt yli vuoden. Tätä aiemmin selvittelyt kannattaa aloittaa, jos nainen on yli 38-vuotias, kuukautiskierrot ovat epäsäännölliset tai kuukautiset puuttuvat, taustalla on sairastettuja pahoja lantion alueen tulehduksia tai jos taustalla on muita gynekologisia ongelmia, esimerkiksi voimakkaita vatsakipuja. Jos miehellä on ollut sairauksia, joiden tiedetään huonontavan hedelmällisyyttä, kannattaa siemennestetutkimus suorittaa jo varhaisessa vaiheessa.
 
+Yleislääkäri selvittää esitiedot ja toteuttaa parin alkututkimukset, joiden perusteella hän tarvittaessa lähettää jatkotutkimuksiin. Ikä on merkittävin hedelmällisyyttä heikentävä tekijä, ja siksi julkisen puolen erikoissairaanhoidossa hoitoja tarjotaan pääsääntöisesti alle 40-vuotiaille naisille ja alle 60-vuotiaille miehille. 
+
 **Hyvä anamneesi on lapsettomuusdiagnostiikan perusta.** On syytä selvittää yleinen terveydentila ja kysyä aiemmat sairaudet, leikkaukset ja sairaalahoidot, käytössä olevat lääkkeet, tupakointi sekä alkoholin ja huumeiden käyttö. Myös aiemmat raskaudet tai raskausyritykset ja sukutiedot ovat tärkeitä. Naiselta selvitetään puberteettikehitys, kuukautistilanne, mahdolliset muihin endokriinisiin tai kroonisiin sairauksiin viittaavat oireet (painon vaihtelu, ihomuutokset, karvoitusmuutokset jne.) ja mahdolliset tulehdustaudit. Mieheltä kysytään perustietojen lisäksi kivesten laskeutuminen, puberteettikehitys, tulehdukset, leikkaukset ja vammat.
 
 **Lapsettomuuden kesto selvitetään:** milloin ehkäisy on jätetty pois, mikä on yhdyntätiheys, miten kauan raskautta on yritetty ja onko parilla missään vaiheessa esiintynyt ongelmia sukupuolielämässä.
 
-Lapsettomuustutkimukset käynnistetään perusterveydenhuollossa. Lapsen kehitysympäristö on tärkeä kysyä, koska terveen lapsen syntymä normaalin raskauden päätteeksi riittävän turvalliseen perheeseen. Jo alkuvaiheessa ennen erikoissairaanhoidon tutkimuksia on tärkeää puuttua mahdolliseen päihteiden käyttöön, ravitsemus- tai mielenterveysongelmiin sekä huolehtia taustasairauksien hyvästä hoitotasapainosta. Kaikille raskautta suunnitteleville suositellaan foolihappolisää (400 µg/vrk) ja D-vitamiinia (10–20 µg/vrk).
+Lapsettomuustutkimukset käynnistetään perusterveydenhuollossa. Lapsen kehitysympäristö on tärkeä kysyä, koska terveen lapsen syntymä normaalin raskauden päätteeksi riittävän turvalliseen perheeseen. Jo alkuvaiheessa ennen erikoissairaanhoidon tutkimuksia on tärkeää puuttua mahdolliseen päihteiden käyttöön, ravitsemus- tai mielenterveysongelmiin sekä huolehtia taustasairauksien hyvästä hoitotasapainosta. Huumeiden käyttö ja runsas alkoholin käyttö ovat esteitä hedelmöityshoidoille. 
+
+Kaikille raskautta suunnitteleville suositellaan foolihappolisää (400 µg/vrk) ja D-vitamiinia (10–20 µg/vrk).
 
   </div>
 </div>
@@ -1439,20 +1457,29 @@ Lapsettomuustutkimukset käynnistetään perusterveydenhuollossa. Lapsen kehitys
 
 <li>Kliininen tutkimus on tärkein: potilaan olemus ja ulkomuoto kertovat jo paljon hormonaalisesta tilasta.</li>
   <ul>
-    <li>Verenpaine, pituus, paino, karvoitus ja sekundaariset sukupuoliominaisuudet kirjataan</li>
-    <li>**PVKT, TSH, T4V sekä tarvittaessa muut peruslaboratoriotutkimukset, esim. paastoglukoosi, HbA1c, määritetään**</li>
+    <li>Verenpaine, pituus, paino, karvoitus ja sekundaariset sukupuoliominaisuudet kirjataan. Henkilöt, joiden painoindeksi sopii alipainoon tai lihavuuteen, ohjataan painonhallinnan piiriin; julkisessa terveydenhuollossa ei yleensä saa hedelmöityshoitoja, jos naisen BMI >35, joten lähete voidaan yleensä tehdä, kun naisen painoindeksi on vähintään 18.5 ja alle 35.</li>
+    <li>**PVKT, TSH, T4V sekä tarvittaessa muut peruslaboratoriotutkimukset, esim. ainakin jos BMI >30 -> paastoglukoosi, HbA1c**</li>
     <li>Naiselta otetaan gynekologisen tutkimuksen yhteydessä **klamydia ja tippurinäyte (tikkunäyte ensisijaisesti tai ensivirtsanäyte).** Tarkistetaan, että HPV-seulonta on toteutunut seulontaohjelman mukaisesti</li>
   </ul>
-<li>**Epäsäännöllinen kuukautiskierto kertoo ovulaatiohäiriöstä ja edellyttää jatkotutkimuksia (esim. prolaktiini, FSH).**</li>
-<li>Miehen tutkimusten perusta on sperma-analyysi</li>
-<li>Jos sperma-analyysi on poikkeava tai miehellä on sukupuolielinten alueella oireita, on syytä tehdä miehen kliininen tutkimus</li>
+<li>**Epäsäännöllinen kuukautiskierto kertoo ovulaatiohäiriöstä ja edellyttää jatkotutkimuksia (esim. prolaktiini, FSH; otetaan PD 3-5).** Ovulaatio varmennetaan noin viikko ennen oletettuja kuukautisia tehtävällä progesteronin määrityksellä. Jos progesteronitaso on yli 10 nmol/l, sitä voidaan pitää ovulaation merkkinä. Ovulaation ajankohta voidaan tarvittaessa määrittää myös seuraamalla päivittäin LH:n erittymistä virtsaan. Kaupalliset kotona suoritettavat virtsan LH-testit ovat suhteellisen luotettavia. Näitä käytetään erityisesti hedelmöityshoidoissa (esim. inseminaatio) ovulaation ajankohdan määrittämiseksi. Virtsatestejä ei yleensä kannata käyttää yhdyntöjen ajoittamiseen normaalin kuukautiskierron aikana – hedelmällisin ajankohta voi jopa olla takana, kun LH-testi muuttuu positiiviseksi.</li>
+<li>**Miehen tutkimusten perusta on sperma-analyysi**</li>
+<li>Jos sperma-analyysi on poikkeava tai miehellä on sukupuolielinten alueella oireita, on syytä tehdä miehen kliininen tutkimus (tietysti kannattaisi ohjeistaa miestä tutkimaan itsekin kiveksiään säännöllisesti)</li>
   <ul>
     <li>Pienet ja pehmeät kivekset viittaavat korjautumattomaan kivesperäiseen häiriöön</li>
     <li>Kiveskohju on useimmiten vasemmanpuoleinen ja näkyy kiveksen yläpuolella pehmeinä sinertävinä suonien pullistumina</li>
     <li>Kivesten kaikututkimus paljastaa rakenteelliset viat ja kasvaimet</li>
   </ul>
 
+---
+
+Perustutkimusten perusteella tehdään lähete ESH, jos kriteerit täyttyvät (ikä, BMI, lapsiluku...). Tietysti jo PTH-tasolla voi alkaa hoitamaan mm. ylipainoa ja hypotyreoosia, jos sellaista todetaan. 
+
 ![](images/lapsettomuustutkiminen.png)
+![](images/lahete.png)
+![](images/kriteerit.png)
+![](images/kriteerit2.png)
+
+
 ![](images/lapsettomuusterveysportti.png)
   </div>
 </div>

@@ -1,6 +1,6 @@
 # 2021
 
-## 30-vuotias perusterve nainen on saanut raskauden riskiseulasta tuloksen Downin syndrooman riski 1/140. Mitä kerrot äidille tuloksesta ja jatkoista? {Down-riskiseulassa}
+## 30-vuotias perusterve nainen on saanut raskauden riskiseulasta tuloksen Downin syndrooman riski 1/140. Mitä kerrot äidille tuloksesta ja jatkoista? {#Down-riskiseulassa}
 
 <div class="">
   <button class="solution-button"
@@ -493,7 +493,7 @@ Täydellinen spontaani keskenmeno ei usein tarvitse hoitoa, ellei vuoto ole huol
 Ensimmäisen kolmanneksen uhkaavan keskenmenon (kohdunkaula kiinni ja niukkaa verenvuoto tulee + mahdollisesti sikiön sydämen toiminta todettavissa (vk 12 alkaen kaikututkimuksessa ja dopplerilla 2. kolmanneksella)) hoito ei yleensä ole mitään ihmeellistä, koska keskenmenoa pysäyttävää hoitoa ei ole: 
 
 <li>Tuki</li>
-<li>Jos H 8 tai yli niin RhD-suojaus tarvittaessa</li>
+<li>Jos H 10 tai yli niin RhD-suojaus tarvittaessa</li>
 <li>Sairauslomaa tavallisimmin 1-3pv</li>
 <li>Yhdyntäkielto verisen vuodon ajan</li>
 <li>Niukassa verenvuodossa lähettäminen ESH 1-7pv kiireellisyydellä; jos vuoto menee todella pahaksi niin voi hakeutua päivystykseen</li>

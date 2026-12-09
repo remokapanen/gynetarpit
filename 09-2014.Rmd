@@ -1,0 +1,546 @@
+# 2014 
+
+Näiden lopussa myös yksi tärppi "sekalaisista" tuntemattomien vuosien tärpeistä. Wikissä myös vuoden 2009 tärpit, mutta niissä ei "uusia" kysymyksiä enää. 
+
+## Kerro kahdella lauseella, miksi anovulaatio tekee menorragiaa?
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      
+Anovulaatiossa keltarauhanen ei synny, joten progesteronia ei tule, ja **endometriumiin kohdistuu pitkään pelkkä estrogeeni,** joka kasvattaa limakalvoa paksuksi ja epävakaaksi. Kun tällainen paksu, huonosti organisoitunut limakalvo lopulta irtoaa, vuoto on runsasta ja pitkittynyttä, koska progesteronin tuoma säännöllinen, synkroninen irtoaminen ja verisuonten supistuminen puuttuvat.
+  </div>
+</div>
+
+## 25-vuotias perusterve nainen. Anovulaatiosta johtuva menometrorragia, vag UÄ ok, ei infektiota. Miten hoidat? {#Anov-menorr}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      
+Progestiinikoetta voi harkita osoittamaan sen, että kohtu ja endometrium toimii ja estrogeenia tuotetaan normaalisti. Muuten diagnostiikassa on tärkeää anamneesi, raskaustesti, PVKT (anemia), TSH, PRL, klamydia+tippuri, mahdollisesti PMOS-selvitykset (testosteroni, SHBG; erotusdiagnostisesti esim. DHEAS ja deksametasonirasitus), hyytymistutkimukset ja ehkä jopa papa. Vaginaalinen ultraääni on jo ok (ei huomattavaa polyyppi-, myooma-, adenomyoosi- tai endometriumin hyperplasiaongelmaa).
+
+---
+
+Hoito: 
+
+Anemian hoito rautavalmisteella. 
+
+Itse vuodon hoitona syklinen progestiini (10-14vrk kuukaudessa), mikäli progestiinikokeella on saatu vuoto aikaiseksi. Tuottaa säännöllisen vuodon ja suojaa endometriumia. Se ei kuitenkaan riitä ehkäisyyn, joten usein jokin hormonaalinen ehkäisy on järkevämpi ja halvempi vaihtoehto. Voi suositella esim. hormonikierukkaa tai yhdistelmäehkäisyä.  
+
+Oireenmukainen voi myös olla aiheellista: traneksaamihappo ja/tai tulehduskipulääke vuodon aikana (vähentää vuotoa ja kipua).
+
+Syyhoito: painonhallinta ja liikunta (jos PMOS ja ylipaino), kilpirauhasen hoito jos poikkeava.
+  </div>
+</div>
+
+## 35-v perusterve nainen. Menorragia, vag UÄ ja muut selvittelyt ok, miten hoidat? {#Vagua-menorr-perusterve}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      
+Hoitona idiopaattisessa runsaassa vuodossa käytetään usein **yhdistelmäehkäisyvalmisteita / hormonikierukkaa (tai joskus minipillereitä).** Potilaan ikä huomioiden hormonikierukka olisi ehkä turvallisin näistä, mutta sinänsä yhdistelmäehkäisyäkin voi käyttää, ellei ole vasta-aiheita/merkittäviä riskitekijöitä. Lisäksi:
+
+<li>**Tulehduskipulääkkeet** (ei ASA) normaaliannoksella vähentävät kuukautisvuodon määrää 10–50 % ja helpottavat kuukautiskipuja. Verenvuototaipumus ei ole NSAID:n käytön ehdoton vasta-aihe, mutta on hyvä huomioida vuoto-oireilun mahdollinen lisääntyminen ja käyttää vuototaipumuspotilailla ensisijaisesti COX-2-selektiivisiä valmisteita.</li>
+<li>**Traneksaamihappo** 2–3 tbl × 3 (1–1,5 g x3) käytettynä 2–3 vrk:n ajan vuodon ollessa runsain vähentää vuotoa n. 20–60%. Epidemiologisissa väestötutkimuksissa ei ole osoitettu tromboembolisia vaikutuksia. Tukosriskiin vaikuttavat tekijät, kuten ylipaino, on kuitenkin huomioitava lääkkeen säännöllisessä käytössä.</li>
+
+  </div>
+</div>
+
+## Miksi hyperestrogenismi on haitallista?
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      
+Haitat johtuvat siitä, että estrogeeni stimuloi solujen kasvua (endometriumi, rintakudos), eikä progesteroni tasapainota sitä (anovulaatiossa tai ylipainossa, jossa rasvakudos tuottaa estrogeenia).
+
+<li>Endometriumin liikakasvu ja syöpä: estrogeeni lisää limakalvon jakautumista ilman progesteronin kypsyttävää vaikutusta, joten seurauksena ovat endometriumin hyperplasia ja alttius kohdunrungon syövälle</li>
+<li>Runsas ja epäsäännöllinen vuoto: paksu, epästabiili limakalvo irtoaa runsaana ja pitkittyneenä (menometrorragia, anemia)</li>
+<li>Kasvainten ja endometrioosin kasvu: mm. myoomat ja endometrioosi ovat estrogeeniriippuvaisia ja kasvavat tai pahenevat</li>
+<li>Rintasyöpäriski koholla: pitkäaikainen estrogeenialtistus lisää riskiä (hormonaalinen stimulaatio rintakudokselle)</li>
+
+  </div>
+</div>
+
+## Synnyttänyt 6kk sitten. PAPAssa nyt atrofinen vaginiitti, clue-soluja ja lievä SIL. Kuukautiset eivät alkaneet. {#Papassa-clue-ja-lsil}
+
+- a. PAPAn suhteen jatkotoimet 
+- b. Toimet ehkäisyn suhteen? 
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+      
+Tulkinta: imetyksen aiheuttama hypoestrogenismi tuottaa atrofiaa. Clue-solut viittaavat bakteerivaginoosiin (BV). Lievä SIL (LSIL) on todennäköisesti HPV:n aiheuttama, mutta hrHPV:tä ei ole tässä tapauksessa testattu. 
+
+---
+
+Atrofinen limakalvo voidaan hoitaa paikallisella estrogeenillä. 
+
+Papassa sattumalöydöksenä todettavat clue-solut eivät sinänsä vaadi hoitoa, mutta jos potilas on oireinen, niin BV voidaan hoitaa (metronidatsoli paikallisesti ensisijaisesti). 
+
+---
+
+LSIL vaatii yleensä lähetteen ESH, jossa kolposkopia, hrHPV, papa ja histologinen näyte 6kk päästä. 
+
+---
+
+Voi myös olla aiheellista ottaa klamydia+tippuri. 
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+      
+Selvitä ensin: raskaustesti (hCG), koska kuukautiset eivät ole alkaneet ja 6 kk on kulunut. Imetysamenorrea (LAM) on luotettava ehkäisynä vain, jos lapsi on alle 6 kk, täysimetys ja kuukautiset eivät ole alkaneet.
+
+Kysytään potilaalta tulevaisuuden raskaussuunnitelmista ja ehkäisytoiveesta. 
+
+Vaihtoehtoja ovat mm. hormonikierukka, minipillerit, ehkäisyimplantti ja yhdistelmäehkäisy. Aikaisemmin yhdistelmäehkäisyä välteltiin imetyksen aikana, mutta nykyään ajatellaan, että sillä ei ole merkittävästi vaikutusta maidontuotantoon ja YE voidaan aloittaa 3kk synnytyksen jälkeen (<3kk ei saa käyttää tukosriskin takia). 
+  </div>
+</div>
+
+## Miksi seuraavia seurataan äitiysneuvolassa {#Miksi-seurataan}
+
+- a. paino
+- b. verenpaine
+- c. virtsanäyte
+- d. SF-mitta
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+      
+Äidin painonnousun seuranta: liian vähäinen nousu voi liittyä sikiön kasvun hidastumaan ja ennenaikaisuuteen, liiallinen nousu **raskausdiabetekseen,** pre-eklampsiaan, suureen sikiöön ja synnytyskomplikaatioihin. **Äkillinen nopea painonnousu voi viitata turvotukseen (pre-eklampsia).**
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+      
+Raskaushypertension ja pre-eklampsian havaitseminen (vakavat äidin ja sikiön riskit). Seuranta tärkeää, koska varhaisvaiheessa oireet puuttuvat. 
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+      
+Proteinuria tärkein: pre-eklampsian tunnusmerkki (ja munuaissairauksien selvitys). 
+
+---
+
+Glukoosi voi viitata raskausdiabetekseen tai diabetekseen. 
+
+Bakteriuria, leukosyytit, nitriitti: oireeton bakteriuria ja virtsatieinfektio 
+
+Ketonit (oksentelu, nestehukka)
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="d"
+          data-hide-label="d - Piilota vastaus">
+    d
+  </button>
+  <div class="solution-content">
+     
+Symfyysi-fundus-mitta: sikiön kasvun arviointi kohdunpohjan korkeuden perusteella kasvukäyrällä. Seurataan kasvun hidastumaa (FGR), suuri sikiö (makrosomia), runsasvetisyys tai vähävetisyys. Poikkeava kasvu johtaa ultraääneen, Doppleriin ja jatkoseurantaan.
+  </div>
+</div>
+
+## Neuvolaan tulee rv 10 seuraavia potilaita, miten toimit?
+
+- a. hypotyreoosi ja thyroxin hoito
+- b. epilepsiapotilas
+- c. verenpainetauti ja beetasalpaaja
+- d. Rh- jolla ei ole todettu vasta-aineita
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+
+**Nosta annosta 30% heti, ota TSH ja kontrolloi TSH.**
+
+---
+
+Raskauden aikana hypotyreoosipotilaan **tyroksiinin tarve lisääntyy** yleensä 25-50 %. Pääsyy on estrogeenin aiheuttama tyroksiinia sitovan globuliinin (TBG) lisääntyminen, mutta myös lisääntynyt jodinpuhdistuma, lisääntynyt verivolyymi sekä sikiön riippuvuus äidin tyroksiinista ensimmäisellä kolmanneksella ovat osatekijöitä. 
+
+Käytännössä annosta nostetaan heti, kun raskaus on todettu (esim. 25 ug heti), TSH:ta seurataan 4 viikon välein, ja tavoitteena on TSH raskaudenaikaisten viitearvojen mukainen (alle 2,5 mU/l). Synnytyksen jälkeen kontrolloidaan TSH ja T4v ja annos voidaan yleensä palauttaa raskautta edeltävälle tasolle. 
+
+![](images/kilpirauhanenraskaus.png)
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+
+**Äitiyspolilähete, folaatti normaalia suuremmalla annoksella jo ennen raskautta**
+
+---
+
+Epilepsiapotilaan raskaus olisi hyvä suunnitella etukäteen ja valita tuolloin sopivin lääkitys raskauden ajaksi. Tärkeää kuitenkin pysyä kohtauksettomana jos mahdollista: potilaan ohjaus ja motivointi (kohtaus kuitenkin vaarallisempi kuin lääkkeet, vaikka kaikilla lääkkeillä jotain haittaa). Polyfarmasia lisää epämuodostumariskiä ja tavoitteena olisikin monoterapia pienimmällä tehokkaalla annoksella. Valproaattia ei tule käyttää hedelmällisessä iässä oleville naisille eikä etenkään raskausaikana sen kielteisten sikiövaikutusten vuoksi ilman pakottavaa syytä. 
+
+**Potilas kuuluu ESH -> tee lähete äitiyspkl:lle raskauden suunnitteluun tai jos raskaus on alkanut, heti alkuraskaudessa!** Epilepsiaan tai sen lääkitykseen liittyy hieman suurentunut epämuodostumavaara -> UÄ-tutkimuksia mahdollisten epämuodostumien toteamiseksi. 
+
+Koska epileptikoilla on sikiön neuraaliputken sulkeutumishäiriön (spina bifida) esiintyvyys suurentunut, kaikille epilepsiaa sairastaville on syytä aloittaa foolihappokorvaushoito 1 mg:n päiväannoksella mieluiten jo kaksi kuukautta ennen ehkäisyn lopettamista. Mikäli perheen aikaisemmalla lapsella on ollut neuraaliputken sulkeutumishäiriö, vuorokausiannos on 4 mg.
+
+Raskauden aikana lääkepitoisuuksien seuranta ja ne yleensä pienenevät, jos lääkeannosta ei lisätä. Yleensä lääkitystä ei tarvitse lisätä pitoisuusmittausten perusteella, elleivät kohtaukset tai oireet lisäänny. Ennen synnytystä lääkitystä voidaan kuitenkin tarvittaessa lisätä, jotta kohtausten vaara synnytyksen aikana olisi mahdollisimman pieni. Suurennetut annokset palautetaan vähitellen ennalleen 2–6 viikon kuluessa synnytyksen jälkeen. 
+
+Synnytys: obstetrisin periaattein.
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+
+Äitiyspolille (sikiön kasvunseuranta); RR-tautia sairastavat kuuluvat siis sinne seurantaan
+
+---
+
+Puhtaat beetasalpaajat eivät ole ensisijaisia verenpainelääkkeitä rakauden aikana. Verenpainelääkkeiksi suositellaan ensisijaisesti alfa-beetasalpaajaa (labetaloli) tai kalsiumkanavan salpaajaa (nifedipiini). Toissijaisesti suositellaan beetasalpaajia (metoprololi, bisoprololi) tai kalsiumkanavan salpaajista amlodipiinia. Βeetasalpaajien käyttöön on liitetty riski vastasyntyneen pieneen syntymäpainoon raskauden kestoon nähden. 
+
+Mini-ASA kuuluisi olla aloitettu verenpainetautiselle rv 12 (viimeistään rv16). 
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="d"
+          data-hide-label="d - Piilota vastaus">
+    d
+  </button>
+  <div class="solution-content">
+
+Kaikilta odottajilta tutkitaan seulotaan ABO- ja RhD-veriryhmät sekä punasoluvasta-aineet raskausviikoilla 8-12. **RhD-negatiivisilta otetaan uudet näytteet raskausviikoilla 24–26.** RhD-negatiiviset synnyttäjät suojataan neuvolassa anti-D-immunoglobuliinilla raskausviikolla 28–30 ja uudelleen synnytyksen jälkeen 72 tunnin kuluessa aina, kun sikiö tai vastasyntynyt todetaan RhD-positiiviseksi (tai jos sikiön veriryhmää ei ole tutkittu/jäänyt epäselväksi). **Sikiön RhD-veriryhmä voidaan tutkia raskaana olevan verinäytteestä raskausviikolla 24–26, samalla kun RhD-negatiivisilta synnyttäjiltä otetaan näyte veriryhmävasta-aineiden lisäseulontaa varten.** Vastasyntyneen veriryhmä tutkitaan syntymän jälkeen napanuoran verinäytteestä.
+
+---
+
+Raskaana olevaa suojataan lisäksi tilanteissa, joissa immunisaation riski on suuri (spontaani keskenmeno rv >8, runsas verenvuoto kohdusta, istukka- ja lapsivesitutkimukset, sikiön ulkokäännös, vatsaan kohdistuneet vammat), vaikka sikiön veriryhmä ei olekaan tiedossa. Anti-D-suojaus on tärkein keino ehkäistä vastasyntyneen vaikeaa hemolyyttistä tautia. Muita kuin anti-D-immunisaatiota vastaan ei ole olemassa suojausta.
+
+Jos todetaan testeissä raskauden kannalta merkityksellinen veriryhmävasta-aine, seurataan vasta-aineen pitoisuutta kuukausittain. Lieviä immunisaatioita voidaan seurata neuvolassa. Jos immunisaatio on vaikea, jatkotutkimukset (isän fenotyyppi, tarvittaessa MCA:n virtausmittaus dopplerilla, napasuonipunktio…) tehdään oman synnytyssairaalan tai yliopistosairaalan äitiyspoliklinikassa.
+
+---
+
+Raskaudenajan immunisaatio (todennäköisesti tarkoitettu veriryhmäimmunisaatiota) tarkoittaa tilannetta, jossa **raskaana olevan elimistö muodostaa vasta-aineita sikiön punasolujen veriryhmätekijöitä vastaan,** jos sikiön punasoluja pääsee äidin verenkiertoon. Tavallisin immunisaatiolle altistava tilanne on synnytys, mutta jo ennen sitä voi istukan kautta kulkeutua pieniä määriä sikiön punasoluja raskaana olevan verenkiertoon. _Varsinkin seuraavassa raskaudessa vasta-aineet voivat kulkeutua istukan läpi ja hajottaa sikiön punasoluja, mikä voi aiheuttaa sikiön ja vastasyntyneen hemolyyttisen taudin_ (anemia ja korkea bilirubiini) -- voi johtaa sikiöllä esim. sydämen vajaatoimintaan ja hydropsiin ja jopa sikiön kuolemaan. 
+
+Merkittävimmät vasta-aineet ovat Rh-järjestelmän anti-D, anti-c, anti-E sekä Kell-järjestelmän anti-K. Vaikeimman taudin riski liittyy tyypillisimmin anti-D-, anti-c- ja anti-K-vasta-aineisiin. Raskauden kannalta tärkein on Rh-veriryhmäjärjestelmän vasta-aine anti-D. Suomalaisista äideistä 13 % on RhD-negatiivisia, ja heille voi kehittyä veriryhmäimmunisaatio, mikäli sikiö perii isältään RhD-positiivisen veriryhmän. Anti-D-immunisaatio on harvinainen ensimmäisessä raskaudessa, mutta sen riski kasvaa jokaisen RhD-positiivisen lapsen jälkeen.
+
+![](images/raskausimmunisaationseulonta.png)
+![](images/raskausimmunisaatiovastaaineet.png)
+![](images/antidsuojaus.png)
+![](images/veriryhmäimmunisaatioantenataalidiagnostiikka.png)
+![](images/hdotn.png)
+![](images/hemolysisfetal.png)
+
+  </div>
+</div>
+
+## Raskausdiabetes edellisessä raskaudessa
+
+- a. milloin sokerirasitus, alussa vai keskemmällä raskautta
+- b. nyt 1h arvo 10,8, aloitetaanko metformiini, tehdäänkö äpolilähete, vai ruokavaliohoito + sokeriseuranta?
+- c. mitkä ovat 2 tärkeintä syytä / mekanismia raskausdiabetekselle?
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+      Alussa (ja tarvittaessa myös keskemmällä)
+
+Glukoosirasituskoe suositellaan tehtäväksi 24–28 raskausviikolla. **Mikäli raskausdiabeteksen riski on suuri, rasituskoe tulisi tehdä jo alkuraskaudessa raskausviikoilla 12–16.** Jos rasituskokeen tulos alkuraskaudessa on normaali, koe uusitaan 24–28 raskausviikolla insuliiniresistenssin lisääntyessä. 
+
+![](images/gdmalgo.png)
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+      Ruokavaliohoito ja sokeriseuranta 
+
+Raskausdiabetes diagnosoidaan neuvolassa 2h sokerirasituskokeella (OGTT) viikoilla 24-28. Diagnostisina löydöksinä on paastoarvo ≥ 5,3 mmol/l tai 1 tunnin arvo ≥ 10,0 mmol/l tai 2 tunnin arvo ≥ 8,6 mmol/l. Yksikin poikkeava arvo glukoosirasituskokeessa on diagnostinen. 
+
+Kun raskausdiabetesdiagnoosi on tehty, äidille opetetaan neuvolassa verenglukoosin oma- eli kotiseuranta eli mittaukset tehdään paastoarvona ennen aamiaista + ennen aterioita + 1 t aterian jälkeen ainakin 2 päivänä viikossa. 
+
+Hyperglykemian hoito (suurentuneet paasto- ja aterioiden jälkeiset verenglukoosiarvot) on tärkeää makrosomian ja perinataaliongelmien vähentämiseksi. **Hoidon kulmakivi on ravitsemushoito** (ja liikunta). Ravitsemushoito myötäilee pääasiassa yleisiä ravitsemusneuvoja; suositaan säännöllisiä, melko tiuhaan toistuvia pieniä aterioita ja vältetään nopeasti imeytyviä hiilihydraatteja Kohtuullinen liikunta on turvallista ja suositeltavaa myös raskauden aikana
+
+Ravitsemushoidettua raskausdiabetesta voidaan seurata neuvolassa, lääkehoidettu taas kuuluu ESH:n seurantaan. Mikäli sikiön kasvu vaikuttaa sf-mitan perusteella makrosomiselta, tulee kasvu tarkistaa äidin normaalista glukoositasapainosta huolimatta synnytyssairaalassa ultraäänitutkimuksella. Hyväkään glukoositasapaino ei täysin estä lihavan raskausdiabeetikon lapsen makrosomiaa, koska lihavuus ja suositukset ylittävä painonnousu lisäävät myös makrosomiavaaraa.
+
+---
+
+Lääkehoito aloitetaan ESH:ssa, jos ruokavaliohoito yksin ei riitä eli glukoosipitoisuuden paastoarvo on toistuvasti vähintään 5.5 mmol/l tai vähintään 7.8 mmol/l tunti aterian jälkeen. Jos ≥ 3 ylitystä/vk -> lähete äitipolille (ja tietysti ruokavaliohoidon toteutumisen tarkistaminen ja tarvittaessa tiukentaminen)
+
+Hoitovaihtoehtoina ovat insuliini, metformiini tai näiden yhdistelmä. Lääkehoidon ohella tarvitaan aina myös ruokavaliohoitoa. Ensisijainen lääke vaihtelee hoitavan tahon mukaan; yleensä ensisijainen on metformiini (halvempi, kontrolloi painonnousua insuliinia paremmin, oraalinen -> komplianssi parempi), mutta joskus insuliinikin voi olla ensisijainen (varsinkin loppuraskaudessa; metformiinin käyttö tulee lopettaa vuorokausi ennen suunniteltua synnytystä tai synnytyksen käynnistyessä mahdollisen synnytysverenvuodon aiheuttaman hypovolemian ja siitä aiheutuvan laktaattiasidoosivaaran vuoksi)
+
+Insuliinia voidaan käyttää pitkävaikutteisena tai pikavaikutteisena tai sekä että riippuen glukoosiprofiilista (jos paastoarvot koholla -> pitkävaikutteinen (detemir- tai glargiini-insuliini); jos aterianjälkeiset koholla -> pikavaikutteinen (lispro tai aspart))
+
+Synnytyksen aikana äidit, joilla on insuliinihoitoinen diabetes, mittaavat pääsääntöisesti itse verensokeriaan normoglykemian ylläpitämiseksi. Plasman glukoosipitoisuus pyritään pitämään synnytyksen aikana välillä 4–7 (–7,8) mmol/l.
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+      Insuliiniresistenssi ja insuliinin tuotannon lasku 
+
+Raskausdiabeteksen kehittymiseen vaikuttaa kaksi päätekijää: insuliiniresistenssi (80% raskausdiabeetikoista) ja suhteessa haiman beetasolujen puutteellinen insuliinin eritys. Insuliiniresistenssillä eli vähentyneellä insuliiniherkkyydellä tarkoitetaan insuliinin heikentynyttä vaikutusta lihaksistossa, rasvakudoksessa ja maksassa. Insuliiniresistenssiä aiheuttaa istukkahormonit ja sytokiinit erityisesti keski- ja loppuraskaudessa.
+
+  </div>
+</div>
+
+## Toinen potilas. 170/110 ja prot 6g virtsassa, rv 30. 
+
+- a. minkä sikiötä auttavan lääkkeen annat heti ja miksi? 
+- b. aloitatko ACE, ATR, labetaloli vai diureetti?
+- c. kouristelee, aloitatko diatsepam po, diatsepam per rectum, Mg iv, vai alprotsolaami? 
+- d. alat 150, tromb 80. Seuraillaanko rauhassa, sektoidaanko heti, vai rauhassa käynnistellään?
+
+<div class="">
+  <button class="solution-button"
+          data-label="a"
+          data-hide-label="a - Piilota vastaus">
+    a
+  </button>
+  <div class="solution-content">
+      Antenataalinen kortikosteroidi (betametasoni)
+
+Vastasyntyneen ennusteen parantamiseksi glukokortikoidien antamista suositellaan ennen raskausviikkoa 35+0, jos on uhka ennenaikaisesta synnytyksestä. Kypsyttää erityisesti keuhkoja ja ehkäisee vastasyntyneen hengitysvaikeusoireyhtymää (RDS).
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="b"
+          data-hide-label="b - Piilota vastaus">
+    b
+  </button>
+  <div class="solution-content">
+      Labetaloli
+
+Raskauden aikana verenpainelääkkeiksi suositellaan ensisijaisesti alfa-beetasalpaajaa (labetaloli) tai kalsiumkanavan salpaajaa (nifedipiini).
+
+---
+
+ACE:n estäjä ja ARB: vasta-aiheiset raskaudessa (sikiön munuaisvaurio, oligohydramnion, kallon ja keuhkojen kehityshäiriöt). 
+
+Diureetti: ei, koska pienentää plasmavolyymiä ja on siten suhteellisesti vasta-aiheinen rakauden aikana (pre-eklampsiassa efektiivinen plasmavolyymi on jo valmiiksi pienentynyt ja diureetti huonontaa entisestään istukan perfuusiota (myös hypovolemian ja elektrolyyttihäiriöiden riski)).
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="c"
+          data-hide-label="c - Piilota vastaus">
+    c
+  </button>
+  <div class="solution-content">
+      Magnesiumsulfaatti i.v.
+
+Eklampsian (raskauskouristus) ensisijainen hoito on magnesiumsulfaatti-infuusio. Se voidaan aloittaa jo ensihoidossa. 
+
+--- 
+
+Jos magnesiumsulfaattia ei heti ole saatavilla, ensihoidoksi voidaan antaa normaalin epileptisen kohtauksen hoidon mukaisesti intranasaalisesti tai bukkaalisesti midatsolaamia tai rektiolina diatsepaamia. 
+
+Muutenkin samat ohjeet kuin epileptisissä kohtauksissa muutenkin (eli mm. kouristuksia ei tule fyysisesti yrittää estää). 
+
+  </div>
+</div>
+
+<div class="">
+  <button class="solution-button"
+          data-label="d"
+          data-hide-label="d - Piilota vastaus">
+    d
+  </button>
+  <div class="solution-content">
+      Sektoidaan
+
+Löydökset viittaavat HELLP-oireyhtymään eli vaikeaan pre-eklampsiaan, jossa riskit ovat suuret. Ei voida seurailla rauhassa -- synnytys on ainoa parantava hoito. 
+
+Äiti stabiloidaan (labetaloli, MgSO4), annetaan betametasoni sikiön keuhkojen kypsytykseen, ja synnytys toteutetaan 24-48 h kuluessa (nopeammin, jos tilanne pahenee tai sikiön tila on huono, hallitsematon BP, DIC, maksavaurio, munuaisvaurio). rv 30:ssä kohdunkaula on usein epäedullinen, joten sektio on yleensä todennäköinen
+
+![](images/synnytysajankohta.png)
+  </div>
+</div>
+
+
+## H 15. Todettu lapsivedessä toksoplasma tai parvorokko. Vertaile sikiövaikutuksia. {#Vertaile-sikiovaikutuksia}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+
+Lyhyesti: toksoplasmoosi voi aiheuttaa pysyvän keskushermosto- ja silmävaurion, parvorokko taas aiheuttaa väliaikaisen anemian ja hydropsin, joka voi kuolettava mutta hoidettavissa verensiirrolla. 
+
+---
+
+<li>Kohde / mekanismi</li>
+  <ul>
+    <li>Toksoplasmoosi: Loinen tunkeutuu sikiön kudoksiin (aivot, silmät, maksa), ja kudosvaurio tulee suoraan tulehduksesta ja nekroosista</li>
+    <li>Parvorokko: Virus tuhoaa punasolujen esiasteet (erytroblastit): sikiön anemia, sydämen vajaatoiminta</li>
+  </ul>
+<li>Pääsyy ongelmiin</li>
+  <ul>
+    <li>Toksoplasmoosi: Keskushermoston ja silmien vaurio</li>
+    <li>Parvorokko: Anemia → hydrops fetalis (turvotus, askites, perikardiumneste)</li>
+  </ul>
+<li>Tyypilliset löydökset</li>
+  <ul>
+    <li>Toksoplasmoosi: Koroidoretiniitti, aivojen kalkkeumat, hydrokefalus/ventrikulomegalia, mikrokefalia, maksan ja pernan suureneminen, kasvun hidastuma</li>
+    <li>Parvorokko: Hydrops, sikiön anemia (dopplerissa MCA-PSV koholla), sydämen laajentuma, askites, istukan turvotus</li>
+  </ul>
+<li>Keskenmeno / sikiökuolema</li>
+  <ul>
+    <li>Toksoplasmoosi: Mahdollinen, riski suurin varhaisessa infektiossa</li>
+    <li>Parvorokko: Keskenmeno ja sikiökuolema mahdollinen (erityisesti ennen rv 20; sikiökuoleman riski alkuraskaudessa 7–15 %)</li>
+  </ul>
+<li>Epämuodostumat</li>
+  <ul>
+    <li>Toksoplasmoosi: Ei varsinaisia ulkoisia epämuodostumia, mutta aivovaurio ja silmävauriot</li>
+    <li>Parvorokko: Ei teratogeeninen</li>
+  </ul>
+<li>Pitkäaikaisvaikutukset</li>
+  <ul>
+    <li>Toksoplasmoosi: Kehitysviive, epilepsia, näön heikkeneminen tai sokeus, kuulovaurio; osa vauriosta ilmaantuu vasta myöhemmin</li>
+    <li>Parvorokko: Selvinneillä ennuste yleensä hyvä, joillakin mahdollinen neurologinen kehityshäiriö (epävarma)</li>
+  </ul>
+<li>Seuranta</li>
+  <ul>
+    <li>Toksoplasmoosi: Ultraääni (aivot, silmät, kasvu), joskus sikiön MRI tarvittaessa</li>
+    <li>Parvorokko: Doppler (MCA-PSV) 1-2 viikon välein 8-12 viikon ajan, hydropsin ultraääniseuranta</li>
+  </ul>
+<li>Hoito</li>
+  <ul>
+    <li>Toksoplasmoosi: Jos lapsiveden toksoplasma-PCR on negatiivinen, hoitona on atsitromysiini 500 mg × 1 kolmena peräkkäisenä päivänä, ja tämä toistetaan seuraavien viikkojen aikana vähintään 3 kertaa. Jos infektio on edennyt kohtuun (PCR +), aloitetaan kolmoishoito: sulfadiatsiini (3 g/päivä), pyrimetamiini (25 mg/päivä) ja foliinihappo (5 mg kahdesti viikossa) 3 viikon ajan. Sen jälkeen seuraavina 3 viikkona 3 vrk:n jakso atsitromysiiniä 500 mg × 1. Näitä jaksoja vuorotellaan synnytykseen asti.</li>
+    <li>Parvorokko: Sikiön kohdunsisäinen punasolutransfuusio (IUT), jos vaikea anemia tai hydrops. Usein tauti paranee itsestään</li>
+  </ul>
+  
+![](images/torch.png)
+
+  </div>
+</div>
+
+## Potilas tulee tk-vastaanotolle: Lähdössä 2vk:n päästä lomalle, kuukautisten siirto; vaihtoehdot? Entä jos potilaalla nyt käytössä yhdistelmä e-pillerit? Minipillerit? {#Kuukautisten-siirto}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+       
+Kuukautisia voidaan siirtää tarvittaessa (jos potilaalla ei ole entuudestaan käytössä hormonaalista ehkäisyvalmistetta) **progestiinilla,** josta yleisimmin käytetyt muodot ovat noretisteroni (voidaan aloittaa n. 3vrk ennen oletettua kuukautisten alkamisaikaa) tai lynestrenoli (aloitetaan mieluiten jo 2vk ennen odotettua alkamisajankohtaa). 
+
+<li>Noretisteroni (Primolut) annoksella 5 mg × 2-3/vrk (vähintään silloin jos tulee tiputteluvuotoa, niin × 3/vrk) tai noretisteroniasetaatti annoksella 10 mg × 1</li>
+  <ul>
+    <li>Hoito aloitetaan noin 3 vrk ennen oletettua kuukautisten alkamisaikaa -> usein aiheellisempi kuin alla mainittu lynestrenoli, koska potilas usein havahtuu kuukautisten siirtämisen tarpeellisuuteen vasta aika myöhään</li>
+    <li>Tablettihoitoa jatketaan niin kauan kuin vuodon toivotaan pysyvän poissa, kuitenkin enintään 14 vrk (ei sinänsä ole merkittävää haittaa jatkaa pidempään, mutta tärkeä ymmärtää, että ei ole ehkäisy kyseessä)</li>
+    <li>Vuoto alkaa 2–3 vrk:n kuluttua viimeisestä tabletista</li>
+  </ul>
+<li>Lynestrenoli (Orgametril) 5mg x1 (jos tiputteluvuotoa, nostetaan annos 2–3 tablettiin iltaisin)</li>
+  <ul>
+    <li>Aloitetaan mieluiten jo 2vk ennen odotettua alkamisajankohtaa. Jos kuukautisten odotettuun alkamiseen on alle viikko aikaa, hoito aloitetaan annoksella 2–3 tablettia päivässä (tässä tapauksessa kuukautisten siirtäminen yli viikolla ei ole suotavaa). Läpäisyvuodon riski kasvaa, jos hoito aloitetaan myöhemmin.</li>
+    <li>Hoitoa jatketaan, kunnes kuukautisten halutaan alkavan</li>
+  </ul>
+
+---
+
+Jos taas on jo hormonaalinen ehkäisy käytössä:
+
+<li>**Vakioannoksisen eli yksifaasisen yhdistelmäehkäisyvalmisteen (tabletti/laastari/emätinrengas) käyttäjä voi jatkaa valmisteen käyttöä seuraavasta pakkauksesta ilman taukoa tai lumepillereitä**</li>
+  <ul>
+    <li>Näin vuodon alkua voi siirtää jopa useita viikkoja tai kuukausia</li>
+    <li>Jokaista ehkäisyrengasta voi pitää korkeintaan 4 viikkoa ilman, että ehkäisyteho merkittävästi laskee, eli yhdellä renkaalla vuodon siirto onnistuu tällä tavoin korkeintaan 1 viikolla. Jos vuotoa halutaan siirtää pidempään, otetaan 3 viikon jälkeen käyttöön uusi rengas</li>
+  </ul>
+<li>**Minipillereiden käyttäjistä desogestreelitablettia käyttävä voi halutessaan varmistaa ajoitetun vuodottomuuden tuplaamalla annoksen viikkoa ennen toivottua vuodotonta aikaa ja jatkamalla tupla-annosta sen yli.** Drospirenonin kohdalla on mahdollista, että plasman kaliumpitoisuus suurenee, eikä tupla-annoksen turvallisuutta ole tutkittu.</li>
+  <ul>
+    <li>**Jos ei käytä Slindaa taukojen kanssa, niin voi kokeilla käyttää jatkuvana.** Tarvittaessa voi määrätä rinnalle esim. toisen progestiinivalmisteen</li>
+  </ul>
+
+---
+
+Jos hormonikierukan tai ehkäisykapselin käyttäjällä ilmenee vuotoja, hoitoon voi liittää progestiinin p.o. niin kauan kuin vuodon toivotaan pysyvän poissa
+
+Vaihtuva-annoksisista tableteista on tällä hetkellä Suomessa markkinoilla vain dienogestia sisältävä Qlaira®, jolla siirtoa ei suositella (5 erilaista annosyhdistelmää!)
+
+  </div>
+</div>
