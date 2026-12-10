@@ -285,7 +285,7 @@ Hoitona idiopaattisessa runsaassa vuodossa käytetään kyllä usein _yhdistelm�
   </button>
   <div class="solution-content">
 
-Tarkista käyttö: unohdukset ja ottoaika. Pitkässä syklissä käyttö on suositeltua (esim. käyttö jatkuvana tiputteluvuotoon saakka, sitten 4pv tauko), se vähentää kuukautiskipua. Tarvittaessa vaihto esim. Mirellaan, jos vaikeuksia säännöllisessä käytössä.
+Tarkista käyttö: unohdukset ja ottoaika. Pitkässä syklissä käyttö on suositeltua (esim. käyttö jatkuvana tiputteluvuotoon saakka, sitten 4pv tauko), se vähentää kuukautiskipua. Tarvittaessa vaihto esim. Mirenaan, jos vaikeuksia säännöllisessä käytössä.
 
 Lisäksi voi käyttää tulehduskipulääkkeitä. Lääkkeettömistä hoidoista esim. liikunta ja lämpö helpottaa kipuja.
 

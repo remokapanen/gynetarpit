@@ -42,7 +42,7 @@ Ennen kierukan asettamista tulisi varmistaa, että potilas ei ole raskaana eikä
       
 Perinteinen kohdunkaulan papa-koe otetaan seuraavalla tavalla:
 
-<li>0 -  lasilevy on karhennettu merkintäpää ylöspäin ja karhennetulle merkintäpuolelle kirjoitetaan lyijykynällä potilaan nimi ja henkilötunnus</li>
+<li>0 - lasilevy on karhennettu merkintäpää ylöspäin ja karhennetulle merkintäpuolelle kirjoitetaan lyijykynällä potilaan nimi ja henkilötunnus</li>
 <li>1 - spaattelilla pyöräistään kohdunkaulan ympäriltä fornikseista ja sivellään lasin distaalisimpaan osaan</li>
 <li>2 - spaattelilla pyöräistään portion pinnalta (spaattelin pidempi uloke voi olla kohdunkaulan kanavassa tukena ja siitä pyöritetään), minkä jälkeen se sivellään lasin keskiosaan</li>
 <li>3 - pienellä pehmeällä harjalla otetaan näyte kohdunkaulakanavan sisältä harjaa kevyesti pyöräyttäen ja rullataan lasin proksimaalisimpaan osaan</li>
@@ -462,7 +462,7 @@ Tutkimukset
 <li>Äiti: paino, verenpaine, virtsan valkuainen (stiksi), turvotus, Hb (rautavaje).</li>
 <li>Vatsan tutkimus: kohdunpohjan korkeus, symfyysi-fundus-mitta (kasvukäyrä), sikiön tarjonta (pää alhaalla?) ja kohdun supistelu.</li>
 <li>Sikiö: sydämen syke ja liikkeet. Tarvittaessa ultraääni tarjonnan varmistamiseksi, jos epäily perätilasta tai poikkeavasta kasvusta.</li>
-<li>Tarvittaessa ESH:ssa synnytystapa-arvio: esim. perätila (ulkokäännös rv 36-37 jälkeen tai suunniteltu sektio), 2 nnytyksessä hartidystokia, poikkeava sikiön koko ja sairaudet... Arvio synnytystavasta, johon liitetään keskustelu tilanteesta.</li>
+<li>Tarvittaessa ESH:ssa synnytystapa-arvio: esim. perätila (ulkokäännös rv 36-37 jälkeen tai suunniteltu sektio), aiemmassa synnytyksessä hartidystokia, poikkeava sikiön koko ja sairaudet... Arvio synnytystavasta, johon liitetään keskustelu tilanteesta.</li>
 <li>Lantion tutkiminen voi olla aiheellista, ainakin jos potilas haluaa</li>
 
 ---
@@ -637,7 +637,7 @@ Sektiotoive
 Käytännössä
 
 <li>Kirjaa äidin toiveet ja tehdyt sopimukset.</li>
-<li>Sovi seuraava tapaaminen ja yhteystieto.</li>
+<li>Sovi seuraava tapaaminen</li>
 <li>Tee lähete äitiyspoliklinikalle, jos ESH-seurantaa vaativa riskiraskaus</li>
 
   </div>
@@ -679,17 +679,17 @@ Todennäköisin syy: kohdun kannatinsiteiden kipu. Tyypillistä on vihlova, pist
 <li>Kipu: alkamisaika, sijainti (toispuolinen, nivus, symfyysi, ristiselkä), kesto, luonne (vihlova, aaltoileva, jatkuva), säteily ja lievittävät tekijät (lepo, lämpö).</li>
 <li>Supistukset: kohdun kovettuminen, säännöllisyys, ajoittuvuus (esim. >4/h), paineen tunne alapäässä, selkäkipu.</li>
 <li>Ennenaikaisen synnytyksen merkit: vuoto, lapsivesi, verinen vuoto, sikiön liikkeet (muuttuneet?).</li>
-<li>Pre-eklampsia ja HELLP: päänsärky, näköhäiriöt, yläpäänsärky, pahoinvointi, turvotus.</li>
+<li>Pre-eklampsia ja HELLP: päänsärky, näköhäiriöt, ylävatsakipu, pahoinvointi, turvotus.</li>
 <li>Infektiot: virtsatieoireet (kirvely, tiheä virtsaamistarve), kuume, vuoto (hajuton ja normaali tässä, mutta kysy kutina).</li>
 <li>Ruoansulatus: ummetus, ripuli, ruokahalu, appendisiitin oireet.</li>
-<li>Muuta: trauma, väkivalta, fyysinen kuormitus, symfyysi- ja lantiovyöhykekipu, aiemmat sairaudet ja raskauden kulku. Tromboosin merkit (pohjekipu)</li>
+<li>Muuta: trauma, väkivalta, fyysinen kuormitus, symfyysi- ja lantiovyöhykekipu, aiemmat sairaudet ja raskauden kulku.</li>
 
 ---
 
 **Tutkimukset:**
 
 <li>Yleistila: verenpaine, pulssi, lämpö, paino.</li>
-<li>Vatsa: palpaatio (kipupiste, puolierot), kohdun jännittyneisyys, kohdun aristus, SF-mitta, sikiön tarjonta, mahdolliset suojaukset (appendisiitti, sappikivet) ja munuaisalueen koputusarkuus.</li>
+<li>Vatsa: palpaatio (kipupiste, puolierot), kohdun jännittyneisyys, kohdun aristus, SF-mitta, sikiön tarjonta, defanttisuus (esim. appendisiitti) ja munuaisalueen koputusarkuus.</li>
 <li>Sikiö: sydänäänet ja liikkeet. Tarvittaessa ultraääni (kasvu, lapsivesi, istukka, sikiön vointi) ja CTG (supistukset, sikiön vointi).</li>
 <li>Virtsa: stiksi</li>
 <li>Sisätutkimus vain, jos supistelua tai muuta epäilyä: kohdunkaulan pituus (TVUÄ) ja avautuminen.</li>
