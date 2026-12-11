@@ -375,6 +375,7 @@ Beeta-3-agonisti mirabegronilla (Betmiga) voidaan aloittaa esim. 50mg x1 2kk aja
 <li>Jos auttaa hyvin, niin voi jatkaa</li>
 <li>Jos auttaa vähän, mutta ei tarpeeksi -> voi kokeilla jotain antikolinergia rinnalla; esim. Spasmo-Lyt</li>
 <li>Jos ei apua ollenkaan, niin voi kokeilla pelkästään jollain antikolinergilla 2kk ajan; esim. Spasmo-Lyt</li>
+<li>Nykyään monet suosivat mirabegronin sijaan Vibegronia (Obgemsa), koska se saattaa olla hieman tehokkaampi, sillä on vähemmän lääkeinteraktioita (mirabegroni on CYP2D6-inhibiittori) ja vibegroni aiheuttaa vähemmän verenpaineen nousua.</li>
 
 ---
 

@@ -287,11 +287,10 @@ Vasta-aiheet ovat molemmilla kyllä samat (mm. aiempi laskimotukos, auralliset m
 Suuri osa yhdistelmäehkäisyvalmistepaketeista sisältävät levyissään 4–7 päivän hormonitauon vuodon mahdollistamiseksi (osassa lumetabletit)
 
 <li>Ohjeen mukainen 7 päivän hormonitauko kannattaa yleisesti ottaen lyhentää 3-4 päivän mittaiseksi - tämä parantaa ehkäisytehoa (ja usein vähentää vuotoja ja usein myös kipuja, sillä kohdun limakalvo ehtii kasvaa vähemmän, kun tauko on lyhyempi). Taukoa ei saa pidentää yli 7 päivän pituiseksi, sillä silloin valmisteen ehkäisyteho huononee.</li>
-<li>Pitkän syklin</li>
 
 ---
 
-_Ei kuitenkaan ole sinänsä mitään syytä pitää taukoa vain pelkän vuodon mahdollistamiseksi!_ Tuotteita voi useimmiten käyttää ns. pitkässä syklissä eli käytännössä valmistetta voi käyttää niin pitkään putkeen päivittäin, kunnes tulee tiputteluvuotoa, jolloin voi pitää tauon. Tauon voi myös pitää oman toiveensa mukaan mihin kohtaan vain, kun on vähintään yhden laatan syönyt jo (monilla on siis käytössä esim. 2-3kk sykli, mutta kokemuksen mukaan pidemmällekään käytölle ilman ylärajaa ei ole estettä). Myös muitakin valmisteita kuin pillereitä voidaan käyttää pitkässä syklissä (laastarit, rengas).
+_Ei kuitenkaan ole sinänsä mitään syytä pitää taukoa vain pelkän vuodon mahdollistamiseksi!_ **Tuotteita voi useimmiten käyttää ns. pitkässä syklissä eli käytännössä valmistetta voi käyttää niin pitkään putkeen päivittäin, kunnes tulee tiputteluvuotoa, jolloin voi pitää tauon. Tauon voi myös pitää oman toiveensa mukaan mihin kohtaan vain, kun on vähintään yhden laatan syönyt jo (monilla on siis käytössä esim. 2-3kk sykli, mutta kokemuksen mukaan pidemmällekään käytölle ilman ylärajaa ei ole estettä).** Myös muitakin valmisteita kuin pillereitä voidaan käyttää pitkässä syklissä (laastarit, rengas).
 
 <li>Vuoto ei sinänsä ole mikään "puhdistava" tapahtuma eikä pitkän syklin käyttö vaikuta ehkäisytehoon negatiivisesti, eikä siihen liity enempää haittavaikutuksia</li>
 <li>**Pitkän syklin mahdollisuudesta tulisi kertoa kaikille yhdistelmäehkäisyn käyttäjille ja aloittajille, sillä se lisää käyttäjämukavuutta ja vähentää kuukautisiin liittyviä vaivoja.** Pitkää sykliä ei siis tarvitse pakottaa kaikille, mutta se on hyvä vaihtoehto, josta kannattaa kertoa. Valinta tehdään potilaan toiveiden ja oireiden mukaan, ja siitä keskustellaan yhdessä.</li>
@@ -429,7 +428,6 @@ Estemenetelmät (kondomi, pessaari, spermisidit) ja sterilisaatio eivät myösk�
 
 <li>Yleisstatus (ml. pituus, paino)</li>
 <li>Gynekologinen status (yskäisytesti, sormitesti lantionpohjan lihasten kunnon arvioimiseksi, limakalvojen kunto, mahdolliset laskeumat, palpointi kasvainten poissulkemiseksi)</li>
-<li>Äkillinen vti, joka voi olla uutena alkaneen inkontinenssin taustalla</li>
 <li>Virtsan stix (kemseul), muita labroja (glukoosi, HbA1c, krea, Na, K, tarpeen mukaan)</li>
 <li>Jäännösvirtsan mittaus (UÄ tai kertakatetrointi), jos potilaalla on rakon tyhjenemisvaikeuksia (normaaliarvoille ei ole tarkkoja kriteereitä, mutta alle 150 ml on normaali ja iäkkäillä hyväksyttävä määrää on alle 300 ml)</li>
 <li>Virtsaamispäiväkirja</li>
@@ -479,6 +477,7 @@ Beeta-3-agonisti mirabegronilla (Betmiga) voidaan aloittaa esim. 50mg x1 2kk aja
 <li>Jos auttaa hyvin, niin voi jatkaa</li>
 <li>Jos auttaa vähän, mutta ei tarpeeksi -> voi kokeilla jotain antikolinergia rinnalla; esim. Spasmo-Lyt</li>
 <li>Jos ei apua ollenkaan, niin voi kokeilla pelkästään jollain antikolinergilla 2kk ajan; esim. Spasmo-Lyt</li>
+<li>Nykyään monet suosivat mirabegronin sijaan Vibegronia (Obgemsa), koska se saattaa olla hieman tehokkaampi, sillä on vähemmän lääkeinteraktioita (mirabegroni on CYP2D6-inhibiittori) ja vibegroni aiheuttaa vähemmän verenpaineen nousua.</li>
 
 ---
 
@@ -680,7 +679,7 @@ Raskautta suunniteltaessa tehdään yksilöllinen, moniammatillinen suunnitelma 
 <li>Lääkitystä sopeutetaan raskauteen sopivaksi: ACE-estäjät, ARB-lääkkeet, statiinit, GLP1-agonistit, SGLT2-estäjät, DPP4-estäjät tauotetaan</li>
 <li>Raskauden aikana insuliiniannosta voidaan joutua muokkaamaan: insuliinin tarve vähenee alussa ja kasvaa loppuraskaudessa</li>
 <li>Kasvuseuranta tiheämpään ESH:ssa</li>
-<li>ASA 100-150 mg aloitetaan rv 12 (ennen viikkoa 16); pre-eklampsian ehkäisyyn</li>
+<li>ASA 100 mg aloitetaan rv 12 (ennen viikkoa 16); pre-eklampsian ehkäisyyn</li>
 
   </div>
 </div>
@@ -802,7 +801,7 @@ _Nivelreumaa voidaan seurata neuvolassa, jos sairaus on tasapainossa._ Seuranta 
   </button>
   <div class="solution-content">
 
-Unettomuusoireita tutkittaessa huolellinen anamneesi sekä kyselylomakkeiden (myös mm. masennuksen seulonta) ja unipäiväkirjojen käyttö ovat olennaisia sekä diagnostiikassa että hoitoa valittaessa. Tarvittaessa käytetään apuna esimerkiksi verikokeita (esim. PVKT, TSH) ja aktigrafiaa, yö- tai unipolygrafiaa (hyvä muistaa, että uniapnea voi naisilla ilmentyä vain osittaisina hengitysobstruktioina).
+Unettomuusoireita tutkittaessa huolellinen anamneesi sekä kyselylomakkeiden (myös mm. masennuksen seulonta) ja unipäiväkirjojen käyttö ovat olennaisia sekä diagnostiikassa että hoitoa valittaessa. Tarvittaessa käytetään apuna esimerkiksi verikokeita (esim. PVKT, TSH) ja aktigrafiaa, yö- tai unipolygrafiaa (hyvä muistaa, että uniapnea voi naisilla ilmentyä vain osittaisina hengitystieobstruktioina).
 
 Potilaalla kyllä on kuitenkin selkeitä kuumia aaltoja, jotka ovat todennäköisesti myös selittävä tekijä huonolle unelle (potilas ei edes aina tunnista, että herää kuumaan aaltoon). 
 
