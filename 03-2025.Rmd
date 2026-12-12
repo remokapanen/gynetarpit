@@ -856,7 +856,7 @@ Luettele endometrioosityypit, kipuanamneesi, status, hoito ja hoidon tavoitteet 
 
 **Status**
 
-<li>Vatsan palpaatio, spekulatutkimus (varsnikin emättimen takaforniksin sinertävät kyhmyt)</li>
+<li>Vatsan palpaatio, spekulatutkimus (varsinkin emättimen takaforniksin sinertävät kyhmyt)</li>
 <li>Bimanuaalinen tutkimus: kohdun liikkuvuus (kiinnikkeet) ja aristaminen, uterosakraaliligamenttien ja takaholvin arkuus ja kyhmyt sekä adnexa-alueen resistenssit. Gynekologinen status voi olla normaali.</li>
 <li>Lantionpohjan lihasten arkuus</li>
 <li>Diagnosoimisessa anamneesi on tärkeintä. Usein diagnoosiin voidaan päästä jo systemaattisen oirekyselyn ja kliinisen tutkimuksen perusteella. TVUÄ kyllä usein otetaan, mutta jos kliininen tutkimus on normaali ja hoito voidaan aloittaa endometrioosiepäilynä, ei kuvantamistutkimuksia tarvita diagnostiikan alkuvaiheessa </li>
@@ -1381,9 +1381,9 @@ Positiivinen IgG-tulos yhdessä negatiivisen IgM-tuloksen viittaa aiemmin sairas
   </button>
   <div class="solution-content">
 
-Virus tartuttaa sikiön noin 30 %:ssa. 
+Virus tartuttaa sikiön noin 30 %:ssa tapauksista. 
 
-Se tuhoaa punasolujen esiasteita ja aiheuttaa **sikiön anemian ja mahdollisesti hydropsin** (turvotus, askites, sydämen laajentuminen), keskenmenon tai kohtukuoleman (riski noin 5-10 %, suurin viikoilla 9-20, kun maksassa on punasolutuotantoa).
+Se tuhoaa punasolujen esiasteita ja aiheuttaa **sikiön anemian ja mahdollisesti hydropsin** (turvotus, askites, sydämen laajentuminen), ja jopa keskenmenon tai kohtukuoleman (riski noin 5-10 %, suurin viikoilla 9-20, kun maksassa on punasolutuotantoa).
 
   </div>
 </div>

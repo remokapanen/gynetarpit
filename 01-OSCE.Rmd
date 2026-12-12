@@ -223,7 +223,7 @@ Muuten hoito perustuu taustasyyhyn:
 
 <li>Polyypit: poisto hysteroskooppisesti</li>
 <li>Myoomat: Submukoottisten (limakalvonalaiset, pullistuvat kohtuonteloon) tapauksessa ensisijaisesti höyläys tai morsellointi hysteroskooppisesti. Hormonikierukkaa voi myös kokeilla, varsinkin hoitotulosta ylläpitämään. Intramuraaliset harvemmin aiheuttavat vuotoja, mutta jos aiheuttavat, niin poisto laparoskooppisesti tai laparotomiassa (harvemmin). Korkeataajuuksisella fokusoidulla ultraäänellä (HIFU) on mahdollista hoitaa oireisista myoomista tai adenomyoosista kärsiviä naisia erikoissairaanhoidossa (kaikki eivät sovellu; kriteerit: premenopausaalinen potilas, subkutaaninen rasvakerros alavatsalla < 5 cm, alavatsan iholla ei ole runsaasti arpisuutta, hoidettavat myoomat kooltaan 2–10 cm ja myoomia enintään 2–3 kpl). Suurten oireellisten myoomien aiheuttamien vuotohäiriöiden hoidossa kohtuvaltimoiden embolisaatio on joskus harkittava hoitovaihtoehto. Embolisaatiohoito voi vähentää vuoto- ja paineoireita 60–90 %:lla. Kohdunpoisto tarvittaessa. </li>
-<li>Adenomyoosi: lääkehoito (kts. alla essentiaalisen menorragian hoito), endometriumin tuhoaminen (harvemmin; pinnaliseen adenomyoosiin), kohdunpoisto, HIFU</li>
+<li>Adenomyoosi: lääkehoito (kts. alla essentiaalisen menorragian hoito), endometriumin tuhoaminen (harvemmin; pinnalliseen adenomyoosiin), kohdunpoisto, HIFU</li>
 <li>Kuparikierukka (usein pahentaa vuotoja): sen poisto; jos potilas haluaa pitää kierukan, niin kts. alla essentiaalisen menorragian hoito</li>
 <li>Vuotohäiriössä perussairauden hoito ja tarvittaessa alla olevat avut</li>
 
@@ -582,7 +582,7 @@ Niukan vuodon pitkittyessä yli viikon mittaiseksi potilas ohjataan arvioon gyne
 
 ---
 
-**Rh-negatiivinen niukastikin vuotava potilas tarvitsee Rh-profylaksin 3 vrk:n sisällä vuodon alusta raskauden keston ollessa 8+0 viikkoa tai enemmän** (terveysportin mukaan 10+0 viikkoa). Järjestetään joko neuvolassa tai ohjaamalla potilas erikoissairaanhoitoon
+**Rh-negatiivinen niukastikin vuotava potilas tarvitsee Rh-profylaksin 3 vrk:n sisällä vuodon alusta raskauden keston ollessa 10+0 viikkoa tai enemmän** (vanhat ohjeet H > 8). Järjestetään joko neuvolassa tai ohjaamalla potilas erikoissairaanhoitoon
 
 ---
 

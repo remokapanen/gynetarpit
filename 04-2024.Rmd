@@ -1,6 +1,6 @@
 # 2024 
 
-## Selitä lyhyesti (ranskalaisin viitoin) {#Selita-lyhyesti-nipt-iugr}
+## Selitä lyhyesti (ranskalaisin viivoin) {#Selita-lyhyesti-nipt-iugr}
 
 - a. NIPT
 - b. Sikiön kasvunhidastuman tyypilliset syyt
@@ -694,7 +694,7 @@ Pelkkää progestiinia sisältävät ehkäisypillerit (desogestreeli, drospireno
   </div>
 </div>
 
-### Actinomyes
+### Actinomyces
 
 <div class="">
   <button class="solution-button"
@@ -734,7 +734,7 @@ Hsc = **Kohdun ontelon tähystys,** jolla tutkitaan ja hoidetaan esimerkiksi pol
   </button>
   <div class="solution-content">
 
-Luteaalivaihe (noin pv 15–28; yleensä kesto n. 12-16vrk, useimmiten 14vrk, pituus on aika vakio yksilöllä, kun taas follikulaarivaihe vaihtelee): follikkelin jäännöksestä muodostuu keltarauhanen, joka erittää progesteronia ja estradiolia. Vaiheen pituus on melko vakio, noin 14 vuorokautta. Jos raskautta ei synny, keltarauhanen surkastuu
+Luteaalivaihe (noin pv 15–28; yleensä kesto n. 12-16vrk, useimmiten 14vrk, pituus on aika vakio, kun taas follikulaarivaihe vaihtelee enemmän): follikkelin jäännöksestä muodostuu keltarauhanen, joka erittää progesteronia ja estradiolia. Jos raskautta ei synny, keltarauhanen surkastuu
 
 ---
 
@@ -819,7 +819,9 @@ _Tässä tapauksessa hCG normalisoitui 2 kuukaudessa, joten seuranta päättykin
 
 ---
 
-Rypäleraskaus (mola hydatidosa) on yleisin trofoblastisairaus. Munasolun hedelmöittää kaksi siittiötä ja maternaalinen DNA puuttuu. Istukkavillukset (istukan suonikalvon nukkalisäkkeitä) ovat turvonneet rypälemäisesti rakkuloiksi. Rypäleraskautta epäillään tavallisesti oireiden perusteella. Tavallisin oire on verinen emätinvuoto ja poikkeava kohdun kasvu. Vatsakipua voi esiintyä ja raskausoireet, kuten pahoinvointi, ovat voimakkaampia kuin normaalissa raskaudessa.
+Rypäleraskaus (mola hydatidosa) on yleisin trofoblastisairaus. Munasolun maternaalinen DNA puuttuu ja perimä on täysin isältä peräisin (voi hedelmöittää yksi (duplikoituu) tai kaksi siittiötä -> 46 kromosomia; alkiokudosta ei muodostu; partiellissa rypäleraskaudessa kyllä on äidin kromosomit mukana, jolloin on 69 kromosomia ja alkiokudosta muodostuu). Istukkavillukset (istukan suonikalvon nukkalisäkkeitä) ovat turvonneet rypälemäisesti rakkuloiksi.
+
+Rypäleraskautta epäillään tavallisesti oireiden perusteella. Tavallisin oire on verinen emätinvuoto ja poikkeava kohdun kasvu. Vatsakipua voi esiintyä ja raskausoireet, kuten pahoinvointi, ovat voimakkaampia kuin normaalissa raskaudessa.
 
 Rypäleraskaus diagnosoidaan tavallisesti kohdun poikkeavan nopean kasvun, suuren istukkagonadotropiini (hCG) -pitoisuuden sekä tyypillisen ultraäänilöydöksen perusteella. Tavallisesti se päättyy keskenmenoon.
 

@@ -867,7 +867,9 @@ Seurannan aikana ehkäisy jatkuu (mieluiten hormonaalinen, ja kierukka vasta hCG
 
 ---
 
-Rypäleraskaus (mola hydatidosa) on yleisin trofoblastisairaus. Munasolun hedelmöittää kaksi siittiötä ja maternaalinen DNA puuttuu. Istukkavillukset (istukan suonikalvon nukkalisäkkeitä) ovat turvonneet rypälemäisesti rakkuloiksi. Rypäleraskautta epäillään tavallisesti oireiden perusteella. Tavallisin oire on verinen emätinvuoto ja poikkeava kohdun kasvu. Vatsakipua voi esiintyä ja raskausoireet, kuten pahoinvointi, ovat voimakkaampia kuin normaalissa raskaudessa.
+Rypäleraskaus (mola hydatidosa) on yleisin trofoblastisairaus. Munasolun maternaalinen DNA puuttuu ja perimä on täysin isältä peräisin (voi hedelmöittää yksi (duplikoituu) tai kaksi siittiötä -> 46 kromosomia; alkiokudosta ei muodostu; partiellissa rypäleraskaudessa kyllä on äidin kromosomit mukana, jolloin on 69 kromosomia ja alkiokudosta muodostuu). Istukkavillukset (istukan suonikalvon nukkalisäkkeitä) ovat turvonneet rypälemäisesti rakkuloiksi.
+
+Rypäleraskautta epäillään tavallisesti oireiden perusteella. Tavallisin oire on verinen emätinvuoto ja poikkeava kohdun kasvu. Vatsakipua voi esiintyä ja raskausoireet, kuten pahoinvointi, ovat voimakkaampia kuin normaalissa raskaudessa.
 
 Rypäleraskaus diagnosoidaan tavallisesti kohdun poikkeavan nopean kasvun, suuren istukkagonadotropiini (hCG) -pitoisuuden sekä tyypillisen ultraäänilöydöksen perusteella. Tavallisesti se päättyy keskenmenoon.
 
