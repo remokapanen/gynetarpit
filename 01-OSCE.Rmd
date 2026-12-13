@@ -66,7 +66,7 @@ Seulontanäytteet otetaan nykyään rutiinisti ns. nestepapana yhdellä näyttee
   </button>
   <div class="solution-content">
       
-Ehkäisykapseli on pieni progestiinia vapauttava muovisauva, joka asetetaan paikallispuudutuksessa olkavarteen ihon alle (yleensä nondominanttiin raajaan 8-10cm mediaalisesta epikondyylistä proksimaalisesta sulcuksen alapuolelle tricepsin päälle subkutaanisti). Poistetaan myös paikallispuudutuksessa pienestä viillosta; ei tarvitse yleensä tikkiä laittaa poiston jälkeen. Käytännössä käytetään Nexplanonia (etonogestreeli), jota tarvitaan vain yksi implantti -- käyttöaika 5v. 
+Ehkäisykapseli on pieni progestiinia vapauttava muovisauva, joka asetetaan paikallispuudutuksessa olkavarteen ihon alle (yleensä nondominanttiin raajaan 8-10cm mediaalisesta epikondyylistä proksimaalisesti sulcuksen alapuolelle tricepsin päälle subkutaanisti). Poistetaan myös paikallispuudutuksessa pienestä viillosta; ei tarvitse yleensä tikkiä laittaa poiston jälkeen. Käytännössä käytetään Nexplanonia (etonogestreeli), jota tarvitaan vain yksi implantti -- käyttöaika 5v. 
 
 [Esim. täältä osiosta "Ohjeet terveydenhuollon ammattilaiselle"](https://laakeinfo.fi/documents/86496) löytyy ohjeet asettamiseen ja poistoon. 
 
@@ -695,9 +695,10 @@ Todennäköisin syy: kohdun kannatinsiteiden kipu. Tyypillistä on vihlova, pist
 
 <li>Yleistila: verenpaine, pulssi, lämpö, paino.</li>
 <li>Vatsa: palpaatio (kipupiste, puolierot), kohdun jännittyneisyys, kohdun aristus, SF-mitta, sikiön tarjonta, defanttisuus (esim. appendisiitti) ja munuaisalueen koputusarkuus.</li>
+<li>Gyn status aiheellinen</li>
 <li>Sikiö: sydänäänet ja liikkeet. Tarvittaessa ultraääni (kasvu, lapsivesi, istukka, sikiön vointi) ja CTG (supistukset, sikiön vointi).</li>
 <li>Virtsa: stiksi</li>
-<li>Sisätutkimus vain, jos supistelua tai muuta epäilyä: kohdunkaulan pituus (TVUÄ) ja avautuminen.</li>
+<li>Klamydia+gonorrea</li>
 <li>Verikokeet: PVKT, CRP, tarvittaessa maksa-arvot, kreatiniini</li>
 
 ---
