@@ -445,6 +445,10 @@ Kotiutumisen jälkeen tukea vauvan hoitoon saa neuvolasta. Jos vauvan voinnista 
   </button>
   <div class="solution-content">
 
+Simppelisti käynnillä toteutetaan haastattelu voinnista, kysytään supistuksista, vuodosta (onko neste-/verivuotoa ollut), painontunne, vauvan liikkeet jne. sekä tehdään vauvan tarjonnan tarkistus (Leopoldin otteet) ja lantion tarkastus. 
+
+---
+
 Haastattelu
 
 <li>Vointi ja sikiö: yleisvointi, sikiön liikkeet (muutokset?), supistukset, kivut, vuoto, lapsivesi, verenvuoto.</li>
@@ -1487,5 +1491,308 @@ Kohdunkaulan konisaatio tehdään nykyään pääasiassa sähkösilmukalla (loop
 
 ![](images/leep.gif)
 ![](images/afterleep.png)
+  </div>
+</div>
+
+### 2014 ja 2015 OSCE-kapulatentti
+
+#### Kuvassa ktg- sekä stan-käyrää avautumisvaiheessa, mitä teet? {#KTG-STAN}
+
+Ei esimerkkikuvaa wikissä, mutta ilmeisesti ktg reaktiivinen ja kolme lyhyttä STAN-tapahtumaa. 
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      Normaali ktg, joten seuranta
+
+Reaktiivinen KTG tarkoittaa, että sikiön sydämen sykekäyrässä näkyy normaaleja sykkeen nopeutumisia eli akseleraatioita, mikä on tavallisesti merkki hyvin toimivasta keskushermostosta ja riittävästä hapensaannista. Normaali perustaso on yleensä noin 110–160 lyöntiä minuutissa, ja sykkeessä näkyy luonnollista vaihtelua ilman huolestuttavia sykkeen hidastumia.
+
+Stan-tapahtuma tarkoittaa sikiön sydänkäyrän (EKG) ST-analyysin havaitsemaa muutosta, joka voi viitata sikiön alkavaan hapenpuutteeseen synnytyksen aikana. Yksittäiset STAN-tapahtumat ei automaattisesti tarkoita hätätilannetta, vaan se arvioidaan aina yhdessä KTG-käyrän ja synnytyksen vaiheen kanssa. ST-tapahtumia tulkitaan pääasiassa vain, kun KTG on poikkeava. Lyhyet, ohimenevät tapahtumat ovat usein vaarattomia (fysiologinen stressi supistuksissa) tai tekniikkaperäisiä (häiriö, huono signaali).
+
+  </div>
+</div>
+
+#### Mp rouva 60v, HRT, nyt tiputtelua, ohessa uä-kuva (endometrium >2cm), mitä teet? {#Ohessa-ua}
+
+Ei esimerkkikuvaa, mutta mitä pääasiassa tulee tehdä postmenopausaalisessa vuodossa?
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      Pipelle (ja papa)
+
+Postmenopausaaliset vuodot tulee aina tutkia ja tärkein tk-tasolla otettava testi on pipelle eli endometriumbiopsia. Lisäksi voidaan usein ottaa papa ja gynekologinen ultraäänikin.  
+
+![](images/postmenvuoto.png)
+
+  </div>
+</div>
+
+#### Uä raskaana olevan kohdusta: mikä rakenne? {#Mika-rakenne}
+
+Ei esimerkkikuvaa wikissä, mutta tässä vastauksen perusteella haettu kuva: 
+
+![](images/paa.png)
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      Pää
+    
+Pää on hyvä oppia tunnistamaan, koska sitä kautta ultraääntä voi käyttää sikiön tarjonnan varmistamiseen.
+      
+![](images/paa2.png)
+
+  </div>
+</div>
+
+#### Kuva raskaana olevan ihottumasta (yhtenäistä makulopapulaarista ihottumaa painottuen vatsalle ja jatkuen aina nivustaipeiden yli proksimaalisiin reisiin), mikä kyseessä? {#Raskausihottuma}
+
+Ei esimerkkikuvaa wikissä, tässä dioista kaivettu esimerkki
+
+![](images/puppp2.png)
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      Monimuotoinen raskausihottuma (PUPPP, PEP) tai raskauspemfigoidi
+    
+    
+Raskauspemfigoidi voi muistuttaa alkuvaiheessa monimuotoista raskausihottumaa
+
+![](images/puppp.png)
+  </div>
+</div>
+
+#### Mikä obstetrinen väite oikein {#Mika-oikein}
+
+- a. raskausDM:ssä ruokavaliohoidolla omaseurannassa tavoitteena aamun paastosokeri ja ennen ateriaa sokeri <5,5mM ja tunti ruokailusta <7,8mM
+- b. raskausDM lisää epämuodostumia
+- c. ei muistettu
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      a
+    
+Kun raskausdiabetesdiagnoosi on tehty (2h glukoosirasituskoe; yleensä viikoilla 24-28 tai jo viikoilla 12-16 korkean riskin tapauksissa), äidille opetetaan neuvolassa verenglukoosin oma- eli kotiseuranta. Veren glukoosipitoisuuden mittaukset tehdään paastoarvona ennen aamiaista ja ennen aterioita ja 1 t aterian jälkeen ainakin 2 päivänä viikossa. 
+
+Hoidon kulmakivi on ravitsemushoito ja liikunta. Ravitsemushoidettua raskausdiabetesta voidaan seurata neuvolassa, lääkehoidettu taas kuuluu ESH:n seurantaan.
+
+Lääkehoito aloitetaan ESH:ssa, jos ruokavaliohoito yksin ei riitä eli glukoosipitoisuuden paastoarvo on toistuvasti vähintään 5.5 mmol/l tai vähintään 7.8 mmol/l tunti aterian jälkeen. Jos ≥ 3 ylitystä/vk -> lähete äitipolille (ja tietysti ruokavaliohoidon toteutumisen tarkistaminen ja tarvittaessa tiukentaminen)
+
+---
+
+b: Raskausdiabetes ei merkittävästi lisää epämuodostumien riskiä. Epämuodostumien sijaan hoitamaton raskausdiabetes vaikuttaa ennen kaikkea sikiön kasvuun ja sopeutumiseen syntymän jälkeen: makrosomian ja vastasyntyneen matalan verensokerin riski on merkittävästi koholla. 
+  </div>
+</div>
+
+#### Papalausunto, jossa ASC-H, mitä teet? {#ASCH-mita-teet}
+
+Ei vaihtoehtoja, koita vastata ilman apuja.
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      Lähete kolposkopiaan
+    
+ASC-H = atypical squamous cells, cannot exclude HSIL
+
+Toimenpide: Kolposkopia, papa ja histologinen näyte 1–2 kk:n kuluessa sekä hrHPV jos ei tiedossa; CIN 2:n tai 3:n löytyessä hoito, muussa tapauksessa seuranta 6 kk:n välein, kunnes näyte normaali (CIN = cervical intraepithelial neoplasia; CIN 1 = vähäinen dysplasia, CIN 2 = kohtalainen dysplasia, CIN 3 = vahva dysplasia tai pintasyöpä l. ca in situ). Toimitaan siis käytännössä samalla tavalla kuin HSIL-löydöksessä.
+
+![](images/asch.png)
+
+  </div>
+</div>
+
+#### Papalausunto, jossa ASC-US oireettomalla 28v, mitä teet? {#ASCUS-mita-teet}
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      hrHPV, jos käytössä; kontrolli (12-)24kk päästä
+    
+ASC-US = atypical squamous cells of undetermined significance; yleisin poikkeava papa-vastaus
+
+Toimenpiteet: Kontrollinäyte 12–24 kk:n kuluttua. Kolposkopia, jos muutos toistuu 2–3 kertaa 12–24 kk:n aikana, jatko vastauksen perusteella. Sama toiminta, jos papa on normaali (ja hrHPV-positiivinen). 
+
+Jatkoseuranta kolposkopialöydöksen mukaan.
+
+![](images/ascus.png)
+![](images/epiteeliatypiat.png)
+  </div>
+</div>
+
+#### Kuva vatsaontelosta. Potilaalla kuumetta ja ylä- ja alavatsakipuja, mihin sopii? 
+
+Ei esimerkkikuvaa wikissä, tässä sopiva napattu netistä. Koita vastata ilman vaihtoehtoja. 
+
+![](images/perihepatitis.png)
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      Sisäsynnytintulehdus (PID) + perihepatiitti (Fitz-Hugh–Curtisin oireyhtymä)
+
+---
+
+Perihepatiitti (myös Fitz–Hugh–Curtisin oireyhtymä) on maksakapselin tulehdus, joka liittyy useimmiten hoitamattomaan tai vaikeaan sisäsynnytintulehdukseen. Se ei ole varsinainen maksakudoksen tulehdus, vaan tulehdus leviää tyypillisesti munanjohtimia pitkin vatsaonteloon maksan pinnalle
+
+Sisäsynnytintulehdus (PID): Tulehdus nousee emättimestä ja kohdunkaulasta kohti munanjohtimia ja vatsaonteloa. Usein taustalla on klamydia tai tippuri, mutta tulehdus voi olla myös useiden eri bakteerien aiheuttama. 
+
+Oireena terävä tai jomottava kipu oikealla ylävatsassa, joka voi säteillä oikeaan hartiaan tai selkään ja voimistua hengittäessä tai liikkuessa
+
+![](images/pid1.png)
+![](images/pid2.png)
+![](images/pid3.png)
+![](images/pid4.png)
+![](images/pid5.png)
+![](images/pid6.png)
+![](images/pid7.png)
+![](images/pid8.png)
+![](images/pid9.png)
+![](images/pid10.png)
+
+  </div>
+</div>
+
+#### Kuva vatsaontelosta sisäsynnyttimien osalta, nimeä anatominen rakenne {#Vatsaontelo-anatomia}
+
+Ei esimerkkikuvaa wikissä. Nimeä kuvasta rakenne 4.
+
+![](images/utero.png)
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      Lig. sacrouterinum dx
+
+![](images/gynlaplab.png)
+![](images/lap.png)
+  </div>
+</div>
+
+#### Kuva sf-käyrästä, mitä teet? {#SF-mita-teet}
+
+Ei esimerkkikuvaa, mutta ilmeisesti kasvu tasannevaiheessa ainakin kolmen viikon ajan
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      Lähete äpkl
+
+Kun mittaus on toistetusti poikkeava ja mitta jätättää, niin ei voida enää vain pysyä seurantalinjalla. **TK-tasolla toiminta on siis: SF-mitan huono kasvu -> UÄ/lähete äitiyspkl**
+
+
+---
+
+**UÄ on tärkein tutkimus** ja useimmiten se toteutetaan äitiyspoliklinikalla. Sikiön rakenteet tarkastetaan ultraäänitutkimuksessa, vaikka äiti olisi osallistunut rakenneultraäänitutkimukseen, sillä noin 10 %:lla kasvultaan hidastuneista sikiöistä todetaan rakennepoikkeavuuksia. Myös yksityiskohtainen sikiön sydämen ultraäänitutkimus on aiheellinen. 
+
+UÄ:ssä tarkistetaan sikiön liikkeet, koko (arvioidaan ottamalla sikiön pään läpimitta ja ympärysmitta sekä vartalon ympärysmitta ja mittaamalla reisiluun pituus; ultraäänilaite laskee sikiön mittojen perusteella sikiön painoarvion. Yleensä painoarviossa päästään noin ±3–10 %:n tarkkuuteen), sikiön rakenteet, lapsiveden määrä (syvin vesitasku, DVP; mahdollisesti lapsivesi-indeksi, AFI), istukan verenvirtaus, sikiön verenvirtaus; lisäksi otetaan KTG 
+
+**Tarvittaessa tehdään laboratoriotutkimuksia (esim. infektioiden selvittely) tai invasiivisia sikiötutkimuksia.**
+
+**Jo PTH:ssa voidaan tietysti tutkia äidin verenpaineet ja stix (pre-eklampsian metsästäminen).**
+
+---
+
+Kliinisessä käytössä ei kohdunsisäisiä hoitoja istukan vajaatoimintaan vielä ole. Tämän vuoksi hoidossa keskitytään optimaalisen synnytysajankohdan ja synnytystavan määrittämiseen sekä tietysti pahentavien tekijöiden vähentämiseen (päihteettömyys, tupakoinnin lopetus, hyvä ruokavalio, liiallisen rasituksen välttäminen). 
+
+<li>Usein tulee synnyttää lapsi hieman etuajoissa. Sikiön eloonjäämisennuste paranee raskauden edetessä, joten synnytysajankohtaa määritettäessä kohdunsisäisen vaurioitumisen ja sikiökuoleman todennäköisyyden riskiä verrataan ennenaikaisuuteen liittyviin riskeihin</li>
+<li>Vaikka kasvuhidastuman aiheuttama rasitus lisää sikiön omaa kortisonin eritystä ja edesauttaa siten sikiön keuhkojen kypsymistä, sikiölle annetaan nykyisen Käypä hoito -suosituksen mukainen glukokortikoidihoito raskausviikolla < 34+6, jos ennenaikaisen synnytyksen riski on olemassa</li>
+<li>Sikiön keskushermostoa pyritään suojaamaan synnytystä edeltävällä magnesiuminfuusiolla, mikäli raskauden päättämiseen päädytään raskausviikolla < 32</li>
+
+![](images/kasvuhidastumaselvittelyt.png)
+ 
+  </div>
+</div>
+
+#### Kuva teini-ikäisen vulvasta, oireeton, mikä kyseessä? {#Teinivulva} 
+
+Ei esimerkkikuvaa wikissä, mutta tässä luentodioista napattu sopiva. 
+
+![](images/kond.png)
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      Kondylooma
+
+Pinnaltaan vaaleita eksofyyttisiä kasvustoja -- tyypillinen kondylooman kuva.
+
+![](images/kond1.png)
+![](images/kond2.png)
+![](images/kond3.png)
+![](images/kond4.png)
+![](images/kond5.png)
+
+  </div>
+</div>
+
+#### Kuvassa ulkosynnyttimet. Mitä teet? {#Us} 
+
+![](images/vulvaca.png)
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      Lähetetään ESH
+
+Periaatteessa voi ottaa stanssibiopsian, mutta vahvassa syöpäepäilyssä sitä ei sinänsä tarvita eikä sen tulisi hidastaa lähetteen tekemistä. Pientä tuumoria ei tule poistaa kokonaan esim. veneviillosta diagnostiikkavaiheessa. 
+
+Lähetteessä kuvataan potilaan toimintakyky, perussairaudet ja niiden hoitotasapaino, aiemmat leikkaukset oireet ja statuslöydökset sekä mahdollisesti tehtyjen jatkotutkimusten (koepalat, kuvantamistutkimukset) löydökset.
+
+![](images/vulvaca1.png)
+![](images/vulvaca2.png)
+![](images/vulvaca3.png)
+
   </div>
 </div>
