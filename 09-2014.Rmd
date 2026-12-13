@@ -12,7 +12,7 @@ Näiden lopussa myös yksi tärppi "sekalaisista" tuntemattomien vuosien tärpei
   </button>
   <div class="solution-content">
       
-Anovulaatiossa keltarauhanen ei synny, joten progesteronia ei tule, ja **endometriumiin kohdistuu pitkään pelkkä estrogeeni,** joka kasvattaa limakalvoa paksuksi ja epävakaaksi. Kun tällainen paksu, huonosti organisoitunut limakalvo lopulta irtoaa, vuoto on runsasta ja pitkittynyttä, koska progesteronin tuoma säännöllinen, synkroninen irtoaminen ja verisuonten supistuminen puuttuvat.
+Anovulaatiossa keltarauhanen ei synny, joten progesteronia ei tule tuotettua normaalisti, ja **endometriumiin kohdistuu pitkään pelkkä estrogeeni,** joka kasvattaa limakalvoa paksuksi ja epävakaaksi. Kun tällainen paksu, huonosti organisoitunut limakalvo lopulta irtoaa, vuoto on runsasta ja pitkittynyttä, koska progesteronin tuoma säännöllinen, synkroninen irtoaminen ja verisuonten supistuminen puuttuvat.
   </div>
 </div>
 
@@ -187,7 +187,7 @@ Ketonit (oksentelu, nestehukka)
   </button>
   <div class="solution-content">
      
-Symfyysi-fundus-mitta: sikiön kasvun arviointi kohdunpohjan korkeuden perusteella kasvukäyrällä. Seurataan kasvun hidastumaa (FGR), suuri sikiö (makrosomia), runsasvetisyys tai vähävetisyys. Poikkeava kasvu johtaa ultraääneen, Doppleriin ja jatkoseurantaan.
+Symfyysi-fundus-mitta: sikiön kasvun arviointi kohdunpohjan korkeuden perusteella kasvukäyrällä. Seurataan kasvun hidastumaa (IUGR), suuri sikiö (makrosomia), runsasvetisyys tai vähävetisyys. Poikkeava kasvu johtaa ultraääneen, Doppleriin ja jatkoseurantaan.
   </div>
 </div>
 
@@ -275,7 +275,7 @@ Kaikilta odottajilta tutkitaan seulotaan ABO- ja RhD-veriryhmät sekä punasoluv
 
 ---
 
-Raskaana olevaa suojataan lisäksi tilanteissa, joissa immunisaation riski on suuri (spontaani keskenmeno rv >8, runsas verenvuoto kohdusta, istukka- ja lapsivesitutkimukset, sikiön ulkokäännös, vatsaan kohdistuneet vammat), vaikka sikiön veriryhmä ei olekaan tiedossa. Anti-D-suojaus on tärkein keino ehkäistä vastasyntyneen vaikeaa hemolyyttistä tautia. Muita kuin anti-D-immunisaatiota vastaan ei ole olemassa suojausta.
+Raskaana olevaa suojataan lisäksi tilanteissa, joissa immunisaation riski on suuri (spontaani keskenmeno rv >10+0, runsas verenvuoto kohdusta, istukka- ja lapsivesitutkimukset, sikiön ulkokäännös, vatsaan kohdistuneet vammat), vaikka sikiön veriryhmä ei olekaan tiedossa. Anti-D-suojaus on tärkein keino ehkäistä vastasyntyneen vaikeaa hemolyyttistä tautia. Muita kuin anti-D-immunisaatiota vastaan ei ole olemassa suojausta.
 
 Jos todetaan testeissä raskauden kannalta merkityksellinen veriryhmävasta-aine, seurataan vasta-aineen pitoisuutta kuukausittain. Lieviä immunisaatioita voidaan seurata neuvolassa. Jos immunisaatio on vaikea, jatkotutkimukset (isän fenotyyppi, tarvittaessa MCA:n virtausmittaus dopplerilla, napasuonipunktio…) tehdään oman synnytyssairaalan tai yliopistosairaalan äitiyspoliklinikassa.
 
@@ -325,11 +325,11 @@ Glukoosirasituskoe suositellaan tehtäväksi 24–28 raskausviikolla. **Mikäli 
   <div class="solution-content">
       Ruokavaliohoito ja sokeriseuranta 
 
-Raskausdiabetes diagnosoidaan neuvolassa 2h sokerirasituskokeella (OGTT) viikoilla 24-28. Diagnostisina löydöksinä on paastoarvo ≥ 5,3 mmol/l tai 1 tunnin arvo ≥ 10,0 mmol/l tai 2 tunnin arvo ≥ 8,6 mmol/l. Yksikin poikkeava arvo glukoosirasituskokeessa on diagnostinen. 
+Raskausdiabetes diagnosoidaan neuvolassa 2h sokerirasituskokeella (OGTT). Diagnostisina löydöksinä on paastoarvo ≥ 5,3 mmol/l tai 1 tunnin arvo ≥ 10,0 mmol/l tai 2 tunnin arvo ≥ 8,6 mmol/l. Yksikin poikkeava arvo glukoosirasituskokeessa on diagnostinen. 
 
 Kun raskausdiabetesdiagnoosi on tehty, äidille opetetaan neuvolassa verenglukoosin oma- eli kotiseuranta eli mittaukset tehdään paastoarvona ennen aamiaista + ennen aterioita + 1 t aterian jälkeen ainakin 2 päivänä viikossa. 
 
-Hyperglykemian hoito (suurentuneet paasto- ja aterioiden jälkeiset verenglukoosiarvot) on tärkeää makrosomian ja perinataaliongelmien vähentämiseksi. **Hoidon kulmakivi on ravitsemushoito** (ja liikunta). Ravitsemushoito myötäilee pääasiassa yleisiä ravitsemusneuvoja; suositaan säännöllisiä, melko tiuhaan toistuvia pieniä aterioita ja vältetään nopeasti imeytyviä hiilihydraatteja Kohtuullinen liikunta on turvallista ja suositeltavaa myös raskauden aikana
+Hyperglykemian hoito (suurentuneet paasto- ja aterioiden jälkeiset verenglukoosiarvot) on tärkeää makrosomian ja perinataaliongelmien vähentämiseksi. **Hoidon kulmakivi on ravitsemushoito** (ja liikunta). Ravitsemushoito myötäilee pääasiassa yleisiä ravitsemusneuvoja; suositaan säännöllisiä, melko tiuhaan toistuvia pieniä aterioita ja vältetään nopeasti imeytyviä hiilihydraatteja. Kohtuullinen liikunta on turvallista ja suositeltavaa myös raskauden aikana
 
 Ravitsemushoidettua raskausdiabetesta voidaan seurata neuvolassa, lääkehoidettu taas kuuluu ESH:n seurantaan. Mikäli sikiön kasvu vaikuttaa sf-mitan perusteella makrosomiselta, tulee kasvu tarkistaa äidin normaalista glukoositasapainosta huolimatta synnytyssairaalassa ultraäänitutkimuksella. Hyväkään glukoositasapaino ei täysin estä lihavan raskausdiabeetikon lapsen makrosomiaa, koska lihavuus ja suositukset ylittävä painonnousu lisäävät myös makrosomiavaaraa.
 
@@ -353,7 +353,7 @@ Synnytyksen aikana äidit, joilla on insuliinihoitoinen diabetes, mittaavat pä�
     c
   </button>
   <div class="solution-content">
-      Insuliiniresistenssi ja insuliinin tuotannon lasku 
+      Insuliiniresistenssi ja insuliinin tuotannon suhteellinen vaje 
 
 Raskausdiabeteksen kehittymiseen vaikuttaa kaksi päätekijää: insuliiniresistenssi (80% raskausdiabeetikoista) ja suhteessa haiman beetasolujen puutteellinen insuliinin eritys. Insuliiniresistenssillä eli vähentyneellä insuliiniherkkyydellä tarkoitetaan insuliinin heikentynyttä vaikutusta lihaksistossa, rasvakudoksessa ja maksassa. Insuliiniresistenssiä aiheuttaa istukkahormonit ja sytokiinit erityisesti keski- ja loppuraskaudessa.
 

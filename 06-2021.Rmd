@@ -104,7 +104,7 @@ Raskaana olevan koronavirustauti kasvattaa ennenaikaisen synnytyksen todennäkö
 
 Raskaus ei näytä altistavan koronavirustartunnalle, mutta raskaus hieman lisää vaikean taudin riskiä (keuhkokuume, hengitysvajaus, tehohoito ja kuolema), erityisesti loppuraskaudessa ja riskitekijöiden kanssa (lihavuus, diabetes, verenpainetauti, korkea ikä). Vakavan koronataudin tai koronan aiheuttaman raskauskomplikaation riski on erittäin pieni niillä raskaana olevilla, joilla ei ole useampia vakavalle koronataudille altistavia sairauksia.
 
-Kuten jo yllä mainittiin, niin on lisääntynyt pre-eklampsian ja ennenaikaisen synnytyksen riski, samoin keisarinleikkauksen ja laskimotukoksen. 
+Kuten jo yllä mainittiin, niin on lisääntynyt pre-eklampsian ja ennenaikaisen synnytyksen riski, samoin sektion tarpeen ja laskimotukoksenkin riski on koholla. 
 
 Laskimotukosriski huomioidaan, mutta kuitenkaan täysin rutiinisti tromboosiprofylaksiaa ei tarvita. Sairaalahoidossa aloitetaan kyllä LMWH, mutta kotihoitoisen potilaan kohdalla arvioidaan raskaana olevan tukostaipumus kuten aikaisempi laskimoveritulppa, perinnöllinen tai hankittu trombofilia, tai muu tukokselle erityisesti altistava tila* ja varmistetaan, että vasta-aiheita ei ole. Riskiryhmään kuuluville aloitetaan tromboosiprofylaksia heti tai viimeistään seuraavana arkipäivänä. Riskiryhmään kuulumaton kotihoitoinen raskaana oleva tai lapsivuoteinen COVID-19 potilas ei tarvitse tromboosiprofylaksiaa. 
 
@@ -151,9 +151,11 @@ Koska estrogeeni puuttuu vaihdevuosien jälkeen, niin paikallisestrogeeni (esim.
   </button>
   <div class="solution-content">
 
-Tavallisimpia ovat paikallinen ärsytys, valkovuoto ja hieman kutina alussa, varsinkin jos limakalvot ovat hyvin atrofiset alussa. Ei myöskään imeydy kumppaniin kliinisesti merkittävästi, joten ei sinänsä häiritse yhdyntöjä. 
+Tavallisimpia ovat paikallinen ärsytys, valkovuoto ja hieman kutina alussa, varsinkin jos limakalvot ovat hyvin atrofiset alussa. 
 
-Systeeminen imeytyminen on hyvin vähäistä, joten laskimotukos-, rintasyöpä- ja sydän- ja verisuonitautiriski ei lisäänny. Rintasyöpäpotilas yms saa käyttää (käytännössä ainoa rajoitus on rintasyöpäpotilas, jolla on tällä hetkellä aromataasinestäjä käytössä). Ei myöskään ole vaikutusta kohdun limakalvoon, joten progestiinisuojaa ei tarvita.
+Systeeminen imeytyminen on hyvin vähäistä, joten laskimotukos-, rintasyöpä- ja sydän- ja verisuonitautiriski ei lisäänny. Ei myöskään imeydy kumppaniin kliinisesti merkittävästi, joten ei sinänsä häiritse yhdyntöjä. 
+
+Rintasyöpäpotilas yms saa käyttää (käytännössä ainoa rajoitus on rintasyöpäpotilas, jolla on tällä hetkellä aromataasinestäjä käytössä). Ei myöskään ole vaikutusta kohdun limakalvoon, joten progestiinisuojaa ei tarvita.
 
 Vaikutus tulee jokseenkin hitaasti: oireet helpottuvat 2-4 viikossa ja täysi teho on noin 2-3 kuukaudessa. Hoito on pitkäaikaista, ja oireet palaavat, jos käyttö lopetetaan.
 

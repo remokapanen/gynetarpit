@@ -62,7 +62,7 @@ Tutkimukset:
 
 Kirjaa anamneesi, ratkaisu ja neuvonta. Yleensä raskaudenkeskeytys toteutetaan gyn polilla, joten tehdään lähete gynekologian poliklinikalle mahdollisimman pian (mielellään ennen h12, koska silloin ei tarvitse suurempia lupia). Tuen tarve (kuraattori, psykologi) ja mielenterveyden arviointi tarvittaessa. 
 
-Periaatteessa AB1-lomakke (lomake, joka pitää täyttää aborteissa) voi toimia lähetteenä terveydenhuollon toimintayksikköön, jossa keskeytys suoritetaan. 
+Periaatteessa AB1-lomake (lomake, joka pitää täyttää aborteissa) voi toimia lähetteenä terveydenhuollon toimintayksikköön, jossa keskeytys suoritetaan. Voidaan myös täyttää ESH:ssa.
 
 ![](images/eshpth.png)
 ![](images/ab1lomake.png)
@@ -95,7 +95,7 @@ Yli 98 % keskeytyksistä tehdään Suomessa lääkkeellisesti. Lääkkeellinen k
   <ul>
     <li>Misoprostoli 0.8 mg (4 tablettia à 0.2 mg) laitetaan emättimeen, tai jos runsas vuoto on alkanut, kielen alle.</li>
     <li>Suurin osa abortoi 3–4 tunnin aikana.</li>
-    <li>Misoprostolin voi ottaa kotona, jos raskaudenkesto on enintään 10+0 viikkoa ja nainen on täysi-ikäinen, terve ja omaa riittävän kielitaidon ymmärtääkseen ohjeita.</li>
+    <li>Misoprostolin voi ottaa kotona, jos raskaudenkesto on enintään 10+0 viikkoa ja nainen on täysi-ikäinen, terve ja omaa riittävän kielitaidon ymmärtääkseen ohjeita. Mieluiten kotona olisi jokin tukihenkilö.</li>
     <li>Jos kotihoidon kriteerit eivät täyty tai raskauden kesto on 10+1–12+0, annetaan misoprostoli polikliinisessä seurannassa (valvonta, lisälääkityksen tarpeen ja vuodon arvio) tai sairaalan osastolla. Toisen trimesterin keskeytys tapahtuu osastoseurannassa, sillä moni tarvitsee toistuvia misoprostoli- ja kipulääkeannoksia.</li>
   </ul>
 
@@ -110,6 +110,8 @@ Yli 98 % keskeytyksistä tehdään Suomessa lääkkeellisesti. Lääkkeellinen k
 **Keskeytyksen varmistaminen onnistuu joko mittaamalla virtsan hCG-pitoisuus kotona tai määrittämällä veren hCG-pitoisuus (P-hCG-tot).** Jos käytössä on epäsensitiivinen virtsatesti (raja 1 000 IU/l), voidaan testi tehdä n. 2–3 viikkoa keskeytyksestä. Jos tulos on epävarma tai positiivinen, hCG-pitoisuus on varmistettava verinäytteestä. hCG on alle mittausrajan 5–6 viikon kuluttua onnistuneesta keskeytyksestä. Tällöin myös apteekin herkkä virtsatesti (raja 25 IU/l) on negatiivinen. Virtsatestit annetaan potilaalle mukaan keskeytyksen yhteydessä.
 
 Jatkoselvittelyt ja kliininen tutkimus, johon sisältyy gynekologinen kaikututkimus, suoritetaan, jos hCG on yli 1 000 tai hCG-tasosta riippumatta, jos jälkivuoto ei lopu 4–6 viikossa tai runsastuu uudestaan jo niukennettuaan tai jos ilmenee kohtutulehdukseen viittaavia oireita, kuten alavatsakipua ja kuumetta tai haisevaa jälkivuotoa. hCG 1 000–5 000 IU/l jälkitarkastuksessa viittaa epätäydelliseen keskeytykseen. hCG yli 10 000 IU/l viittaa raskauden jatkumiseen. 
+
+Jos vuoto on niukkaa seuraavana päivänä misoprostolin annosta, potilaan tulee ottaa yhteyttä poliklinikalle, koska vuodon niukkuus yleensä viittaa riittämättömään tehoon.
 
 ![](images/laakabortti.png)
 ![](images/ehkäisynaloitusabortti.png)

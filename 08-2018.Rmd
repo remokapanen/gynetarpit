@@ -311,7 +311,7 @@ Naiset voivat vaikuttaa syöpäriskiinsä monella tavalla:
 <li>Liiallisten irtosuhteiden välttäminen (HPV-infektioiden määrä vähenee)</li>
 <li>E-pillerit – kokonaissyöpäriski ↓ ja varsinkin ovario ca (ja endometriumsyövän) riski ↓; lievästi kylläkin rintasyöpäriski nousee pitkäaikaisessa käytössä käytön ajan</li>
 <li>Hormonikierukka (varsinkin esim. PMOS-potilailla) – varsinkin corpus ca riski ↓</li>
-<li>Osallistuminen kohdunkaulan syövän seulontoihin (PAPA, märkä-papa) – kohdunkaulan syövän riski ↓</li>
+<li>Osallistuminen kohdunkaulan syövän seulontoihin (nestepapa (hRHPV + PAPA), PAPA) – kohdunkaulan syövän riski ↓</li>
 
 ---
 
@@ -334,6 +334,8 @@ Naiset voivat vaikuttaa syöpäriskiinsä monella tavalla:
   <div class="solution-content">
 
 Lihavuus nostaa riskiä erityisesti rinta- ja endometriumsyövälle, koska rasvakudoksen aromataasi muuttaa androgeeneja estrogeeniksi (lisäksi usein häiritsee hormonitoimintaa enemmänkin ja voi johtaa anovulatorisiin kiertoihin) ja siten lisää estrogeenialtistusta. Lihavuuteen liittyvä insuliiniresistenssi, hyperinsulinemia ja krooninen tulehdus myös edistävät solujen kasvua. 
+
+Myös ovariokarsinooman riski on hieman koholla.
   </div>
 </div>
 
@@ -363,7 +365,6 @@ Miehellä
 
 <li>siemennesteen laatu huononee: siittiöiden määrä, liikkuvuus ja rakenne heikkenevät, DNA-vauriot lisääntyvät</li>
 <li>erektiohäiriöt (verisuoniperäinen ongelma)</li>
-<li>hedelmällisyys pienenee ja hedelmöitys- sekä hoitotulokset (IVF) heikkenevät</li>
 <li>hedelmällisyys pienenee ja hedelmöitys- sekä hoitotulokset (IVF) heikkenevät</li>
 
   </div>
@@ -563,10 +564,9 @@ Hoito: verenpainelääke (labetaloli) jos BP ≥ 150/100, magnesiumsulfaatti kou
   </button>
   <div class="solution-content">
       
-Toksoplasma-vasta-aineet viittaavat **aiemmin sairastettuun infektioon:** IgG positiivinen (potilaalla on ollut kontakti), IgM negatiivinen (ei akuuttia infektiota tällä hetkellä. 
+Toksoplasma-vasta-aineet viittaavat **aiemmin sairastettuun infektioon:** IgG positiivinen (potilaalla on ollut kontakti), IgM negatiivinen (ei akuuttia infektiota tällä hetkellä). 
 
-Aviditeetti 30 % on rajatapauksinen (korkea aviditeetti > 35 % sulkee pois tuoreen infektion noin 3-4 kk ajalta). Aviditeettia ei kyllä edes usein lasketa, jos IgM on negatiivinen.
-
+Aviditeetti (kuinka vahvasti IgG-vasta-aineet sitoutuvat tiettyyn antigeeniin; korkea affiniteetti viittaa vanhempaan infektioon) 30 % on rajatapauksinen (korkea aviditeetti > 35 % sulkee pois tuoreen infektion noin 3-4 kk ajalta). Aviditeettia ei kyllä edes usein lasketa, jos IgM on negatiivinen, vaan käytetään enemmänkin arvioimaan ovatko IgM-vasta-aineet viimeaikaiseen infektioon liittyviä.
 
   </div>
 </div>
@@ -581,7 +581,7 @@ Aviditeetti 30 % on rajatapauksinen (korkea aviditeetti > 35 % sulkee pois tuore
       
 Jos IgG-vasta-aineet ovat positiiviset ja IgM-vasta-aineet negatiiviset ennen raskautta tai ensimmäisen raskauskolmanneksen aikana otetussa ensimmäisessä näytteessä, kyseessä on vanha immuniteetti ja sikiö on turvassa.
 
-**Voisi siis sanoa potilaalle, että hänellä ei todennäköisesti ole toksoplasmoosia -- voi kylläkin konsultoida infektiolääkäriä tarvittaessa (borderline IgG:n aviditeetti).** Konsultaatiota voi miettiä senkin kannalta, että kyseessä on kuumeinen potilas Intian matkan jälkeen: selvitä muut syyt, erityisesti malaria (pikatesti tai paksu veripisara), denguekuume, lavantauti, hepatiitti A/E ja muut matkailijoiden infektiot. Raskaana olevan hoito ja päivystys heti, jos epäilty malaria. 
+**Voisi siis sanoa potilaalle, että hänellä ei todennäköisesti ole toksoplasmoosia** -- voi kylläkin konsultoida infektiolääkäriä tarvittaessa (borderline IgG:n aviditeetti). Konsultaatiota voi miettiä senkin kannalta, että kyseessä on kuumeinen potilas Intian matkan jälkeen: selvitä muut syyt, erityisesti malaria (pikatesti tai paksu veripisara), denguekuume, lavantauti, hepatiitti A/E ja muut matkailijoiden infektiot. Raskaana olevan hoito ja päivystys heti, jos epäilty malaria. 
 
   </div>
 </div>

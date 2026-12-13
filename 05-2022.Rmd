@@ -1,6 +1,6 @@
 # 2022 
 
-## 27-vuotias potilas saapuu vastaanotollesi terveyskeskukseen toista päivää kestäneiden alavatsakipujen voimistuttuaa nyt häiritseviksi. Potilaalla on lisäksi hieman verensekaista vuotoa. Viikko sitten potilaalle on tehty imutyhjennys keskenmenon takia ja teknisesti toimenpiteessä ei ollut poikkeavaa {#Alavatsakipuja-imetyhjennys-1vk-sitten}
+## 27-vuotias potilas saapuu vastaanotollesi terveyskeskukseen toista päivää kestäneiden alavatsakipujen voimistuttua nyt häiritseviksi. Potilaalla on lisäksi hieman verensekaista vuotoa. Viikko sitten potilaalle on tehty imutyhjennys keskenmenon takia ja teknisesti toimenpiteessä ei ollut poikkeavaa {#Alavatsakipuja-imetyhjennys-1vk-sitten}
 
 - a. Mahdolliset työdiagnoosit, joista potilaan kohdalla voisi olla kysymys? 
 - b. Menettelytapasi seuraavissa asioissa: 1) Miten täydennät anamneesia? 2) Menettely terveyskeskuksessa? (4.5p) 
@@ -62,7 +62,7 @@ Sairaalassa voisi ottaa labroja kuten edellä, Vag UÄ ja tarvittaessa iv-antibi
 </div>
 
 
-## Vastaanotollesi tulee huolestunut potilas, jonka selän magneettikuvauksessa on saattumalta löytynyt kohdusta ”jotakin”. Radiologin lausunnossa lukee ”Kohdussa on lukuisia inaktiivisia fibroottisia kalkkeumia ja muutama sellulaarinen myooma, endometriumpaksuus on 2mm. Suurin epäilty myooma on 3x4x5cm vasemmaalle funduksesta cornun seudussa”. Potilas kysyy sinulta: {#Potilas-kysyy-sinulta}
+## Vastaanotollesi tulee huolestunut potilas, jonka selän magneettikuvauksessa on sattumalta löytynyt kohdusta ”jotakin”. Radiologin lausunnossa lukee ”Kohdussa on lukuisia inaktiivisia fibroottisia kalkkeumia ja muutama sellulaarinen myooma, endometriumpaksuus on 2mm. Suurin epäilty myooma on 3x4x5cm vasemmalle funduksesta cornun seudussa”. Potilas kysyy sinulta: {#Potilas-kysyy-sinulta}
 
 - a. Mikä on myooma? 
 - b. Onko se yleinen ja voiko se muuttua pahanlaatuiseksi?
@@ -350,7 +350,7 @@ Normaalia:
     <li>Yleisimmät käynnistyksen syyt ovat yliaikainen raskaus tai lähestyvä yliaikainen raskaus ja lapsivedenmeno ilman spontaanien supistusten alkamista.</li>
   </ul>
 <li>Syntymäpaino 2800 g sopii raskausviikolle 36+4, ja Apgar-pisteet 8/9/9 ovat normaalit (yli 7)</li>
-<li>GBS-kantajuus on yleinen löydös (noin 20-25 % naisista) eikä sinänsä niinkään poikkeava</li>
+<li>GBS-kantajuus on yleinen löydös (noin 20-25 % naisista) eikä niinkään massiivisesti poikkeavaa -- on kuitenkin hyvä huomioida ja merkitä tietoihin</li>
 
 ---
 
@@ -1136,7 +1136,7 @@ Sokerirasitus 6-12 viikon kuluttua synnytyksestä, jos lääkehoidettu (1v sisä
 
 Tarkistetaan siis immuniteetti nopeasti; jos ei ole tarkastettu ennen, niin otetaan **VZV-IgG verestä (pikatesti). Jos IgG on positiivinen: äiti on immuuni, ei toimenpiteitä. Rauhoittele potilasta.**
 
-Jos taas **IgG on negatiivinen tai tulosta ei voida saada nopeasti, niin suositellaan estohoitoa.** Ensisijaisesti käytetään viikon ajan viruslääkettä (asikloviiria 800mg x5, valasikloviiria 1000mg x3 tai famsikloviiria 250mg x3) 7. (-9.) päivänä altistuksesta. Hoito kestää 7vrk. Myös varicella zoster -immunoglobuliinia on käytetty; ehkä pääasiassa immuunipuutoksisille (leukemia, lymfooma, kantasolusiirto, HIV yms). 
+Jos taas **IgG on negatiivinen tai tulosta ei voida saada nopeasti, niin suositellaan estohoitoa.** Ensisijaisesti käytetään 7vrk ajan viruslääkettä (asikloviiria 800mg x5, valasikloviiria 1000mg x3 tai famsikloviiria 250mg x3) 7. (-9.) päivänä altistuksesta. Myös varicella zoster -immunoglobuliinia on käytetty; ehkä pääasiassa immuunipuutoksisille (leukemia, lymfooma, kantasolusiirto, HIV yms). 
 
 Vasta-ainenäyte (IgM ja IgG) tulee tutkia uudelleen 2 viikon kuluttua. Jos 2. näyte on negatiivinen, jatkotutkimukset eivät ole tarpeen. Jos 2. näyte on positiivinen, lähetetään neuvolasta jatkotutkimuksiin äitiyspoliklinikalle.
 
