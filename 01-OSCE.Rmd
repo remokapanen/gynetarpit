@@ -46,7 +46,7 @@ Perinteinen kohdunkaulan papa-koe otetaan seuraavalla tavalla:
 <li>1 - spaattelilla pyöräistään kohdunkaulan ympäriltä fornikseista ja sivellään lasin distaalisimpaan osaan</li>
 <li>2 - spaattelilla pyöräistään portion pinnalta (spaattelin pidempi uloke voi olla kohdunkaulan kanavassa tukena ja siitä pyöritetään), minkä jälkeen se sivellään lasin keskiosaan</li>
 <li>3 - pienellä pehmeällä harjalla otetaan näyte kohdunkaulakanavan sisältä harjaa kevyesti pyöräyttäen ja rullataan lasin proksimaalisimpaan osaan</li>
-<li>4 - solut kiinnitetään välittömästi (ennen niiden kuivumista) joko 95-prosenttisella alkoholilla tai erillisellä kiinnitesumuttimella::Mistä ja miten näyte otetaan, miten näytteet kerätään</li>
+<li>4 - solut kiinnitetään välittömästi (ennen niiden kuivumista) joko 95-prosenttisella alkoholilla tai erillisellä kiinnitesumuttimella</li>
 
 ---
 
