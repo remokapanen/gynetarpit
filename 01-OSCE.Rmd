@@ -1,10 +1,14 @@
 # OSCE
 
-## About 
+## About
 
-OSCE-tentissä on käytännön osuus ja sitten yhteinen osuus; yhteinen osuus on Moodlessa ja on ollut jo vuosia samanlainen. Myös käytännön keissit vaikuttavat toistuvan vuodesta toiseen, joten tässä ei ole nyt eroteltu kysymyksiä vuosittain.
+OSCE-tentissä on käytännön osuus (1x kädentaidot ja 1x potilastapaus) ja sitten yhteinen osuus moodlessa (kuvantunnistusta ja muutamia keissejä).
 
 ### Gynen käsitaidot {#Gynen-kasitaidot}
+
+Pääasiassa esitetään simppeli potilastapaus ja pitää päättää, mitä tehdään. Esim. "43v nainen tulee vastaanotolle; epäsäännöllistä välivuotoa ja yhdynnänjälkeisiä vuotoja. Mitä näytteitä otat?" V: papa ja pipelle ja labroista hCG, PVKT, TSH, CRP, klamydia+tippuri. Sitten pitää näyttää mitä välineitä näytteiden ottoon tarvitaan ja miten näytteet otetaan yms. 
+
+Ehkäisyn suhteen esim. vastaanotolle tulee potilas, joka syö minipillereitä, mutta unohtelee niitä ja toivoo pitkäaikaisempaa ehkäisyä. Kerro vaihtoehdot (kierukka ja ehkäisykapseli) ja sitten pitää näyttää niiden asentaminen. 
 
 - a. Kierukka (kupari ja hormoni) 
 - b. Papa 
@@ -971,9 +975,306 @@ Hepatogestoosi saattaa liittyä lisääntyneeseen maksa- tai sappiteiden sairaus
   </div>
 </div>
 
-### Yhteisosuus 
+### Yhteisosuus: 2026 uusia 
 
-Yhteisosuus on ilmeisesti ollut wikin mukaan jo pitkään käytännössä sama. Kuvia ei wikissä saatavilla, mutta ne saatu kerättyä nyt 2026. 
+Yhteisosuus oli wikin perusteella käytännössä sama vuosina 2016-2026. Vuoden 2026 jälkimmäisen kurssinpuoliskon tentissä oli vihdoin muokattu tenttiä hieman ja n. puolet kysymyksistä oli uusia. Tässä ne nyt esiteltyinä.  
+
+#### Kuva vatsaontelosta sisäsynnyttimien osalta, nimeä anatominen rakenne {#Vatsaontelo-anatomia}
+
+- a. Tuba uterina l.dx.
+- b. Lig. sacrouterinum l.dx.
+- c. Tuba uterina l.sin.
+- d. Lig. rotundum l.dx.
+- e. Lig. sacrouterinum l.sin.
+- f. Ovario l.dx.
+
+![](images/sacro.png)
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      b (lig. sacrouterinum dx)
+
+![](images/gynlaplab.png)
+![](images/lap.png)
+  </div>
+</div>
+
+#### Mitä UÄ:ssä näkyy? {#Mita-nakyy-uassa}
+
+- a. Munasarjasyöpä
+- b. Adenomyoosi
+- c. Polykystinen munasarja
+- d. Endometriooma
+- e. Multikystinen munasarja
+
+![](images/multic.png)
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      e (Multikystinen munasarja)
+
+Munasarjassa on monia kystia, joita septat erottavat toisistaan. 
+
+---
+
+a: Munasarjasyöpä: Kuvassa ei ole maligneja piirteitä (ei ole paksuja väliseiniä, kasvua kystien sisällä, paksuja dopplervirtauksellisia seinämiä...), joten syöpä ei ole ensisijainen ajatus. 
+
+b: Adenomyoosi on hyvänlaatuinen gynekologinen sairaus, jossa kohdun limakalvon kaltaista kudosta kasvaa kohdun lihasseinämän sisään. Kuvassa ei katsota kohtuun, joten adenomyoosista ei voida sanoa mitään. 
+
+c: Polykystisellä munasarjalla tyypillisesti viitataan PCOS- tai nykyiseltä nimeltään PMOS-oireyhtymään liittyvään ultraäänilöydökseen. Löydöksen lyhenne on PCOM (polycystic ovarian morphology) = kaikututkimuksessa todetaan monirakkulainen munasarjarakenne (≥ 20 mitaltaan 2–9 mm:n rakkulaa ainakin toisessa munasarjassa ja/tai suurentunut munasarjatilavuus, > 10 ml); tyypillisesti nähdään siis runsaasti pieniä rakkuloita munasarjan periferiaan sijoittuen helmimäisesti (kts. ylempi kuva alla)
+
+d: Endometriooma tarkoittaa endometrioosipesäkettä munasarjoissa. Ilmenee ns. suklaakystana, kun ektooppinen endometriumkudos reagoi estrogeeniin ja vuotaa kuukautiskierron mukana, jolloin vanha veri kertyy kystaan. Sisältö muuttuu paksuksi ja ruskeaksi (“suklaa”), ja siinä on hemosideriiniä. Paikallinen tulehdus voi aiheuttaa kystaseinämän fibroosia, kiinnikkeitä ja munasarjakudoksen vaurioita. Näkyy ultraäänessä mattalasimaisena sisällöltään; kysta on pyöreä tai soikea ja yleensä yksilokeroinen (joskus muutama lokero). Seinämä tasapaksu, ja sisällössä ei ole verenkiertoa Dopplerissa. Seinämässä voi näkyä pieniä kirkkaita kaikupisteitä (hyperekoogeeniset fokukset). Usein kiinnikkeitä ja kipuherkkyyttä koettaessa; mahdollisesti muita endometrioosimerkkejä lantiossa. Kts. alempi kuva alla 
+
+![](images/pcom.png)
+![](images/endometriooma.png)
+  </div>
+</div>
+
+#### Mitä ultraäänessä näkyy? {#Mita-nakuu}
+
+- a. Endometrioosia kohdun takana
+- b. Kierukan kohdussa
+- c. Kohdun ja endometriumpolyypin
+- d. Kohdun ja endometriumin
+- e. Adenomyoosia kohdussa
+
+![](images/endo.png)
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      d (Kohdun ja endometriumin)
+      
+Näkyy kohtu (punaisella ulkorajat) ja endometrium (sinisellä rajattu). Muista vastausvaihtoehdoista ei ole viitteitä. 
+
+![](images/endo1.png)
+
+  </div>
+</div>
+
+#### Potilas hakeutuu vastaanotollesi virtsankarkailuvaivan takia. Mitä teet ensiksi? {#Potilas-hakeutuu}
+
+- a. Selvität anamnestisesti virtsankarkailun tyyppiä erottelupiste-kaavakkeen avulla
+- b. Teet tavallisen gynekologisen tutkimuksen ja sen yhteydessä tietyn spesifisen tutkimuksen
+- c. Selvität anamnestisesti virtsankarkailun tyyppiä
+- d. Tutkit potilaan gynekologisesti, jotta voit selvittää onko hänellä laskeumaa, joka selittää virtsaoireet
+- e. Teet tavallisen gynekologisen tutkimuksen ja aloitat virtsan karkailulääkkeen
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      a (erottelupiste-kaavake)
+
+Ensimmäinen vaihe on selvittää, onko kyse rasitus-, pakko- vai sekamuotoisesta karkailusta, koska hoito riippuu tyypistä. Kaavake auttaa erottamaan tyypit toisistaan jo ennen vastaanottoa; se (ja esim. haitta-astekysely ja virtsaamispäiväkirja) tulisi olla täytettynä jo etukäteen.
+
+Vaihtoehto c on periaatteessa sama asia ja yleensä siis käydäänkin kyllä samoja asioita haastattelussa läpi. 
+
+---
+
+b ja d: Gynekologinen tutkimus (esim. yskätesti, laskeuman ja atrofian arviointi) tehdään anamneesin jälkeen. Laskeuma ei myöskään välttämättä selitä virtsaoireita. 
+
+e: Lääkehoitoa ei aloiteta ennen kuin karkailun tyyppi on selvitetty (lääkehoito on pääasiassa vain urge-inkontinenssiin toimivaa eikä auta ponnistusinkontinenssissa).
+
+![](images/haittaaste.png)
+
+  </div>
+</div>
+
+#### Mitä raskaus-uä:ssä näkyy? {#Raskausua}
+
+- a. Sikiön vesipään eli hydrocephaluksen
+- b. Sikiön virtsarakon
+- c. Ovum abortivum -tilanteen
+- d. Sikiön pään
+- e. Alkuraskauden tilanteen
+
+![](images/raskausua.png)
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      e (Alkuraskauden tilanteen)
+
+Kuvassa on emättimen kautta tehty ultraääni, jossa kohdun sisällä näkyy pyöreä, tasarajainen, kaikuton sikiöpussi, ja sen sisällä on pieni kaikuva alkio.
+
+a ja d: Sikiön vesipää / pää: Näihin tarvittaisiin selvästi suurempi, myöhäisemmän raskauden sikiö, ja kallon rakenteita (aivopuoliskot, kammiot) pitäisi erottaa. 
+
+b: Sikiön virtsarakko: Se näkyy pienenä kaikuttomana rakenteena sikiön lantiossa vasta myöhemmin. 
+
+c: Tuulimunaraskaudessa raskausontelo on tyhjä. Tässä alkio näkyy.
+
+  </div>
+</div>
+
+#### G2P1, h 36+2 tulee terveyskeskuksen päivystykseen kohtalaisen verisen vuodon ja vatsakivun takia. Mitä teet? {#Kohtalaisesti-verista-vuotoa}
+
+- a. Teet spekulatutkimuksen vuodon määrän selvittämiseksi ja jos vuoto on runsasta, laitat emättimeen suuren taitoksen verenvuodon tamponoimiseksi ja lähetät potilaan välittömästi sairaalaan
+- b. Kuuntelet sikiön sydänäänet ja jos ne ovat hyvät teet lähetteen huomiseksi äitiyspoliklinikalle
+- c. Teet pienen toimenpiteen, jonka jälkeen lähetät potilaan välittömästi sairaalaan
+- d. Palpoit kohdun ja jos potilas aristaa kohtua, lähetät hänet välittömästi sairaalaan 
+- e. Lähetät potilaan välittömästi sairaalaan
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      c
+
+Hieman hassu vastaus, mutta tämä ilmeisesti oli oikea vaihtoehto. Pienellä toimenpiteellä tässä todennäköisesti tarkoitetaan laskimokanyylin laittoa. Merkittävässä vuodossa siis soitetaan ambulanssi, ilmoitetaan päivystykseen tulevasta potilaasta ja asetetaan kanyyli. 
+
+---
+
+a: Emättimen tamponointi ei ole järkevää, koska se ei tyrehdytä kohdun sisäistä vuotoa, peittää verenhukan määrän ja lisää infektioriskiä.
+
+b: Sydänäänien kuuntelu ei ole hyödyllistä tässä; niiden puuttuminen ei poista tarvetta sairaalahoidolle ja jos ne puuttuvat niin se vain on kiusallista potilaalle. Sydänäänien kuuluminen ei myöskään poissulje istukan ablaatiota. 
+
+d: Kohdun aristus vahvistaa epäilyä istukan irtoamisesta, mutta lähetys tehdään joka tapauksessa riippumatta palpaatiolöydöksestä.
+
+  </div>
+</div>
+
+#### Mitä H27-potilaan dopplerissa näkyy? {#Mita-dopplerissa}
+
+- a. sikiön aivoverisuonten poikkeavaan virtaukseen
+- b. kohdunsuun ennenaikaiseen aukemiseen
+- c. napasuonen poikkeavaan virtaukseen
+- d. ei mihinkään näistä
+
+![](images/aaltoja.png)
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      c (napasuonen poikkeava virtaus)
+
+Kuvan Doppler-käyrässä näkyy napavaltimon virtausspektri, jossa on terävät systoliset huiput, mutta diastolinen virtaus puuttuu: virtaus laskee jokaisen sykkeen jälkeen nollalinjalle (absent end-diastolic flow, AEDF). Normaalisti napavaltimossa on koko sydänkierron ajan eteenpäin suuntautuva virtaus, myös diastolessa (matalaresistanssinen istukkakierto). Diastolisen virtauksen puuttuminen kertoo istukan verisuonivastuksen kasvusta ja istukan vajaatoiminnasta, joka liittyy mm. sikiön kasvun hidastumaan (IUGR), pre-eklampsiaan ja sikiön hypoksian riskiin.
+
+  </div>
+</div>
+
+#### GIPO, h33+4 tulee terveyskeskukseen runsaan hyytymäisen verisen vuodon takia. Mitä teet ensimmäiseksi? {#Hyytymia-mita-ensimmaiseksi}
+
+- a. Otat virtsanäytteen pre-eklampsian poissulkemiseksi (istukan irtomisen riski pre-eklampsiassa suurentunut) 
+- b. Asetat potilaan Trendelenburgin asentoon
+- c. Asetat i.v. kanyylin
+- d. Mittaat potilaan verenpaineen
+- e. Otat verinäytteen Hb-tason selvittämiseksi
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      c (iv-kanyyli)
+
+Raskauden loppuvaiheen runsas, hyytymäinen verenvuoto viittaa vakavaan syyhyn (istukan irtoaminen, etinen istukka), ja äidin tila voi romahtaa nopeasti. Ensimmäinen toimenpide on varmistaa laskimoyhteys (mielellään kaksi isoa kanyylia), jotta voidaan antaa nesteytystä ja tarvittaessa verta ja lääkkeitä. Samalla kutsutaan ambulanssi ja ilmoitetaan synnytyssairaalaan, jonne potilas lähetetään välittömästi. 
+
+---
+
+a: Virtsanäyte ei ole kiireellinen tässä tilanteessa, eikä sitä tarvita ennen sairaalakuljetusta
+
+b: Oikea asento on vasen kylkiasento jos jokin; se vähentää hengitysvaikeutta ja kohdun painetta alaonttolaskimoon 
+
+d: Verenpaine kyllä mitataan, mutta kanylointi ja nopea siirto sairaalaan on ensisijaista 
+
+e: Verinäytteet voidaan ottaa sairaalassa
+  </div>
+</div>
+
+#### Äitiysneuvolaan tulee rutiinitarkastukseen G2P1 h 36+2. Kuuntelet doptonella sikiön sydänääniä ja yhtäkkiä toteat niiden laskevan (hidastuvan). Mitä teet ensiksi? {#Aitiysneuvola-g2p1}
+
+- a. Mittaat äidin verenpaineen
+- b. Otat äidin sormenpäästä pika-hb-näytteen anemian poissulkemiseksi
+- c. Otat äidiltä virtsanäytteen pre-eklampsian poissulkemiseksi (proteinuria)
+- d. Asetat äidin Trendelenburgin asentoon
+- e. Asetat äidille i.v. kanyylin
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      d (Trendelenburg)
+
+Äidin verenpaineiden mittaaminenkin voisi kyllä olla hyvin järkevää, koska esimerkiksi selinmakuuseen (alaonttolaskimon puristuminen) tai muuhunkin liittyvä odottajan verenpaineen lasku vähentää istukan verenkiertoa ja voi aiheuttaa sikiön sydänäänien hidastumista. Oikea vastaus kuitenkin ilmeisesti oli d - Trendelenburg ja sen perusteena on se, että **napanuoran esiinluiskahdus eli prolapsi (napanuora voi jäädä hetkellisesti puristuksiin) voi olla äkillisen sydänäänten hidastumisen taustalla.** 
+
+Napanuoraprolapsissa tapahtuu noin 0,5 %:ssa synnytyksistä. Altistavia tekijöitä ovat mm. ahdas lantio, ennenaikainen synnytys, virhetarjonnat, perätila, istukan kiinnittyminen matalalle, monisikiöisyys ja polyhydramnion. Myös epätavallisen pitkä napanuora tarjoutuu helposti. 
+
+Napanuoraprolapsille altistaa kalvojen puhkaisu tilanteessa, jossa sikiön tarjoutuva osa on vielä korkealla eikä painaudu riittävästi kohdunsuuta vasten. Sikiön sykekäyrässä voi olla vaihtelevia sykkeen hidastumia tai pitkittynyt hidastuma, ja sisätutkimuksessa napanuora palpoituu. 
+
+Jos välitön alatiesynnytys ei ole mahdollista, **on synnytys syytä päättää nopeasti keisarileikkauksella.** Kun napanuoran esiinluiskahdus todetaan, _äiti asetetaan Trendelenburgin asentoon ja tarjoutuvaa osaa nostetaan kädellä niin, että se ei purista napanuoraa._ Tarjoutuvaa osaa tulisi nostaa emättimen kautta niin kauan kunnes lapsi syntyy keisarileikkauksella. Napanuoran tarjoutuminen ja esiinluiskahdus pystytään havaitsemaan luotettavasti vain jatkuvalla sikiövalvonnalla.
+
+![](images/napanuoratoimintamalli.png)
+
+---
+
+b ja c: pika-Hb ja virtsanäyte eivät ole nyt kiirellisesti otettavia eivätkä selitä akuuttia hidastumista 
+
+e: i.v.-kanyyli ei vaikuta mahdolliseen napanuoran esiinluiskahdukseen, joka on nyt akuutisti otettava huomioon 
+  </div>
+</div>
+
+#### Äitiysneuvolassa vulva näytillä. Mitä nähdään? {#Aitiysneuvolassa}
+
+- a. Kohdunkaulan ennenaikaisen aukemisen
+- b. Episiotomiahaavan jälkitilan
+- c. Synnytyksen jälkeisen bakteerivaginoosin
+- d. Ulkosynnyttimien bakteeritulehduksen
+- e. Synnytyksen jälkeisen estrogeenipuutteen aiheuttaman haavauman
+
+![](images/epis.png)
+
+<div class="">
+  <button class="solution-button"
+          data-label="Vastaus"
+          data-hide-label="Piilota vastaus">
+    Vastaus
+  </button>
+  <div class="solution-content">
+      b (Episiotomiahaavan jälkitila)
+
+Kuvassa näkyy episiotomialle tyypillisessä asemassa sijaitseva paranemassa oleva haava-alue, jossa on punaista granulaatiokudosta ja arpeutuvaa kudosta. Ympäröivä iho on muuten melko normaali, eikä ole laajaa tulehdusta. 
+
+Episiotomia on tarpeen mukaan tehtävä leikkaus synnytyksessä, jossa leikataan saksilla mediolateraalisesti emättimestä välilihaan tarkoituksena suurentaa emättimen aukkoa ja helpottaa vauvan syntyä; toimenpiteessä leikataan yleensä ihoa, ihonalaiskudosta, posteriorista vaginan seinämää ja m. bulbocavernosus -lihasta sekä pinnallisia (ja joskus syviäkin) lantionpohjan lihaksia (esim. transverse perineal). Sitä ei tehdä rutiininomaisesti, vaan aina harkinnan mukaan (Suomessa noin viidesosalle alatiesynnyttäjistä). Viilto tehdään yleensä paikallispuudutuksessa saksilla viistosti kohti pakaraa ja ommellaan synnytyksen jälkeen itsestään sulavilla ompeleilla. 
+
+![](images/episiotomia.png)
+  </div>
+</div>
+
+### Yhteisosuus: 2016-2026
 
 #### Kyseessä on: {#Osce1-2026}
 
@@ -1686,26 +1987,6 @@ Oireena terävä tai jomottava kipu oikealla ylävatsassa, joka voi säteillä o
 ![](images/pid9.png)
 ![](images/pid10.png)
 
-  </div>
-</div>
-
-#### Kuva vatsaontelosta sisäsynnyttimien osalta, nimeä anatominen rakenne {#Vatsaontelo-anatomia}
-
-Ei esimerkkikuvaa wikissä. Nimeä kuvasta rakenne 4.
-
-![](images/utero.png)
-
-<div class="">
-  <button class="solution-button"
-          data-label="Vastaus"
-          data-hide-label="Piilota vastaus">
-    Vastaus
-  </button>
-  <div class="solution-content">
-      Lig. sacrouterinum dx
-
-![](images/gynlaplab.png)
-![](images/lap.png)
   </div>
 </div>
 

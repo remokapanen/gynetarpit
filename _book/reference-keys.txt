@@ -23,7 +23,18 @@ loppuraskauden-vatsakipu
 loppuraskauden-verenvuoto
 pre-eklampsia
 hepatogestoosi
-yhteisosuus
+yhteisosuus-2026-uusia
+Vatsaontelo-anatomia
+Mita-nakyy-uassa
+Mita-nakuu
+Potilas-hakeutuu
+Raskausua
+Kohtalaisesti-verista-vuotoa
+Mita-dopplerissa
+Hyytymia-mita-ensimmaiseksi
+Aitiysneuvola-g2p1
+Aitiysneuvolassa
+yhteisosuus-2016-2026
 Osce1-2026
 Osce2-2026
 Osce3-2026
@@ -50,7 +61,6 @@ Mika-oikein
 ASCH-mita-teet
 ASCUS-mita-teet
 kuva-vatsaontelosta.-potilaalla-kuumetta-ja-ylä--ja-alavatsakipuja-mihin-sopii
-Vatsaontelo-anatomia
 SF-mita-teet
 Teinivulva
 Us
