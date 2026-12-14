@@ -1815,6 +1815,7 @@ Reaktiivinen KTG tarkoittaa, että sikiön sydämen sykekäyrässä näkyy norma
 
 Stan-tapahtuma tarkoittaa sikiön sydänkäyrän (EKG) ST-analyysin havaitsemaa muutosta, joka voi viitata sikiön alkavaan hapenpuutteeseen synnytyksen aikana. Yksittäiset STAN-tapahtumat ei automaattisesti tarkoita hätätilannetta, vaan se arvioidaan aina yhdessä KTG-käyrän ja synnytyksen vaiheen kanssa. ST-tapahtumia tulkitaan pääasiassa vain, kun KTG on poikkeava. Lyhyet, ohimenevät tapahtumat ovat usein vaarattomia (fysiologinen stressi supistuksissa) tai tekniikkaperäisiä (häiriö, huono signaali).
 
+![](images/stan.png)
   </div>
 </div>
 
