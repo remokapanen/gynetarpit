@@ -194,15 +194,14 @@ Toiminnalliset munasarjakystat ovat yleisin munasarjakystien tyyppi ja ne tarkoi
 
 Jos kohdun vieressä tuntuu resistenssi, se pitää selvittää kaikututkimuksella. Munasarjamuutoksen koko, ulkonäkö, siitä mahdollisesti aiheutuvat oireet ja potilaan ikä vaikuttavat olennaisesti jatkohoitoon
 
-Pahanlaatuisuuteen viittaa UÄ:ssä mm. 
+Pahanlaatuisuutta arvioidaan UÄ:ssä ns. IOTA-sääntöjen perusteella. Maligniin viittavia ns. M-piirteitä ovat mm: 
 
-<li>Kiinteät komponentit, nodulaarisuus/papillarisuus</li>
+<li>Kiinteät komponentit, nodulaarisuus/papillaarisuus</li>
 <li>Dopplervirtausta kiinteissä komponenteissa</li>
-<li>Väliseinien paksuus yli 2-3mm</li>
+<li>Merkittävän suuri monilokeroinen solidi kasvain (>100mm)</li>
 <li>Askites</li>
-<li>Yli 2x suurempi munasarjojen kokoero</li>
 
-
+![](images/iota2.png)
 ![](images/munasarjamaligniteettiua.png)
 ![](images/iota.png)
 ![](images/iotarules.png)

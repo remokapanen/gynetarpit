@@ -1732,7 +1732,9 @@ _Postmenopausaalisen vuodon ilmaantuessa onkin kohdun limakalvon tilanne syytä 
   <div class="solution-content">
       V
 
-Kaikukatve (akustinen varjostuminen) viittaa pikemminkin hyvänlaatuiseen muutokseen, esimerkiksi dermoidikystaan (hampaat, luu, kalkki) tai kalkkiin. IOTA:n hyvänlaatuisuutta ennustavissa B-säännöissä akustiset varjot ovat yksi hyvänlaatuisuuden merkki
+Kaikukatve (akustinen varjostuminen) viittaa pikemminkin hyvänlaatuiseen muutokseen, esimerkiksi dermoidikystaan (hampaat, luu, kalkki) tai kalkkiin. IOTA:n hyvänlaatuisuutta ennustavissa B-säännöissä akustiset varjot ovat yksi hyvänlaatuisuuden merkki.
+
+![](images/iota2.png)
 
 ![](images/iota.png)
   </div>
