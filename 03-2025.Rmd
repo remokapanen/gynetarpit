@@ -774,7 +774,7 @@ Käytännössä annosta nostetaan heti, kun raskaus on todettu (esim. 25 ug heti
   </button>
   <div class="solution-content">
       
-Kattava anamneesi ja status sekä virtsaamispäiväkirja ovat tärkeimmät työkalut, lisäksi virtsan stiksi ja mahdollisesti myös jäännösvirtsa (UÄ tai katetri), verestä krea, glukoosi ja jopa Na + K. 
+Kattava anamneesi ja status sekä erottelupiste- ja haitta-astelomakkeen täyttäminen sekä virtsaamispäiväkirja ovat tärkeimmät työkalut, lisäksi virtsan stiksi ja mahdollisesti myös jäännösvirtsa (UÄ tai katetri), verestä krea, glukoosi ja jopa Na + K. 
 
   </div>
 </div>

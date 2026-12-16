@@ -402,7 +402,8 @@ Estemenetelmät (kondomi, pessaari, spermisidit) ja sterilisaatio eivät myösk�
     a
   </button>
   <div class="solution-content">
-
+  
+<li>Virtsankarkailun haitta-aste ja erottelupisteet - kyselylomakkeet</li>
 <li>Virtsankarkailun alkaminen ja kesto (myös oliko yökastelua lapsena)</li>
 <li>Synnytykset ja mahdolliset synnytyskomplikaatiot</li>
 <li>Kuukautiskierto (menopaussi)</li>
@@ -412,7 +413,6 @@ Estemenetelmät (kondomi, pessaari, spermisidit) ja sterilisaatio eivät myösk�
 <li>Pitkäaikaissairaudet ja lääkehoito</li>
 <li>Juomatottumukset: nesteen määrä, kahvi, alkoholi, hiilihappojuomat ja illalla juodut nesteet</li>
 <li>Hälyttävät oireet: verivirtsaisuus, toistuvat virtsatietulehdukset, laihtuminen, tupakointi (rakkosyöpä), yölliset jaksot tai uupumus</li>
-<li>Virtsankarkailun haitta-aste ja erottelupisteet - kyselylomakkeet</li>
 
 ![](images/haittaaste.png)
   </div>

@@ -342,12 +342,15 @@ Yksi esimerkki tapauksesta, joka mainittu wikissä: 80+ v nainen, ei paikallises
       
 Anamneesi
 
-<li>Karkailun tyyppi: pakkotarve (äkillinen, vastustamaton tarve), ponnistusinkontinenssi (stress incontinence; yskä, aivastus, nostaminen), sekamuoto tai jatkuva tiputtelu (ylivuoto). Määrä (suojat), kesto ja haitta.</li>
+<li>Lomakkeiden tarkastus: Haitta-aste ja erottelupisteet. Virtsaamispäiväkirja jos on täyttänyt jo etukäteen.</li>
+<li>Karkailun tyyppi anamnestisesti: pakkotarve (äkillinen, vastustamaton tarve), ponnistusinkontinenssi (stress incontinence; yskä, aivastus, nostaminen), sekamuoto tai jatkuva tiputtelu (ylivuoto). Määrä (suojat), kesto ja haitta.</li>
 <li>Virtsaaminen: päivä- ja yötiheys, suihku, tyhjenemisvaikeus, kipu, verivirtsaisuus ja toistuvat virtsatietulehdukset.</li>
 <li>Taustatekijät: synnytykset ja repeämät, vaihdevuodet ja emättimen kuivuus, laskeuma, leikkaukset ja sädetys, ummetus, tupakointi ja yskä.</li>
 <li>Elintavat: neste, kahvi, alkoholi ja paino.</li>
 <li>Sairaudet ja lääkkeet: diabetes, neurologiset sairaudet, sydämen vajaatoiminta, kognitio sekä diureetit, kalsiumsalpaajat, rauhoittavat ja opioidit.</li>
-<li>Toimintakyky ja toiveet: WC-pääsy, elämänlaatu ja aiemmat hoidot. Virtsaamispäiväkirja.</li>
+<li>Toimintakyky: WC-pääsy, elämänlaatu</li>
+<li>Aiemmat hoidot</li>
+<li>Toiveet hoidon suhteen</li>
 
 ---
 
